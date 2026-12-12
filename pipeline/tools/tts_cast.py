@@ -1,0 +1,44 @@
+"""Multi-voice narration for cartoon episodes. Each line may set "speaker"; the "cast" block in script.json maps
+speaker -> {voice, speed, pitch_semitones, fx}. Narrator defaults to the locked channel voice (am_puck, +3).
+Writes voice.wav (mono 24 kHz, -14 LUFS) and timing.json (adds "speaker" per line).
+usage: python3 tts_cast.py <folder>"""
+import json, sys, subprocess, numpy as np, soundfile as sf
+from kokoro_onnx import Kokoro
+
+d = sys.argv[1]
+s = json.load(open(f"{d}/script.json"))
+cast = {"narrator": {"voice": "am_puck", "speed": 1.0, "pitch_semitones": 3}}
+cast.update(s.get("cast", {}))
+k = Kokoro("/home/claude/models/kokoro-v1.0.onnx", "/home/claude/models/voices-v1.0.bin")
+SR = 24000
+FX = {"": "", "phone": ",highpass=f=350,lowpass=f=3800,vibrato=f=7:d=0.08,aecho=0.8:0.6:18:0.25"}
+
+
+def say(text, c):
+    a, sr = k.create(text, voice=c["voice"], speed=c.get("speed", 1.0), lang="en-us")
+    sf.write("/tmp/_line.wav", a, sr)
+    semis = c.get("pitch_semitones", 0)
+    chain = f"rubberband=pitch={2 ** (semis / 12):.4f}:formant=shifted:pitchq=quality,highpass=f=80" + FX[c.get("fx", "")]
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", "/tmp/_line.wav", "-af", chain, "-ar", str(SR), "-ac", "1", "/tmp/_line2.wav"], check=True)
+    b, _ = sf.read("/tmp/_line2.wav", dtype="float32")
+    e = np.abs(b) > 0.01  # trim edges
+    if e.any():
+        b = b[max(0, np.argmax(e) - 600): len(b) - np.argmax(e[::-1]) + 2400]
+    return b / max(1e-6, np.abs(b).max()) * 0.9  # even out speakers before the final loudness pass
+
+
+out, timing, t = [np.zeros(int(SR * 0.25), np.float32)], [], 0.25
+for ln in s["lines"]:
+    who = ln.get("speaker", "narrator")
+    a = say(ln["text"], cast[who])
+    dur = len(a) / SR
+    timing.append({"scene": ln["scene"], "text": ln["text"], "speaker": who, "start": t, "end": t + dur})
+    gap = ln.get("gap", 0.35)
+    out += [a, np.zeros(int(SR * gap), np.float32)]
+    t += dur + gap
+sf.write(f"{d}/_voice_raw.wav", np.concatenate(out), SR)
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{d}/_voice_raw.wav", "-af",
+                "equalizer=f=3000:t=q:w=1.2:g=1.5,acompressor=threshold=-18dB:ratio=2.5:attack=5:release=80,"
+                "loudnorm=I=-14:TP=-1.5:LRA=7", "-ar", str(SR), f"{d}/voice.wav"], check=True)
+json.dump({"total": t + 0.8, "lines": timing}, open(f"{d}/timing.json", "w"), indent=1)
+print(round(t + 0.8, 2), [(x["speaker"][:5], round(x["end"] - x["start"], 2)) for x in timing])

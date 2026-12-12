@@ -1,0 +1,19 @@
+{
+  "title": "The Phone from 2090 - Episode 1",
+  "cast": {
+    "narrator": {"voice": "am_puck", "speed": 1.0, "pitch_semitones": 3},
+    "riya": {"voice": "af_bella", "speed": 1.0, "pitch_semitones": 2},
+    "phone": {"voice": "af_nova", "speed": 0.95, "pitch_semitones": -1, "fx": "phone"}
+  },
+  "lines": [
+    {"scene": "beach", "speaker": "narrator", "text": "Every evening, Riya walked along the empty beach. But tonight, the sea brought her something strange."},
+    {"scene": "glow", "speaker": "narrator", "text": "A glowing phone, lying alone in the wet sand."},
+    {"scene": "pickup", "speaker": "riya", "text": "Hello? Whose phone is this?"},
+    {"scene": "msg1", "speaker": "phone", "text": "New message. From: Riya. Sent in the year twenty ninety."},
+    {"scene": "shock", "speaker": "riya", "text": "That is my name. But that is impossible!"},
+    {"scene": "msg2", "speaker": "phone", "text": "Riya, do not go home tonight. They are coming for this phone."},
+    {"scene": "stars", "speaker": "narrator", "text": "Then, high above the waves, the stars began to move."},
+    {"scene": "ship", "speaker": "riya", "text": "Okay. That is definitely not a plane."},
+    {"scene": "end", "speaker": "narrator", "text": "What happens next? Follow for episode two."}
+  ]
+}

@@ -1,0 +1,68 @@
+{
+ "total": 29.559875,
+ "lines": [
+  {
+   "scene": "beach",
+   "text": "Every evening, Riya walked along the empty beach. But tonight, the sea brought her something strange.",
+   "speaker": "narrator",
+   "start": 0.25,
+   "end": 5.799833333333333
+  },
+  {
+   "scene": "glow",
+   "text": "A glowing phone, lying alone in the wet sand.",
+   "speaker": "narrator",
+   "start": 6.149833333333333,
+   "end": 8.343833333333333
+  },
+  {
+   "scene": "pickup",
+   "text": "Hello? Whose phone is this?",
+   "speaker": "riya",
+   "start": 8.693833333333332,
+   "end": 10.310333333333332
+  },
+  {
+   "scene": "msg1",
+   "text": "New message. From: Riya. Sent in the year twenty ninety.",
+   "speaker": "phone",
+   "start": 10.660333333333332,
+   "end": 13.933374999999998
+  },
+  {
+   "scene": "shock",
+   "text": "That is my name. But that is impossible!",
+   "speaker": "riya",
+   "start": 14.283375,
+   "end": 16.6355
+  },
+  {
+   "scene": "msg2",
+   "text": "Riya, do not go home tonight. They are coming for this phone.",
+   "speaker": "phone",
+   "start": 16.9855,
+   "end": 20.020791666666664
+  },
+  {
+   "scene": "stars",
+   "text": "Then, high above the waves, the stars began to move.",
+   "speaker": "narrator",
+   "start": 20.370791666666666,
+   "end": 23.017166666666665
+  },
+  {
+   "scene": "ship",
+   "text": "Okay. That is definitely not a plane.",
+   "speaker": "riya",
+   "start": 23.367166666666666,
+   "end": 25.735166666666665
+  },
+  {
+   "scene": "end",
+   "text": "What happens next? Follow for episode two.",
+   "speaker": "narrator",
+   "start": 26.085166666666666,
+   "end": 28.409875
+  }
+ ]
+}
