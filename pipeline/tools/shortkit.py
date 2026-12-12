@@ -182,12 +182,12 @@ def finish(folder, tmp, total, music=True):
             env = np.minimum(1, tt / 1.0) * np.minimum(1, (4 - tt) / 1.0)
             for fq in ch:
                 pad[a:b] += np.sin(2 * np.pi * fq * tt) * env + 0.3 * np.sin(2 * np.pi * fq * 2 * tt) * env
-        pad = pad / np.abs(pad).max() * 0.06
+        pad = pad / np.abs(pad).max() * 0.035  # quiet bed under the voice
         v = v + pad
     sf.write(f"{folder}/_mix.wav", v / max(1, np.abs(v).max()), sr)
     out = f"{folder}/_final.tmp.mp4"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", tmp, "-i", f"{folder}/_mix.wav", "-map", "0:v",
-                    "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", out], check=True)
+                    "-map", "1:a", "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5:LRA=9", "-ar", "48000", "-c:a", "aac", "-b:a", "256k", "-shortest", out], check=True)
     import os
     os.replace(out, f"{folder}/final.mp4")
     return f"{folder}/final.mp4"
