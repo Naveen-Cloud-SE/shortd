@@ -1,6 +1,6 @@
 """Shared kit for vertical Shorts: background, captions, progress bar, text, render loop.
 A short's own file defines SCENES = {name: draw_fn(ctx, p, t)} where p is 0..1 through the scene."""
-import json, math, subprocess, re, cairocffi as cairo
+import json, math, os, subprocess, re, cairocffi as cairo
 
 W, H, FPS = 1080, 1920, 30
 FONT = "Montserrat"
@@ -165,29 +165,79 @@ def snapshot(folder, scenes, times, out_prefix):
         surf.write_to_png(f"{out_prefix}_{t:05.1f}.png")
 
 
-def finish(folder, tmp, total, music=True):
-    """Mix narration + soft pad, mux, write final.mp4."""
+EARSHOT = None
+for _root in ["/root/.claude/plugins/synced"]:
+    import glob as _g
+    _m = _g.glob(_root + "/*/*/sounds/requestSent.mp3")
+    if _m: EARSHOT = os.path.dirname(_m[0])
+
+
+def make_music(total, sr=48000, bpm=104, seed=0):
+    """Original, copyright-free bouncy track: plucked pentatonic melody, bass, soft kick and hats."""
+    import numpy as np
+    rng = np.random.default_rng(seed)
+    n = int(total * sr); out = np.zeros(n)
+    beat = 60 / bpm
+    keys = [(261.63, [0, 2, 4, 7, 9]), (293.66, [0, 2, 4, 7, 9]), (246.94, [0, 3, 5, 7, 10])]
+    root, scale = keys[seed % len(keys)]
+    prog = [0, 5, 3, 4]  # bass degrees (I vi IV V in semitones of the scale below)
+    prog_semi = [0, 9, 5, 7]
+
+    def pluck(f, dur, amp):
+        t = np.arange(int(dur * sr)) / sr
+        env = np.exp(-t * 7) * np.minimum(1, t / 0.004)
+        return amp * env * (np.sin(2 * np.pi * f * t) + 0.35 * np.sin(4 * np.pi * f * t) + 0.12 * np.sin(6 * np.pi * f * t))
+
+    def add(x, at):
+        i = int(at * sr)
+        if i >= n: return
+        j = min(n, i + len(x)); out[i:j] += x[:j - i]
+
+    step = beat / 2
+    pattern = rng.integers(0, len(scale), 16)
+    for k in range(int(total / step) + 1):
+        t0 = k * step
+        bar = int(t0 / (4 * beat)) % 4
+        if rng.random() < 0.7 or k % 4 == 0:
+            deg = scale[pattern[k % 16]] + (12 if pattern[(k + 3) % 16] > 3 else 0)
+            add(pluck(root * 2 ** ((deg + prog_semi[bar]) / 12), 0.35, 0.22), t0)
+        if k % 2 == 0:  # bass on beats
+            add(pluck(root / 2 * 2 ** (prog_semi[bar] / 12), 0.45, 0.35), t0)
+        if k % 4 == 0:  # kick
+            t = np.arange(int(0.18 * sr)) / sr
+            add(0.5 * np.sin(2 * np.pi * (110 * np.exp(-t * 18) + 45) * t) * np.exp(-t * 14), t0)
+        # hats
+        t = np.arange(int(0.04 * sr)) / sr
+        add(0.05 * rng.standard_normal(len(t)) * np.exp(-t * 90) * (1.6 if k % 2 else 1), t0)
+    fade = int(sr * 1.0); out[-fade:] *= np.linspace(1, 0, fade); out[:int(sr * .3)] *= np.linspace(0, 1, int(sr * .3))
+    return out / np.abs(out).max() * 0.8
+
+
+def finish(folder, tmp, total, music=True, seed=None):
+    """Mix voice + original music (ducked under the voice) + scene-change pops; mux; final.mp4 at -14 LUFS."""
     import numpy as np, soundfile as sf
-    v, sr = sf.read(f"{folder}/voice.wav")
-    n = int(total * sr)
-    v = np.pad(v, (0, max(0, n - len(v))))[:n]
-    if music:
-        t = np.arange(n) / sr
-        pad = np.zeros(n)
-        chords = [(220.0, 277.18, 329.63), (196.0, 246.94, 293.66), (174.61, 220.0, 261.63), (196.0, 246.94, 329.63)]
-        for i, ch in enumerate(chords * 10):
-            a, b = int(i * 4 * sr), int((i + 1) * 4 * sr)
-            if a >= n: break
-            b = min(b, n); tt = t[a:b] - t[a]
-            env = np.minimum(1, tt / 1.0) * np.minimum(1, (4 - tt) / 1.0)
-            for fq in ch:
-                pad[a:b] += np.sin(2 * np.pi * fq * tt) * env + 0.3 * np.sin(2 * np.pi * fq * 2 * tt) * env
-        pad = pad / np.abs(pad).max() * 0.035  # quiet bed under the voice
-        v = v + pad
-    sf.write(f"{folder}/_mix.wav", v / max(1, np.abs(v).max()), sr)
+    sr = 48000
+    tm = json.load(open(f"{folder}/timing.json"))
+    if seed is None: seed = sum(map(ord, folder))
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{folder}/voice.wav", "-ar", str(sr), "-ac", "1", f"{folder}/_v48.wav"], check=True)
+    sf.write(f"{folder}/_music.wav", make_music(total, sr, seed=seed) if music else np.zeros(int(total * sr)), sr)
+    # sound effects track
+    sfx = np.zeros(int(total * sr))
+    if EARSHOT:
+        def load(name):
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{EARSHOT}/{name}", "-ar", str(sr), "-ac", "1", "/tmp/_sfx.wav"], check=True)
+            return sf.read("/tmp/_sfx.wav")[0]
+        pop, done = load("requestSent.mp3"), load("success.mp3")
+        for ln in tm["lines"][1:]:
+            i = int(max(0, ln["start"] - 0.2) * sr); j = min(len(sfx), i + len(pop)); sfx[i:j] += 0.5 * pop[:j - i]
+        i = int(tm["lines"][-1]["start"] * sr); j = min(len(sfx), i + len(done)); sfx[i:j] += 0.4 * done[:j - i]
+    sf.write(f"{folder}/_sfx.wav", sfx, sr)
     out = f"{folder}/_final.tmp.mp4"
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", tmp, "-i", f"{folder}/_mix.wav", "-map", "0:v",
-                    "-map", "1:a", "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5:LRA=9", "-ar", "48000", "-c:a", "aac", "-b:a", "256k", "-shortest", out], check=True)
-    import os
+    fc = ("[1:a]volume=1.0,apad[v];[2:a]volume=0.28[m];[3:a]volume=0.5[s];"
+          "[v]asplit[v1][v2];[m][v2]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=300[md];"
+          "[v1][md][s]amix=inputs=3:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=9[a]")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", tmp, "-i", f"{folder}/_v48.wav", "-i", f"{folder}/_music.wav",
+                    "-i", f"{folder}/_sfx.wav", "-filter_complex", fc, "-map", "0:v", "-map", "[a]", "-c:v", "copy",
+                    "-ar", "48000", "-c:a", "aac", "-b:a", "256k", "-t", f"{total:.3f}", out], check=True)
     os.replace(out, f"{folder}/final.mp4")
     return f"{folder}/final.mp4"
