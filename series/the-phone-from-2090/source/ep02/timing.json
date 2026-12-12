@@ -1,0 +1,61 @@
+{
+ "total": 31.302916666666665,
+ "lines": [
+  {
+   "scene": "recap",
+   "text": "Previously, Riya found a phone with messages from herself, sent from the year twenty ninety.",
+   "speaker": "narrator",
+   "start": 0.25,
+   "end": 5.25075
+  },
+  {
+   "scene": "beamdown",
+   "text": "Now the ship was right above her, and something was coming down the light.",
+   "speaker": "narrator",
+   "start": 5.60075,
+   "end": 9.140125
+  },
+  {
+   "scene": "hello",
+   "text": "Beep! Hello, Riya. I am Bolt. I have been looking for that phone for a very long time.",
+   "speaker": "bolt",
+   "start": 9.490124999999999,
+   "end": 14.242416666666665
+  },
+  {
+   "scene": "hide",
+   "text": "What phone? I do not have a phone.",
+   "speaker": "riya",
+   "start": 14.592416666666665,
+   "end": 16.574916666666667
+  },
+  {
+   "scene": "msg",
+   "text": "New message. Do not trust the robot. Run!",
+   "speaker": "phone",
+   "start": 16.924916666666665,
+   "end": 19.58908333333333
+  },
+  {
+   "scene": "run",
+   "text": "So Riya did the only thing she could. She ran.",
+   "speaker": "narrator",
+   "start": 19.939083333333333,
+   "end": 22.447291666666665
+  },
+  {
+   "scene": "chase",
+   "text": "Wait! Riya, please! That message is not telling you everything!",
+   "speaker": "bolt",
+   "start": 22.797291666666666,
+   "end": 26.302125
+  },
+  {
+   "scene": "end",
+   "text": "Who is lying, the robot or the phone? Follow for episode three.",
+   "speaker": "narrator",
+   "start": 26.652124999999998,
+   "end": 30.152916666666666
+  }
+ ]
+}

@@ -11,7 +11,11 @@ cast = {"narrator": {"voice": "am_puck", "speed": 1.0, "pitch_semitones": 3}}
 cast.update(s.get("cast", {}))
 k = Kokoro("/home/claude/models/kokoro-v1.0.onnx", "/home/claude/models/voices-v1.0.bin")
 SR = 24000
-FX = {"": "", "phone": ",highpass=f=350,lowpass=f=3800,vibrato=f=7:d=0.08,aecho=0.8:0.6:18:0.25"}
+FX = {"": "",
+      "phone": ",highpass=f=350,lowpass=f=3800,vibrato=f=7:d=0.08,aecho=0.8:0.6:18:0.25",
+      "robot": ",flanger=delay=2:depth=2:regen=40:speed=0.6,aecho=0.8:0.5:12:0.3,equalizer=f=1800:t=q:w=1:g=3",
+      "holo": ",chorus=0.5:0.9:25:0.2:0.25:2,aecho=0.8:0.4:45:0.12,highpass=f=120",
+      "villain": ",aecho=0.8:0.6:30:0.35,equalizer=f=150:t=q:w=1:g=4"}
 
 
 def say(text, c):

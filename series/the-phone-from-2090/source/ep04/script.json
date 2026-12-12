@@ -1,0 +1,86 @@
+{
+ "title": "The Phone from 2090 - Episode 4: Future Riya",
+ "cast": {
+  "narrator": {
+   "voice": "am_puck",
+   "speed": 1.0,
+   "pitch_semitones": 3
+  },
+  "riya": {
+   "voice": "af_bella",
+   "speed": 1.0,
+   "pitch_semitones": 2
+  },
+  "phone": {
+   "voice": "af_nova",
+   "speed": 0.95,
+   "pitch_semitones": -1,
+   "fx": "phone"
+  },
+  "bolt": {
+   "voice": "am_echo",
+   "speed": 1.0,
+   "pitch_semitones": 4,
+   "fx": "robot"
+  },
+  "future": {
+   "voice": "af_bella",
+   "speed": 0.92,
+   "pitch_semitones": -1,
+   "fx": "holo"
+  },
+  "villain": {
+   "voice": "am_onyx",
+   "speed": 0.9,
+   "pitch_semitones": -3,
+   "fx": "villain"
+  }
+ },
+ "lines": [
+  {
+   "scene": "appear",
+   "speaker": "narrator",
+   "text": "A girl made of light stepped out of the phone. She looked just like Riya, only older."
+  },
+  {
+   "scene": "hello",
+   "speaker": "future",
+   "text": "Hello, Riya. I am you, from the far future."
+  },
+  {
+   "scene": "versus",
+   "speaker": "riya",
+   "text": "You sent the messages? Then why did you say Bolt was dangerous?"
+  },
+  {
+   "scene": "truth",
+   "speaker": "future",
+   "text": "Because in my time, you kept the phone, and the wrong people took it from you."
+  },
+  {
+   "scene": "order",
+   "speaker": "future",
+   "text": "Bolt is a time guard. Give him the key before midnight."
+  },
+  {
+   "scene": "promise",
+   "speaker": "bolt",
+   "text": "I promise, Riya. I will keep it safe."
+  },
+  {
+   "scene": "redship",
+   "speaker": "narrator",
+   "text": "But outside, a second ship had arrived. And this one was red."
+  },
+  {
+   "scene": "villain",
+   "speaker": "villain",
+   "text": "Give us the time-key, girl."
+  },
+  {
+   "scene": "end",
+   "speaker": "narrator",
+   "text": "Follow for the final episode."
+  }
+ ]
+}

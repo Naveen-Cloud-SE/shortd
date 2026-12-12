@@ -1,0 +1,68 @@
+{
+ "total": 31.710916666666666,
+ "lines": [
+  {
+   "scene": "appear",
+   "text": "A girl made of light stepped out of the phone. She looked just like Riya, only older.",
+   "speaker": "narrator",
+   "start": 0.25,
+   "end": 4.732
+  },
+  {
+   "scene": "hello",
+   "text": "Hello, Riya. I am you, from the far future.",
+   "speaker": "future",
+   "start": 5.082,
+   "end": 7.711791666666667
+  },
+  {
+   "scene": "versus",
+   "text": "You sent the messages? Then why did you say Bolt was dangerous?",
+   "speaker": "riya",
+   "start": 8.061791666666666,
+   "end": 11.692541666666667
+  },
+  {
+   "scene": "truth",
+   "text": "Because in my time, you kept the phone, and the wrong people took it from you.",
+   "speaker": "future",
+   "start": 12.042541666666667,
+   "end": 16.251166666666666
+  },
+  {
+   "scene": "order",
+   "text": "Bolt is a time guard. Give him the key before midnight.",
+   "speaker": "future",
+   "start": 16.601166666666664,
+   "end": 20.126166666666663
+  },
+  {
+   "scene": "promise",
+   "text": "I promise, Riya. I will keep it safe.",
+   "speaker": "bolt",
+   "start": 20.476166666666664,
+   "end": 22.854
+  },
+  {
+   "scene": "redship",
+   "text": "But outside, a second ship had arrived. And this one was red.",
+   "speaker": "narrator",
+   "start": 23.203999999999997,
+   "end": 26.32983333333333
+  },
+  {
+   "scene": "villain",
+   "text": "Give us the time-key, girl.",
+   "speaker": "villain",
+   "start": 26.67983333333333,
+   "end": 28.621999999999996
+  },
+  {
+   "scene": "end",
+   "text": "Follow for the final episode.",
+   "speaker": "narrator",
+   "start": 28.971999999999998,
+   "end": 30.560916666666664
+  }
+ ]
+}

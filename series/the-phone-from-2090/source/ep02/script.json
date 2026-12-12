@@ -1,0 +1,81 @@
+{
+ "title": "The Phone from 2090 - Episode 2: Bolt",
+ "cast": {
+  "narrator": {
+   "voice": "am_puck",
+   "speed": 1.0,
+   "pitch_semitones": 3
+  },
+  "riya": {
+   "voice": "af_bella",
+   "speed": 1.0,
+   "pitch_semitones": 2
+  },
+  "phone": {
+   "voice": "af_nova",
+   "speed": 0.95,
+   "pitch_semitones": -1,
+   "fx": "phone"
+  },
+  "bolt": {
+   "voice": "am_echo",
+   "speed": 1.0,
+   "pitch_semitones": 4,
+   "fx": "robot"
+  },
+  "future": {
+   "voice": "af_bella",
+   "speed": 0.95,
+   "pitch_semitones": -1,
+   "fx": "holo"
+  },
+  "villain": {
+   "voice": "am_onyx",
+   "speed": 0.9,
+   "pitch_semitones": -3,
+   "fx": "villain"
+  }
+ },
+ "lines": [
+  {
+   "scene": "recap",
+   "speaker": "narrator",
+   "text": "Previously, Riya found a phone with messages from herself, sent from the year twenty ninety."
+  },
+  {
+   "scene": "beamdown",
+   "speaker": "narrator",
+   "text": "Now the ship was right above her, and something was coming down the light."
+  },
+  {
+   "scene": "hello",
+   "speaker": "bolt",
+   "text": "Beep! Hello, Riya. I am Bolt. I have been looking for that phone for a very long time."
+  },
+  {
+   "scene": "hide",
+   "speaker": "riya",
+   "text": "What phone? I do not have a phone."
+  },
+  {
+   "scene": "msg",
+   "speaker": "phone",
+   "text": "New message. Do not trust the robot. Run!"
+  },
+  {
+   "scene": "run",
+   "speaker": "narrator",
+   "text": "So Riya did the only thing she could. She ran."
+  },
+  {
+   "scene": "chase",
+   "speaker": "bolt",
+   "text": "Wait! Riya, please! That message is not telling you everything!"
+  },
+  {
+   "scene": "end",
+   "speaker": "narrator",
+   "text": "Who is lying, the robot or the phone? Follow for episode three."
+  }
+ ]
+}
