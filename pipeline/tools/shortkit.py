@@ -103,7 +103,7 @@ def progress(c, t, total):
     c.fill()
 
 
-def render(folder, scenes, brand="EVERYDAY SECRETS"):
+def render(folder, scenes, brand="BEYOND FICTION TV"):
     tm = json.load(open(f"{folder}/timing.json"))
     total, lines = tm["total"], tm["lines"]
     chunks = caption_chunks(lines)
@@ -159,7 +159,7 @@ def snapshot(folder, scenes, times, out_prefix):
             b = total if i == len(lines) - 1 else lines[i + 1]["start"] - 0.15
             if a <= t < b:
                 c.save(); scenes[ln["scene"]](c, (t - a) / (b - a), t - a, b - a); c.restore()
-        text(c, "EVERYDAY SECRETS", W / 2, 120, 34, ACCENT, 0.9)
+        text(c, "BEYOND FICTION TV", W / 2, 120, 34, ACCENT, 0.9)
         captions(c, chunks, t)
         progress(c, t, total)
         surf.write_to_png(f"{out_prefix}_{t:05.1f}.png")
