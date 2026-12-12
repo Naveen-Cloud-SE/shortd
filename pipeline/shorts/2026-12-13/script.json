@@ -1,13 +1,32 @@
 {
-  "title": "Why Airplane Windows Have a Tiny Hole",
-  "voice": "am_michael",
-  "speed": 1.05,
-  "lines": [
-    {"scene": "hook", "text": "Your airplane window has a tiny hole in it. And it's there to keep you alive."},
-    {"scene": "layers", "text": "Every plane window is actually three layers. The inner one is just a scratch guard."},
-    {"scene": "pressure", "text": "At thirty five thousand feet, cabin air pushes outward with massive force. That tiny hole in the middle pane lets air through, so all that pressure lands on the outer pane."},
-    {"scene": "backup", "text": "Which means the middle pane is resting. It's a spare. If the outer pane ever cracks, the middle one takes over."},
-    {"scene": "fog", "text": "The hole also lets moisture escape, so your window doesn't fog up or freeze over."},
-    {"scene": "end", "text": "Look for it on your next flight. And follow for more things you see every day, but never noticed."}
-  ]
+ "title": "Why Airplane Windows Have a Tiny Hole",
+ "voice": "am_puck",
+ "speed": 1.0,
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Your airplane window has a tiny hole in it. And that hole is there to keep you safe."
+  },
+  {
+   "scene": "layers",
+   "text": "Every plane window is actually made of three layers. The inner layer is just a scratch guard."
+  },
+  {
+   "scene": "pressure",
+   "text": "At thirty-five thousand feet, the air inside the cabin pushes outward with a huge force. The tiny hole in the middle layer lets that air through, so all the pressure lands on the outer layer."
+  },
+  {
+   "scene": "backup",
+   "text": "That means the middle layer is resting. It is a spare. If the outer layer ever cracks, the middle layer takes over."
+  },
+  {
+   "scene": "fog",
+   "text": "The hole also lets moisture escape, so your window does not fog up or freeze over."
+  },
+  {
+   "scene": "end",
+   "text": "Look for it on your next flight. And follow for more everyday things you never noticed."
+  }
+ ],
+ "pitch_semitones": 3
 }

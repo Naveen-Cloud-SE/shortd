@@ -1,0 +1,41 @@
+{
+ "total": 41.56333333333333,
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Your airplane window has a tiny hole in it. And that hole is there to keep you safe.",
+   "start": 0.25,
+   "end": 5.114
+  },
+  {
+   "scene": "layers",
+   "text": "Every plane window is actually made of three layers. The inner layer is just a scratch guard.",
+   "start": 5.4639999999999995,
+   "end": 10.946666666666665
+  },
+  {
+   "scene": "pressure",
+   "text": "At thirty-five thousand feet, the air inside the cabin pushes outward with a huge force. The tiny hole in the middle layer lets that air through, so all the pressure lands on the outer layer.",
+   "start": 11.296666666666667,
+   "end": 22.688666666666666
+  },
+  {
+   "scene": "backup",
+   "text": "That means the middle layer is resting. It is a spare. If the outer layer ever cracks, the middle layer takes over.",
+   "start": 23.038666666666664,
+   "end": 29.950666666666663
+  },
+  {
+   "scene": "fog",
+   "text": "The hole also lets moisture escape, so your window does not fog up or freeze over.",
+   "start": 30.300666666666665,
+   "end": 35.42066666666666
+  },
+  {
+   "scene": "end",
+   "text": "Look for it on your next flight. And follow for more everyday things you never noticed.",
+   "start": 35.77066666666666,
+   "end": 40.61333333333333
+  }
+ ]
+}
