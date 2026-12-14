@@ -101,5 +101,15 @@
   "speed": 0.98,
   "pitch_semitones": 0,
   "fx": "warm"
+ },
+ "bixy": {
+  "voice": {
+   "af_sky": 0.55,
+   "am_puck": 0.45
+  },
+  "speed": 1.03,
+  "pitch_semitones": 5,
+  "formant": "preserved",
+  "fx": "bixy"
  }
 }

@@ -1,0 +1,61 @@
+{
+ "title": "Why does a pen cap have a hole? | Things You Use Every Day #1",
+ "cast": {
+  "sid": "sid",
+  "bixy": "bixy"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "speaker": "sid",
+   "text": "Wait. Why does my pen cap have a tiny hole?",
+   "gap": 0.3
+  },
+  {
+   "scene": "popin",
+   "speaker": "bixy",
+   "text": "Hey there, Sid! Great question. That tiny hole is a lifesaver!"
+  },
+  {
+   "scene": "doubt",
+   "speaker": "sid",
+   "text": "A lifesaver? It's just a pen cap!"
+  },
+  {
+   "scene": "chew",
+   "speaker": "bixy",
+   "text": "People chew pen caps. And sometimes, they swallow them by accident."
+  },
+  {
+   "scene": "air",
+   "speaker": "bixy",
+   "text": "If a cap gets stuck in the airway, the hole lets a little air pass through."
+  },
+  {
+   "scene": "time",
+   "speaker": "bixy",
+   "text": "That buys time until help arrives. It is still an emergency though!"
+  },
+  {
+   "scene": "rule",
+   "speaker": "bixy",
+   "text": "That's why pen makers follow a safety standard for vented caps."
+  },
+  {
+   "scene": "bonus",
+   "speaker": "bixy",
+   "text": "Here's an extra fact! The hole also keeps the air pressure even, so your ink doesn't dry out."
+  },
+  {
+   "scene": "never",
+   "speaker": "sid",
+   "text": "Okay. I am never chewing a pen cap again.",
+   "gap": 0.3
+  },
+  {
+   "scene": "end",
+   "speaker": "bixy",
+   "text": "Good choice! What should we explain next? Comment below!"
+  }
+ ]
+}

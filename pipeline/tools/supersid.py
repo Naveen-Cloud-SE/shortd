@@ -392,3 +392,71 @@ def sid_with_bot(c, x, y, s, t, bot_talk=0.0, bot_thumb=0.0, bot_wave=0.0, **kw)
 
 bixy = bot  # Bixy: Sid's floating robot buddy (name and look locked by Naveen, 2026-12-14)
 sid_with_bixy = sid_with_bot
+
+
+# ---------------- "Things You Use Every Day" (Sid + Bixy) ----------------
+def pen_cap(c, x, y, s, ang=0.0, hole=True, col=(0.15, 0.40, 0.90)):
+    """Ballpoint cap, tip up at (x, y - 150*s)."""
+    c.save(); c.translate(x, y); c.rotate(ang); c.scale(s, s)
+    c.new_path(); c.move_to(-26, 0); c.line_to(-22, -130); c.curve_to(-20, -158, 20, -158, 22, -130); c.line_to(26, 0); c.close_path()
+    shaded(c, col, -26, -160, 26, 0, 0.25, 0.25)
+    c.set_source_rgba(0.1, 0.1, 0.2, 0.6); c.set_line_width(3)
+    c.move_to(-26, 0); c.line_to(-22, -130); c.curve_to(-20, -158, 20, -158, 22, -130); c.line_to(26, 0); c.stroke()
+    c.new_path(); rrect(c, 22, -120, 14, 110, 6); shaded(c, col, 22, -120, 36, -10, 0.2, 0.2)  # clip
+    if hole:
+        c.set_source_rgb(0.05, 0.05, 0.1); c.arc(0, -138, 7, 0, 7); c.fill()
+    c.restore()
+
+
+def pen(c, x, y, s, ang=0.0, capped=False):
+    c.save(); c.translate(x, y); c.rotate(ang); c.scale(s, s)
+    c.set_source_rgba(0.85, 0.92, 1, 0.85); rrect(c, -16, -300, 32, 300, 10); c.fill()
+    c.set_source_rgba(0.2, 0.3, 0.5, 0.6); c.set_line_width(3); rrect(c, -16, -300, 32, 300, 10); c.stroke()
+    c.set_source_rgb(0.15, 0.40, 0.90); c.rectangle(-4, -290, 8, 270); c.fill()
+    c.set_source_rgb(0.8, 0.8, 0.82); c.move_to(-10, 0); c.line_to(0, 40); c.line_to(10, 0); c.fill()
+    c.restore()
+
+
+def desk(c, y=1500):
+    c.new_path(); c.rectangle(-100, y, W + 200, 520); shaded(c, (0.80, 0.58, 0.38), -100, y, W + 100, y + 520, 0.15, 0.2)
+    c.set_source_rgba(1, 1, 1, 0.25); c.rectangle(-100, y, W + 200, 14); c.fill()
+    c.new_path(); rrect(c, 640, y - 30, 300, 60, 8); shaded(c, (0.98, 0.96, 0.9), 640, y - 30, 940, y + 30, 0.05, 0.1)  # notebook
+    c.set_source_rgb(0.9, 0.35, 0.35); c.rectangle(640, y - 30, 20, 60); c.fill()
+
+
+def holo(c, x, y, w, h, k, t):
+    """Bixy's hologram screen (fades/zooms in with k)."""
+    if k <= 0: return None
+    c.save(); c.translate(x, y); c.scale(0.6 + 0.4 * k, 0.6 + 0.4 * k)
+    glow(c, 0, 0, max(w, h) * 0.7, (0.5, 0.85, 1), 0.35 * k)
+    c.set_source_rgba(0.88, 0.97, 1, 0.92 * k); rrect(c, -w / 2, -h / 2, w, h, 36); c.fill()
+    c.set_source_rgba(0.35, 0.75, 1, k); c.set_line_width(8); rrect(c, -w / 2, -h / 2, w, h, 36); c.stroke()
+    c.set_source_rgba(0.35, 0.75, 1, 0.18 * k)
+    for i in range(int(h / 24)):  # scan lines
+        yy = -h / 2 + i * 24 + (t * 30) % 24
+        c.rectangle(-w / 2 + 10, yy, w - 20, 3); c.fill()
+    c.restore()
+    return k
+
+
+def air_arrows(c, x0, y0, x1, y1, t, k=1.0, n=4, col=(0.25, 0.6, 1.0), size=1.0):
+    for i in range(n):
+        f = (t * 0.8 + i / n) % 1.0
+        x = x0 + (x1 - x0) * f; y = y0 + (y1 - y0) * f
+        a = math.atan2(y1 - y0, x1 - x0)
+        c.save(); c.translate(x, y); c.rotate(a); c.scale(size, size)
+        c.set_source_rgba(*col, k * math.sin(math.pi * f)); c.move_to(18, 0); c.line_to(-12, -14); c.line_to(-4, 0); c.line_to(-12, 14); c.close_path(); c.fill()
+        c.restore()
+
+
+def airway(c, x, y, s, t, k, cap_k=1.0, flow=1.0):
+    """Simple, non-graphic diagram: an airway tube with a cap stuck inside and air flowing through its hole."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    c.set_source_rgba(1, 0.62, 0.62, 0.55 * k); rrect(c, -90, -320, 180, 640, 80); c.fill()
+    c.set_source_rgba(0.85, 0.35, 0.40, k); c.set_line_width(10); rrect(c, -90, -320, 180, 640, 80); c.stroke()
+    text(c, "AIRWAY", 0, -350, 46, (0.75, 0.25, 0.3), k)
+    cy = -340 + 380 * ease(cap_k)
+    pen_cap(c, 0, cy + 75, 1.15, math.pi, True)
+    if cap_k >= 1:
+        air_arrows(c, 0, 300, 0, -310, t, k * flow, 5, (0.15, 0.45, 1.0), 2.2)
+    c.restore()
