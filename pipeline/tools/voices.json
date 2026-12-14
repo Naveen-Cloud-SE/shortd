@@ -64,5 +64,14 @@
   "speed": 0.88,
   "pitch_semitones": -2,
   "fx": "warm"
+ },
+ "stark": {
+  "voice": {
+   "am_puck": 1.0
+  },
+  "speed": 0.98,
+  "pitch_semitones": 4,
+  "formant": "preserved",
+  "fx": "bright"
  }
 }

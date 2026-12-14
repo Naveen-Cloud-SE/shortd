@@ -1,5 +1,5 @@
 {
- "total": 40.45491666666666,
+ "total": 40.246958333333325,
  "lines": [
   {
    "scene": "tower",
@@ -10,87 +10,87 @@
   },
   {
    "scene": "noticed",
-   "text": "Nobody noticed. Except Kabir.",
+   "text": "Nobody noticed. Except Stark.",
    "speaker": "narrator",
    "start": 3.1288333333333336,
-   "end": 5.36225
+   "end": 5.268208333333334
   },
   {
    "scene": "watch",
    "text": "My watch says six o'clock. The tower says five fifty seven.",
    "speaker": "kabir",
-   "start": 5.712250000000001,
-   "end": 9.198333333333334
+   "start": 5.6182083333333335,
+   "end": 9.104291666666667
   },
   {
    "scene": "tired",
-   "text": "So? Clocks get tired too, Kabir.",
+   "text": "So? Clocks get tired too, Stark.",
    "speaker": "meera",
-   "start": 9.548333333333334,
-   "end": 11.615833333333335
+   "start": 9.454291666666666,
+   "end": 11.553458333333333
   },
   {
    "scene": "next",
    "text": "But the next day, every clock was six minutes slow.",
    "speaker": "narrator",
-   "start": 12.115833333333335,
-   "end": 14.994125
+   "start": 12.053458333333333,
+   "end": 14.931750000000001
   },
   {
    "scene": "flowers",
    "text": "And the flowers in the park wilted before lunch.",
    "speaker": "narrator",
-   "start": 15.344125000000002,
-   "end": 18.242208333333334
+   "start": 15.28175,
+   "end": 18.179833333333335
   },
   {
    "scene": "know",
    "text": "Something is stealing time. And I know who fixes every clock.",
    "speaker": "kabir",
-   "start": 18.592208333333335,
-   "end": 21.906875000000003
+   "start": 18.529833333333332,
+   "end": 21.8445
   },
   {
    "scene": "shop",
    "text": "Old Mister Kaal. The clock repairman.",
    "speaker": "narrator",
-   "start": 22.256875,
-   "end": 24.751041666666666
+   "start": 22.194499999999998,
+   "end": 24.688666666666663
   },
   {
    "scene": "peek",
    "text": "That night, they peeked through his window.",
    "speaker": "narrator",
-   "start": 25.101041666666667,
-   "end": 27.232791666666667
+   "start": 25.038666666666664,
+   "end": 27.170416666666664
   },
   {
    "scene": "jars",
    "text": "Inside were hundreds of glass jars, glowing like tiny suns.",
    "speaker": "narrator",
-   "start": 27.582791666666665,
-   "end": 31.359166666666667
+   "start": 27.520416666666662,
+   "end": 31.296791666666664
   },
   {
    "scene": "minutes",
-   "text": "Kabir... are those... minutes?",
+   "text": "Stark... are those... minutes?",
    "speaker": "meera",
-   "start": 31.709166666666665,
-   "end": 33.513625
+   "start": 31.64679166666666,
+   "end": 33.30566666666666
   },
   {
    "scene": "turn",
    "text": "Then Mister Kaal looked up. Straight at them.",
    "speaker": "narrator",
-   "start": 34.113625,
-   "end": 36.602875
+   "start": 33.90566666666666,
+   "end": 36.39491666666666
   },
   {
    "scene": "end",
    "text": "Is he a thief? Follow for part two.",
    "speaker": "narrator",
-   "start": 36.952875,
-   "end": 39.304916666666664
+   "start": 36.74491666666666,
+   "end": 39.096958333333326
   }
  ]
 }

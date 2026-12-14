@@ -15,8 +15,7 @@
   {
    "scene": "noticed",
    "speaker": "narrator",
-   "text": "Nobody noticed. Except Kabir.",
-   "say": "Nobody noticed. Except Kabeer."
+   "text": "Nobody noticed. Except Stark."
   },
   {
    "scene": "watch",
@@ -26,8 +25,7 @@
   {
    "scene": "tired",
    "speaker": "meera",
-   "text": "So? Clocks get tired too, Kabir.",
-   "say": "So? Clocks get tired too, Kabeer.",
+   "text": "So? Clocks get tired too, Stark.",
    "gap": 0.5
   },
   {
@@ -64,8 +62,7 @@
   {
    "scene": "minutes",
    "speaker": "meera",
-   "text": "Kabir... are those... minutes?",
-   "say": "Kabeer... are those... minutes?",
+   "text": "Stark... are those... minutes?",
    "gap": 0.6
   },
   {
