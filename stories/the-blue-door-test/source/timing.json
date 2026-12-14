@@ -1,0 +1,103 @@
+{
+ "total": 38.497791666666664,
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Nobody in this town opens the blue door.",
+   "speaker": "narrator",
+   "start": 0.25,
+   "end": 2.9488333333333334
+  },
+  {
+   "scene": "intro",
+   "text": "Nobody... except Meera.",
+   "speaker": "narrator",
+   "start": 3.3988333333333336,
+   "end": 5.087125
+  },
+  {
+   "scene": "kabir",
+   "text": "Meera, stop! People say that door eats kids!",
+   "speaker": "kabir",
+   "start": 5.437125,
+   "end": 7.830875
+  },
+  {
+   "scene": "doors",
+   "text": "Doors don't eat people, Kabir.",
+   "speaker": "meera",
+   "start": 8.180875,
+   "end": 10.06875
+  },
+  {
+   "scene": "probably",
+   "text": "Probably.",
+   "speaker": "meera",
+   "start": 10.61875,
+   "end": 11.349666666666668
+  },
+  {
+   "scene": "open",
+   "text": "She turned the handle, and golden light poured out.",
+   "speaker": "narrator",
+   "start": 11.699666666666667,
+   "end": 14.468208333333333
+  },
+  {
+   "scene": "room",
+   "text": "Inside was everything this town had ever lost.",
+   "speaker": "narrator",
+   "start": 14.818208333333335,
+   "end": 17.728291666666667
+  },
+  {
+   "scene": "ball",
+   "text": "My cricket ball! I lost this in second grade!",
+   "speaker": "kabir",
+   "start": 18.07829166666667,
+   "end": 20.488708333333335
+  },
+  {
+   "scene": "musicbox",
+   "text": "Then Meera saw it. Her mother's old music box.",
+   "speaker": "narrator",
+   "start": 20.838708333333336,
+   "end": 23.77779166666667
+  },
+  {
+   "scene": "cry",
+   "text": "Mom... I thought this was gone forever.",
+   "speaker": "meera",
+   "start": 24.12779166666667,
+   "end": 26.184583333333336
+  },
+  {
+   "scene": "closing",
+   "text": "But behind them, the blue door began to close.",
+   "speaker": "narrator",
+   "start": 26.684583333333336,
+   "end": 29.474583333333335
+  },
+  {
+   "scene": "locked",
+   "text": "Meera! We are locked in!",
+   "speaker": "kabir",
+   "start": 29.824583333333337,
+   "end": 30.991083333333336
+  },
+  {
+   "scene": "twist",
+   "text": "Then, from the dark, a soft voice whispered... welcome home.",
+   "speaker": "narrator",
+   "start": 31.491083333333336,
+   "end": 34.88704166666667
+  },
+  {
+   "scene": "end",
+   "text": "Who is it? Follow for part two.",
+   "speaker": "narrator",
+   "start": 35.23704166666667,
+   "end": 37.34779166666667
+  }
+ ]
+}

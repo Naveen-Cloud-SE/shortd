@@ -8,21 +8,28 @@ from kokoro_onnx import Kokoro
 d = sys.argv[1]
 s = json.load(open(f"{d}/script.json"))
 cast = {"narrator": {"voice": "am_puck", "speed": 1.0, "pitch_semitones": 3}}
-cast.update(s.get("cast", {}))
+PRESETS = json.load(open("/home/claude/tools/voices.json"))
+for who, c in s.get("cast", {}).items():  # a cast entry may be a preset name ("sid") or a full dict
+    cast[who] = dict(PRESETS[c]) if isinstance(c, str) else c
 k = Kokoro("/home/claude/models/kokoro-v1.0.onnx", "/home/claude/models/voices-v1.0.bin")
 SR = 24000
 FX = {"": "",
       "phone": ",highpass=f=350,lowpass=f=3800,vibrato=f=7:d=0.08,aecho=0.8:0.6:18:0.25",
       "robot": ",flanger=delay=2:depth=2:regen=40:speed=0.6,aecho=0.8:0.5:12:0.3,equalizer=f=1800:t=q:w=1:g=3",
       "holo": ",chorus=0.5:0.9:25:0.2:0.25:2,aecho=0.8:0.4:45:0.12,highpass=f=120",
-      "villain": ",aecho=0.8:0.6:30:0.35,equalizer=f=150:t=q:w=1:g=4"}
+      "villain": ",aecho=0.8:0.6:30:0.35,equalizer=f=150:t=q:w=1:g=4",
+      "warm": ",highpass=f=70,equalizer=f=180:t=q:w=1:g=2,equalizer=f=4500:t=q:w=1.5:g=1.2,aecho=0.8:0.5:40:0.06",
+      "bright": ",highpass=f=110,equalizer=f=3200:t=q:w=1.2:g=2"}
 
 
 def say(text, c):
-    a, sr = k.create(text, voice=c["voice"], speed=c.get("speed", 1.0), lang="en-us")
+    v = c["voice"]
+    if isinstance(v, dict):  # blend of Kokoro voices -> one style vector
+        v = sum(w * k.get_voice_style(n) for n, w in v.items())
+    a, sr = k.create(text, voice=v, speed=c.get("speed", 1.0), lang="en-us")
     sf.write("/tmp/_line.wav", a, sr)
     semis = c.get("pitch_semitones", 0)
-    chain = f"rubberband=pitch={2 ** (semis / 12):.4f}:formant=shifted:pitchq=quality,highpass=f=80" + FX[c.get("fx", "")]
+    chain = f"rubberband=pitch={2 ** (semis / 12):.4f}:formant={c.get('formant', 'shifted')}:pitchq=quality,highpass=f=80" + FX[c.get("fx", "")]
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", "/tmp/_line.wav", "-af", chain, "-ar", str(SR), "-ac", "1", "/tmp/_line2.wav"], check=True)
     b, _ = sf.read("/tmp/_line2.wav", dtype="float32")
     e = np.abs(b) > 0.01  # trim edges
@@ -34,7 +41,7 @@ def say(text, c):
 out, timing, t = [np.zeros(int(SR * 0.25), np.float32)], [], 0.25
 for ln in s["lines"]:
     who = ln.get("speaker", "narrator")
-    a = say(ln["text"], cast[who])
+    a = say(ln.get("say", ln["text"]), cast[who])  # "say" = phonetic spelling, captions keep "text"
     dur = len(a) / SR
     timing.append({"scene": ln["scene"], "text": ln["text"], "speaker": who, "start": t, "end": t + dur})
     gap = ln.get("gap", 0.35)

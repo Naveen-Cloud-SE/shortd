@@ -5,6 +5,8 @@ import json, math, os, subprocess, re, cairocffi as cairo
 W, H, FPS = 1080, 1920, 30
 FONT = "Montserrat"
 BG_TOP, BG_BOT = (0.04, 0.06, 0.13), (0.02, 0.10, 0.20)
+BRAND_STROKE = 0  # outline on the channel name (bright backgrounds need it)
+FADE_COL = None  # scene-change fade colour; None = BG_TOP (bright stories set a light colour)
 ACCENT = (1.0, 0.80, 0.20)      # warm yellow
 SKY = (0.35, 0.70, 1.0)
 RED = (1.0, 0.33, 0.33)
@@ -137,10 +139,10 @@ def render(folder, scenes, brand="BEYOND FICTION TV"):
                 # quick fade in at scene start
                 fa = 1 - ease((t - a) / 0.2) if a > 0 else 0
                 if fa > 0:
-                    c.set_source_rgba(*BG_TOP, fa)
+                    c.set_source_rgba(*(FADE_COL or BG_TOP), fa)
                     c.paint()
                 break
-        text(c, brand, W / 2, 120, 34, ACCENT, 0.9)
+        text(c, brand, W / 2, 120, 34, ACCENT, 0.9, stroke=BRAND_STROKE)
         captions(c, chunks, t)
         progress(c, t, total)
         surf.flush()
@@ -164,7 +166,7 @@ def snapshot(folder, scenes, times, out_prefix):
             b = total if i == len(lines) - 1 else lines[i + 1]["start"] - 0.15
             if a <= t < b:
                 c.save(); scenes[ln["scene"]](c, (t - a) / (b - a), t - a, b - a); c.restore()
-        text(c, "BEYOND FICTION TV", W / 2, 120, 34, ACCENT, 0.9)
+        text(c, "BEYOND FICTION TV", W / 2, 120, 34, ACCENT, 0.9, stroke=BRAND_STROKE)
         captions(c, chunks, t)
         progress(c, t, total)
         surf.write_to_png(f"{out_prefix}_{t:05.1f}.png")
@@ -204,6 +206,28 @@ def make_music(total, sr=48000, bpm=104, seed=0, mood="bouncy"):
                 out[i:i + len(tt)] += 0.07 * env * np.sin(2 * np.pi * f / 2 * tt)
         fade = int(sr * 1.5); out[-fade:] *= np.linspace(1, 0, fade)
         return out / np.abs(out).max() * 0.8
+    if mood == "magic":
+        # wonder/mystery: music-box arpeggios (D major -> B minor) over a warm pad, soft low pulse
+        beat = 60 / 84
+        chords = [(293.66, 369.99, 440.0), (246.94, 293.66, 369.99), (196.0, 246.94, 293.66), (220.0, 277.18, 329.63)]
+        for k in range(int(total / (beat / 2)) + 1):
+            t0 = k * beat / 2; ch = chords[int(t0 / (4 * beat)) % 4]
+            f = ch[[0, 1, 2, 1, 2, 0, 1, 2][k % 8]] * 2
+            i = int(t0 * sr)
+            if i >= n: break
+            tt = np.arange(min(int(1.2 * sr), n - i)) / sr
+            env = np.exp(-tt * 4.5) * np.minimum(1, tt / 0.003)
+            out[i:i + len(tt)] += 0.16 * env * (np.sin(2 * np.pi * f * tt) + 0.3 * np.sin(2 * np.pi * f * 3.01 * tt) * np.exp(-tt * 9))
+        for k in range(int(total / (4 * beat)) + 1):
+            ch = chords[k % 4]; i = int(k * 4 * beat * sr)
+            if i >= n: break
+            tt = np.arange(min(int(4 * beat * sr), n - i)) / sr
+            env = np.minimum(1, tt / 0.8) * np.minimum(1, (4 * beat - tt) / 0.8)
+            for f in ch:
+                out[i:i + len(tt)] += 0.08 * env * (np.sin(2 * np.pi * f / 2 * tt) + 0.3 * np.sin(2 * np.pi * f / 2 * 1.003 * tt))
+            out[i:i + len(tt)] += 0.12 * env * np.sin(2 * np.pi * ch[0] / 4 * tt)
+        fade = int(sr * 1.5); out[-fade:] *= np.linspace(1, 0, fade); out[:int(sr * .5)] *= np.linspace(0, 1, int(sr * .5))
+        return out / np.abs(out).max() * 0.8
     beat = 60 / bpm
     keys = [(261.63, [0, 2, 4, 7, 9]), (293.66, [0, 2, 4, 7, 9]), (246.94, [0, 3, 5, 7, 10])]
     root, scale = keys[seed % len(keys)]
@@ -240,7 +264,7 @@ def make_music(total, sr=48000, bpm=104, seed=0, mood="bouncy"):
     return out / np.abs(out).max() * 0.8
 
 
-def finish(folder, tmp, total, music=True, seed=None, mood="bouncy", pops=True):
+def finish(folder, tmp, total, music=True, seed=None, mood="bouncy", pops=True, extra_sfx=None, music_gain=None):
     """Mix voice + original music (ducked under the voice) + scene-change pops; mux; final.mp4 at -14 LUFS."""
     import numpy as np, soundfile as sf
     sr = 48000
@@ -258,6 +282,10 @@ def finish(folder, tmp, total, music=True, seed=None, mood="bouncy", pops=True):
         for ln in tm["lines"][1:]:
             i = int(max(0, ln["start"] - 0.2) * sr); j = min(len(sfx), i + len(pop)); sfx[i:j] += 0.5 * pop[:j - i]
         i = int(tm["lines"][-1]["start"] * sr); j = min(len(sfx), i + len(done)); sfx[i:j] += 0.4 * done[:j - i]
+    if extra_sfx:  # story-specific effects: callable(sr, n, timing) -> array
+        sfx += extra_sfx(sr, len(sfx), tm)
+    if music_gain is not None:  # per-sample music level (e.g. drop the music for a twist)
+        m, _ = sf.read(f"{folder}/_music.wav"); sf.write(f"{folder}/_music.wav", m * music_gain(sr, len(m), tm), sr)
     sf.write(f"{folder}/_sfx.wav", sfx, sr)
     out = f"{folder}/_final.tmp.mp4"
     fc = ("[1:a]volume=1.0,apad[v];[2:a]volume=0.28[m];[3:a]volume=0.5[s];"

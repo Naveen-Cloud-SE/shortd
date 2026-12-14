@@ -1,0 +1,6 @@
+{
+ "_note": "Channel's own original voices (Kokoro blends + processing). Locked by Naveen 2026-12-14: Sid = narrator (version B).",
+ "sid":    {"voice": {"am_eric": 0.5, "am_echo": 0.5}, "speed": 0.93, "pitch_semitones": 0, "fx": "warm"},
+ "chitti": {"voice": {"am_puck": 1.0}, "speed": 1.08, "pitch_semitones": 5, "formant": "preserved", "fx": "bright"},
+ "meera":  {"voice": {"af_sky": 0.6, "af_bella": 0.4}, "speed": 1.05, "pitch_semitones": 3, "formant": "preserved", "fx": "bright"}
+}

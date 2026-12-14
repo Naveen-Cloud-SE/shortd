@@ -103,11 +103,16 @@ PEOPLE = {
                   iris=(0.30, 0.18, 0.10), grey=0.0, mustache=False, glasses=False, height=1.0, build=1.0),
     "dad": dict(skin=(0.72, 0.50, 0.36), hair=(0.15, 0.13, 0.13), shirt=(0.88, 0.78, 0.58), pants=(0.36, 0.26, 0.20),
                 iris=(0.22, 0.14, 0.08), grey=0.55, mustache=True, glasses=True, height=0.97, build=1.12),
+    # The Blue Door kids (bright palette)
+    "meera": dict(skin=(0.86, 0.64, 0.50), hair=(0.12, 0.07, 0.07), shirt=(0.99, 0.76, 0.18), pants=(0.22, 0.52, 0.86),
+                  iris=(0.32, 0.18, 0.10), grey=0.0, mustache=False, glasses=False, height=1.0, build=0.92, style="long"),
+    "kabir": dict(skin=(0.78, 0.55, 0.40), hair=(0.07, 0.05, 0.06), shirt=(0.95, 0.30, 0.30), pants=(0.20, 0.30, 0.45),
+                  iris=(0.28, 0.16, 0.08), grey=0.0, mustache=False, glasses=False, height=0.96, build=1.0, style="messy"),
 }
 
 
 def person(c, x, y, s=1.0, kind="arjun", t=None, emotion="neutral", talk=0.0, blink_seed=0.0, tears=0.0,
-           backpack=False, walk=0.0, look=0.0, arm_out=0.0, light=1.0):
+           backpack=False, walk=0.0, look=0.0, arm_out=0.0, light=1.0, arm_l=0.0, sweat=0.0):
     """A standing character, feet at (x,y). emotion: neutral, angry, sad, shock, smile, cry.
     look: -1 left .. 1 right (pupils + slight head turn). light: 0..1 brightness of the key light."""
     if t is None: t = T_ABS[0]
@@ -120,6 +125,12 @@ def person(c, x, y, s=1.0, kind="arjun", t=None, emotion="neutral", talk=0.0, bl
     soft_shadow(c, 0, 0, 150 * b, 28, 0.4)
     sw = math.sin(t * 6.5) * walk
     breathe = 4 * math.sin(t * 1.8)
+    style = P.get("style", "")
+    if style == "long":  # long hair falls behind the shoulders
+        c.save(); c.translate(6 * look, -650 + breathe)
+        c.new_path(); rrect(c, -128, -200, 256, 330, 90)
+        g = cairo.LinearGradient(0, -200, 0, 130); g.add_color_stop_rgb(0, *lit(hair, 0.15)); g.add_color_stop_rgb(1, *hair)
+        c.set_source(g); c.fill(); c.restore()
     # legs
     for side, ph in ((-1, 1), (1, -1)):
         c.set_line_cap(cairo.LINE_CAP_ROUND); c.set_line_width(46)
@@ -148,7 +159,7 @@ def person(c, x, y, s=1.0, kind="arjun", t=None, emotion="neutral", talk=0.0, bl
     for side in (-1, 1):
         c.set_line_cap(cairo.LINE_CAP_ROUND); c.set_line_width(40)
         sx = side * (tw - 12)
-        out = arm_out if side == 1 else 0
+        out = arm_out if side == 1 else arm_l
         hx, hy = sx + side * (24 + 60 * out) - side * 30 * sw, -330 - 200 * out
         g = cairo.LinearGradient(sx - 20, 0, sx + 20, 0)
         g.add_color_stop_rgb(0, *lit(shirt, 0.1)); g.add_color_stop_rgb(1, *dk(shirt, 0.25))
@@ -172,7 +183,20 @@ def person(c, x, y, s=1.0, kind="arjun", t=None, emotion="neutral", talk=0.0, bl
     c.set_source(g); c.fill_preserve(); c.set_source_rgba(*dk(skin, 0.5), 0.5); c.set_line_width(4); c.stroke()
     # front hair
     c.new_path()
-    if kind == "arjun":  # swept fringe
+    if style == "long":  # centre parting, soft side curtains
+        c.move_to(-116, hy + 20)
+        c.curve_to(-128, hy - 100, -40, hy - 150, 0, hy - 128)
+        c.curve_to(40, hy - 150, 128, hy - 100, 116, hy + 20)
+        c.curve_to(105, hy - 40, 60, hy - 95, 8, hy - 105)
+        c.line_to(-8, hy - 105)
+        c.curve_to(-60, hy - 95, -105, hy - 40, -116, hy + 20)
+    elif style == "messy":  # rounded tufts
+        c.move_to(-114, hy + 0)
+        for i, (dx, dy) in enumerate(((-120, hy - 95), (-80, hy - 150), (-20, hy - 165), (40, hy - 160), (95, hy - 130), (122, hy - 60))):
+            c.curve_to(dx - 30, dy + 10, dx - 10, dy - 25, dx + 10, dy - 5)
+        c.curve_to(118, hy - 30, 110, hy - 10, 114, hy + 0)
+        c.curve_to(90, hy - 70, 30, hy - 80, 0, hy - 72); c.curve_to(-40, hy - 82, -95, hy - 60, -114, hy + 0)
+    elif kind == "arjun":  # swept fringe
         c.move_to(-114, hy + 5)
         c.curve_to(-125, hy - 90, -60, hy - 150, 20, hy - 140)
         c.curve_to(95, hy - 132, 130, hy - 80, 118, hy - 20)
@@ -185,7 +209,12 @@ def person(c, x, y, s=1.0, kind="arjun", t=None, emotion="neutral", talk=0.0, bl
     g = cairo.LinearGradient(0, hy - 130, 0, hy - 10)
     g.add_color_stop_rgb(0, *lit(hair, 0.25)); g.add_color_stop_rgb(1, *hair)
     c.set_source(g); c.fill()
-    if kind == "arjun":  # hair strands
+    if style == "long":  # flower clip
+        for a in range(5):
+            ang = a * 2 * math.pi / 5
+            c.set_source_rgb(1.0, 0.45, 0.6); c.arc(78 + 14 * math.cos(ang), hy - 92 + 14 * math.sin(ang), 11, 0, 2 * math.pi); c.fill()
+        c.set_source_rgb(1, 0.9, 0.3); c.arc(78, hy - 92, 8, 0, 2 * math.pi); c.fill()
+    if kind == "arjun" or style:  # hair strands
         c.set_source_rgba(1, 1, 1, 0.12); c.set_line_width(5)
         for dx in (-40, 0, 40):
             c.move_to(dx - 30, hy - 120); c.curve_to(dx, hy - 115, dx + 30, hy - 95, dx + 50, hy - 70); c.stroke()
@@ -207,6 +236,9 @@ def person(c, x, y, s=1.0, kind="arjun", t=None, emotion="neutral", talk=0.0, bl
         c.set_source_rgb(0.03, 0.02, 0.02); c.arc(8 * look, 2, er * 0.32, 0, 2 * math.pi); c.fill()
         c.set_source_rgb(1, 1, 1); c.arc(8 * look + 6, -5, 6, 0, 2 * math.pi); c.fill()
         c.restore()
+        if style == "long" and blink > 0.5:  # lashes
+            c.set_source_rgb(0.08, 0.05, 0.05); c.set_line_width(5)
+            c.move_to(ex + side * 22, ey - er + 4); c.line_to(ex + side * 34, ey - er - 6); c.stroke()
         if blink < 0.5:
             c.set_source_rgb(*dk(skin, 0.5)); c.set_line_width(5); c.move_to(ex - 26, ey); c.curve_to(ex - 10, ey + 8, ex + 10, ey + 8, ex + 26, ey); c.stroke()
         # brows
@@ -247,6 +279,10 @@ def person(c, x, y, s=1.0, kind="arjun", t=None, emotion="neutral", talk=0.0, bl
         else:
             c.move_to(-16, mouth_y + 2); c.line_to(16, mouth_y + 2)
         c.stroke()
+    if sweat > 0:  # comic sweat drop
+        c.set_source_rgba(0.55, 0.82, 1, sweat)
+        sx_, sy_ = 112, hy - 60 + 10 * math.sin(t * 3)
+        c.move_to(sx_, sy_ - 26); c.curve_to(sx_ + 16, sy_, sx_ + 14, sy_ + 18, sx_, sy_ + 18); c.curve_to(sx_ - 14, sy_ + 18, sx_ - 16, sy_, sx_, sy_ - 26); c.fill()
     # tears
     if tears > 0:
         for side in (-1, 1):
@@ -310,7 +346,7 @@ def end_question(c, p, t, q, sub="Comment your answer below"):
     text(c, "FOLLOW  +", W / 2, 1070, 50, WHITE, k2)
 
 
-def run(folder, raw, mood="sad"):
+def run(folder, raw, mood="sad", **fin):
     tm = load_audio(folder)
     starts = [ln["start"] for ln in tm["lines"]]
 
@@ -325,4 +361,4 @@ def run(folder, raw, mood="sad"):
         snapshot(folder, scenes, [float(x) for x in sys.argv[3:]], f"{folder}/snap")
     else:
         tmp, total = render(folder, scenes)
-        print(finish(folder, tmp, total, mood=mood, pops=False))
+        print(finish(folder, tmp, total, mood=mood, pops=False, **fin))
