@@ -73,5 +73,24 @@
   "pitch_semitones": 4,
   "formant": "preserved",
   "fx": "bright"
+ },
+ "tara": {
+  "voice": {
+   "af_sky": 0.6,
+   "af_heart": 0.4
+  },
+  "speed": 0.98,
+  "pitch_semitones": 4,
+  "formant": "preserved",
+  "fx": "bright"
+ },
+ "teacher": {
+  "voice": {
+   "af_heart": 0.6,
+   "af_nicole": 0.4
+  },
+  "speed": 0.95,
+  "pitch_semitones": 0,
+  "fx": "warm"
  }
 }

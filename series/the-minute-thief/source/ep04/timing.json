@@ -1,0 +1,89 @@
+{
+ "total": 39.713375,
+ "lines": [
+  {
+   "scene": "burst",
+   "text": "Crack! The stolen minutes burst into the air.",
+   "speaker": "narrator",
+   "start": 0.25,
+   "end": 2.6922916666666667
+  },
+  {
+   "scene": "frozen",
+   "text": "Outside, the whole town froze. Mid step. Mid laugh.",
+   "speaker": "narrator",
+   "start": 3.042291666666667,
+   "end": 6.159791666666667
+  },
+  {
+   "scene": "stopped",
+   "text": "Meera! Nobody is moving! Time has stopped!",
+   "speaker": "stark",
+   "start": 6.509791666666667,
+   "end": 8.653166666666667
+  },
+  {
+   "scene": "light",
+   "text": "Only one light was still on. Upstairs.",
+   "speaker": "narrator",
+   "start": 9.003166666666667,
+   "end": 11.563666666666666
+  },
+  {
+   "scene": "bed",
+   "text": "There, in a small bed, was a girl named Tara.",
+   "speaker": "narrator",
+   "start": 11.913666666666668,
+   "end": 14.658791666666668
+  },
+  {
+   "scene": "quiet",
+   "text": "Papa? Why is everything so quiet?",
+   "speaker": "tara",
+   "start": 15.008791666666667,
+   "end": 17.226583333333334
+  },
+  {
+   "scene": "sorry",
+   "text": "I'm sorry, my little star. I only wanted more time with you.",
+   "speaker": "kaal",
+   "start": 17.576583333333335,
+   "end": 21.690541666666668
+  },
+  {
+   "scene": "real",
+   "text": "Papa, I don't want stolen time. I want real time. With you.",
+   "speaker": "tara",
+   "start": 22.04054166666667,
+   "end": 25.670500000000004
+  },
+  {
+   "scene": "cried",
+   "text": "Mister Kaal cried for the first time in years.",
+   "speaker": "narrator",
+   "start": 26.270500000000002,
+   "end": 29.074625
+  },
+  {
+   "scene": "idea",
+   "text": "Wait! What if people give their minutes, instead of losing them?",
+   "speaker": "stark",
+   "start": 29.424625000000002,
+   "end": 32.347458333333336
+  },
+  {
+   "scene": "town",
+   "text": "Then we need the whole town. Before midnight ends.",
+   "speaker": "meera",
+   "start": 32.69745833333334,
+   "end": 35.33654166666667
+  },
+  {
+   "scene": "end",
+   "text": "Would you give one minute to Tara? Comment below.",
+   "speaker": "narrator",
+   "start": 35.68654166666667,
+   "end": 38.563375
+  }
+ ]
+}

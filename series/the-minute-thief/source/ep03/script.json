@@ -1,0 +1,75 @@
+{
+ "title": "The Minute Thief - Part 3: The Secret",
+ "cast": {
+  "narrator": "sid",
+  "meera": "meera",
+  "stark": "stark",
+  "kaal": "kaal",
+  "tara": "tara",
+  "teacher": "teacher"
+ },
+ "lines": [
+  {
+   "scene": "open",
+   "speaker": "narrator",
+   "text": "At midnight, the shop door was already open."
+  },
+  {
+   "scene": "tea",
+   "speaker": "kaal",
+   "text": "I knew you would come together. Sit. Have some tea."
+  },
+  {
+   "scene": "angry",
+   "speaker": "stark",
+   "text": "Where is my watch? And why are you stealing time?"
+  },
+  {
+   "scene": "photo",
+   "speaker": "narrator",
+   "text": "Mister Kaal slowly turned a photo toward them.",
+   "say": "Mister Kaahl slowly turned a photo toward them."
+  },
+  {
+   "scene": "tara",
+   "speaker": "kaal",
+   "text": "This is my daughter, Tara. The doctors gave her only a few days."
+  },
+  {
+   "scene": "jars",
+   "speaker": "narrator",
+   "text": "So every night, he took three minutes from every clock in town."
+  },
+  {
+   "scene": "math",
+   "speaker": "kaal",
+   "text": "Three minutes from everyone is one more day for her."
+  },
+  {
+   "scene": "dying",
+   "speaker": "meera",
+   "text": "But the flowers are dying. The whole town is getting tired."
+  },
+  {
+   "scene": "cannot",
+   "speaker": "kaal",
+   "text": "I know. And I cannot stop.",
+   "gap": 0.6
+  },
+  {
+   "scene": "bell",
+   "speaker": "narrator",
+   "text": "Then, the tower bell rang thirteen times."
+  },
+  {
+   "scene": "crack",
+   "speaker": "narrator",
+   "text": "And one by one, the jars began to crack."
+  },
+  {
+   "scene": "end",
+   "speaker": "narrator",
+   "text": "Is he a villain, or a father? Comment below."
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "total": 44.67274999999999,
+ "lines": [
+  {
+   "scene": "bell",
+   "text": "So Stark climbed the clock tower, and rang the bell.",
+   "speaker": "narrator",
+   "start": 0.25,
+   "end": 3.1456666666666666
+  },
+  {
+   "scene": "wake",
+   "text": "The frozen town woke up, blinking and confused.",
+   "speaker": "narrator",
+   "start": 3.4956666666666667,
+   "end": 6.6377500000000005
+  },
+  {
+   "scene": "confess",
+   "text": "I took your minutes. I am sorry. My daughter needed time.",
+   "speaker": "kaal",
+   "start": 6.98775,
+   "end": 10.387916666666667
+  },
+  {
+   "scene": "silence",
+   "text": "Nobody spoke. Then Meera's teacher stepped forward.",
+   "speaker": "narrator",
+   "start": 10.737916666666667,
+   "end": 13.659083333333333
+  },
+  {
+   "scene": "give",
+   "text": "Take one of mine. Not stolen. Given.",
+   "speaker": "teacher",
+   "start": 14.009083333333333,
+   "end": 16.5715
+  },
+  {
+   "scene": "another",
+   "text": "Then another. And another. The whole town gave one minute.",
+   "speaker": "narrator",
+   "start": 16.921499999999998,
+   "end": 20.105791666666665
+  },
+  {
+   "scene": "sky",
+   "text": "Thousands of minutes rose into the sky like golden fireflies.",
+   "speaker": "narrator",
+   "start": 20.455791666666666,
+   "end": 24.323125
+  },
+  {
+   "scene": "fixed",
+   "text": "The clocks fixed themselves. The flowers bloomed again.",
+   "speaker": "narrator",
+   "start": 24.673125,
+   "end": 27.731583333333333
+  },
+  {
+   "scene": "sun",
+   "text": "And Tara walked into the sunlight, for the first time in months.",
+   "speaker": "narrator",
+   "start": 28.08158333333333,
+   "end": 31.574458333333332
+  },
+  {
+   "scene": "thanks",
+   "text": "Thank you, everyone!",
+   "speaker": "tara",
+   "start": 31.92445833333333,
+   "end": 33.24966666666666
+  },
+  {
+   "scene": "watch",
+   "text": "That evening, Stark found his watch, with a tiny note.",
+   "speaker": "narrator",
+   "start": 33.599666666666664,
+   "end": 36.63079166666667
+  },
+  {
+   "scene": "note",
+   "text": "Thank you for noticing. I added one minute. Just for you.",
+   "speaker": "kaal",
+   "start": 36.98079166666666,
+   "end": 40.54662499999999
+  },
+  {
+   "scene": "end",
+   "text": "Who would you give one minute to? Comment below.",
+   "speaker": "narrator",
+   "start": 40.89662499999999,
+   "end": 43.522749999999995
+  }
+ ]
+}

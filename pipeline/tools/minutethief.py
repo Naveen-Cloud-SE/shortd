@@ -80,14 +80,18 @@ def flowers(c, t, wilt, y0, s, n=14, x0=40, dx=78):
             c.set_source_rgba(0.85, 0.55, 0.55, 0.7 * (1 - k)); c.arc(x0 + (i * 97) % (n * dx), y0 - 120 + 200 * k, 8, 0, 7); c.fill()
 
 
-def wrist(c, x, y, s, t, minutes):
+def wrist(c, x, y, s, t, minutes, watch=True):
     """Kabir's forearm coming in from the bottom right with a big wristwatch."""
     c.save(); c.translate(x, y); c.rotate(-0.35); c.scale(s, s)
     skin = PEOPLE["kabir"]["skin"]
     c.new_path(); rrect(c, -60, -10, 900, 190, 95); shaded(c, skin, -60, -10, 840, 180, 0.12, 0.22)
     c.set_source(cairo.SolidPattern(*PEOPLE["kabir"]["shirt"])); rrect(c, 520, -40, 400, 250, 60); c.fill()  # red sleeve
-    c.new_path(); rrect(c, 120, -70, 150, 300, 30); shaded(c, (0.18, 0.40, 0.85), 120, -70, 270, 230)  # strap
+    if watch:
+        c.new_path(); rrect(c, 120, -70, 150, 300, 30); shaded(c, (0.18, 0.40, 0.85), 120, -70, 270, 230)  # strap
+    else:
+        c.set_source_rgba(1, 1, 1, 0.35); rrect(c, 140, -10, 110, 190, 20); c.fill()  # pale strap mark
     c.restore()
+    if not watch: return
     c.save(); c.translate(x + 165 * s, y - 15 * s)
     glow(c, 0, 0, 260 * s, (1, 1, 0.9), 0.35)
     clock_face(c, 0, 0, 125 * s, minutes, col=(0.98, 0.99, 1.0), rim=(0.75, 0.78, 0.85))
@@ -147,3 +151,129 @@ def shop_inside(c, t, dim=0.0, kaal_light=1.0):
     dust(c, t, 40, (1, 0.92, 0.6), 0.6)
     if dim > 0:
         c.set_source_rgba(0.18, 0.12, 0.32, dim); c.paint()
+
+
+# ---------------- Parts 2-5 assets ----------------
+def night_tower_town(c, t, minutes=6 * 60 - 12, jitter=1.0):
+    town_night(c, t)
+    clock_tower(c, W / 2, 1320, 0.95, t, minutes, jitter, night=True)
+
+
+def street_lamp(c, x, y, s, t):
+    c.save(); c.translate(x, y); c.scale(s, s)
+    c.set_source_rgb(0.2, 0.2, 0.28); c.set_line_width(16); c.move_to(0, 0); c.line_to(0, -420); c.stroke()
+    glow(c, 0, -440, 220, (1, 0.85, 0.45), 0.55); c.set_source_rgb(1, 0.9, 0.6); c.arc(0, -440, 26, 0, 7); c.fill()
+    c.restore()
+
+
+def freeze(c, a):
+    c.set_source_rgba(0.55, 0.70, 0.98, 0.4 * a); c.paint()
+
+
+def lantern(c, x, y, s):
+    glow(c, x, y, 260 * s, (1, 0.8, 0.4), 0.6)
+    c.set_source_rgb(0.3, 0.2, 0.12); rrect(c, x - 30 * s, y - 45 * s, 60 * s, 90 * s, 10 * s); c.fill()
+    c.set_source_rgb(1, 0.88, 0.5); rrect(c, x - 22 * s, y - 35 * s, 44 * s, 70 * s, 8 * s); c.fill()
+
+
+def paper_note(c, x, y, s, lines, a=1.0, rot=-0.04):
+    c.save(); c.translate(x, y); c.rotate(rot); c.scale(s, s)
+    c.set_source_rgba(0, 0, 0, 0.18 * a); rrect(c, -290, -190, 600, 400, 12); c.fill()
+    c.set_source_rgba(1, 0.97, 0.86, a); rrect(c, -300, -200, 600, 400, 12); c.fill()
+    c.set_source_rgba(0.85, 0.3, 0.3, a); c.arc(0, -180, 16, 0, 7); c.fill()
+    for i, ln in enumerate(lines):
+        text(c, ln, 0, -90 + i * 90, 58, (0.25, 0.15, 0.10), a)
+    c.restore()
+
+
+def wood_door(c, t, note_lines=None, note_a=1.0, note_s=0.55):
+    g = cairo.LinearGradient(0, 0, 0, H); g.add_color_stop_rgb(0, 0.98, 0.90, 0.72); g.add_color_stop_rgb(1, 0.90, 0.78, 0.60)
+    c.set_source(g); c.paint()
+    c.new_path(); rrect(c, 170, 160, 740, 1500, 30); shaded(c, (0.55, 0.32, 0.20), 170, 160, 910, 1660, 0.15, 0.25)
+    c.set_source_rgba(1, 1, 1, 0.15); c.set_line_width(10)
+    for y0 in (240, 900):
+        rrect(c, 250, y0, 260, 560, 20); c.stroke(); rrect(c, 570, y0, 260, 560, 20); c.stroke()
+    c.new_path(); c.arc(820, 960, 26, 0, 7); shaded(c, (1, 0.82, 0.3), 794, 934, 846, 986, 0.3, 0.3)
+    if note_lines:
+        paper_note(c, 540, 620, note_s, note_lines, note_a)
+
+
+def photo_frame(c, x, y, s, t):
+    c.save(); c.translate(x, y); c.scale(s, s)
+    glow(c, 0, 0, 420, (1, 0.85, 0.55), 0.35)
+    c.new_path(); rrect(c, -230, -300, 460, 600, 20); shaded(c, (0.85, 0.62, 0.25), -230, -300, 230, 300, 0.3, 0.3)
+    c.save(); rrect(c, -190, -260, 380, 520, 10); c.clip()
+    g = cairo.LinearGradient(0, -260, 0, 260); g.add_color_stop_rgb(0, 0.75, 0.88, 1); g.add_color_stop_rgb(1, 1, 0.85, 0.80)
+    c.set_source(g); c.paint()
+    person(c, 0, 1000, 1.45, "tara", t=t, emotion="smile", blink_seed=0.1)
+    c.set_source_rgba(1, 0.85, 0.6, 0.18); c.paint()
+    c.restore(); c.restore()
+
+
+def cracks(c, x, y, s, k, seed=0):
+    if k <= 0: return
+    c.save(); c.translate(x, y); c.scale(s, s)
+    c.set_source_rgba(1, 1, 1, 0.9); c.set_line_width(4)
+    rng = np.random.default_rng(seed)
+    for b in range(3):
+        px, py = 0, -70; ang = rng.uniform(0, 6.28)
+        c.move_to(px, py)
+        for _ in range(int(2 + 4 * k)):
+            ang += rng.uniform(-0.8, 0.8); px += 16 * math.cos(ang); py += 16 * math.sin(ang); c.line_to(px, py)
+        c.stroke()
+    c.restore()
+
+
+def orbs(c, t, pts, k, a=1.0, r=22):
+    """pts: list of (x0, y0, x1, y1). k: 0..1 travel."""
+    for i, (x0, y0, x1, y1) in enumerate(pts):
+        kk = min(1, max(0, k * 1.4 - i * 0.4 / max(1, len(pts))))
+        x = x0 + (x1 - x0) * kk + 20 * math.sin(t * 3 + i); y = y0 + (y1 - y0) * kk - 120 * math.sin(math.pi * kk)
+        glow(c, x, y, r * 4, (1, 0.85, 0.4), 0.55 * a)
+        c.set_source_rgba(1, 0.97, 0.8, a); c.arc(x, y, r, 0, 7); c.fill()
+
+
+def crowd(c, t, y, s, frozen=0.0, kinds=("villager", "teacher", "dad", "mom", "arjun", "villager", "mom"), x0=60, dx=160, look=0.0, emo="neutral"):
+    for i, k in enumerate(kinds):
+        tt = 0.0 if frozen > 0.5 else t
+        person(c, x0 + i * dx, y + (i % 2) * 30, s * (0.95 + 0.05 * (i % 3)), k, t=tt + i * 0.7, emotion=emo,
+               look=look if look else (0.6 if i < len(kinds) / 2 else -0.6), blink_seed=i * 0.37)
+
+
+def bell_rings(c, x, y, t, k):
+    for i in range(3):
+        rr = 80 + ((t * 300 + i * 90) % 270)
+        c.set_source_rgba(1, 0.9, 0.5, k * (1 - (rr - 80) / 270)); c.set_line_width(10)
+        c.arc(x, y, rr, 0, 7); c.stroke()
+
+
+def bulb(c, x, y, s, a):
+    glow(c, x, y, 160 * s, (1, 0.95, 0.5), 0.7 * a)
+    c.set_source_rgba(1, 0.95, 0.55, a); c.arc(x, y, 50 * s, 0, 7); c.fill()
+    c.set_source_rgba(0.5, 0.5, 0.55, a); rrect(c, x - 26 * s, y + 40 * s, 52 * s, 40 * s, 8 * s); c.fill()
+
+
+def tara_room(c, t):
+    bedroom(c, t, box=False)
+    c.new_path(); rrect(c, 160, 1320, 760, 380, 40); shaded(c, (0.62, 0.42, 0.30), 160, 1320, 920, 1700)  # bed frame
+    c.new_path(); rrect(c, 380, 1130, 320, 150, 60); shaded(c, (1, 1, 1), 380, 1130, 700, 1280, 0.05, 0.1)  # pillow
+
+
+def tara_in_bed(c, x, y, s, t, **kw):
+    person(c, x, y, s, "tara", t=t, **kw)
+    c.new_path(); rrect(c, x - 330 * s / 0.8, y - 300 * s, 660 * s / 0.8, 420 * s, 50 * s)
+    shaded(c, (0.98, 0.68, 0.78), x - 330 * s / 0.8, y - 300 * s, x + 330 * s / 0.8, y + 120 * s, 0.15, 0.2)
+    c.set_source_rgba(1, 1, 1, 0.5)
+    for i in range(5):
+        c.arc(x - 250 * s + i * 125 * s, y - 180 * s, 14 * s, 0, 7); c.fill()
+
+
+def table_watch(c, t, note=True):
+    g = cairo.LinearGradient(0, 0, 0, H); g.add_color_stop_rgb(0, 1.0, 0.92, 0.76); g.add_color_stop_rgb(1, 0.88, 0.70, 0.50)
+    c.set_source(g); c.paint()
+    c.new_path(); c.rectangle(-50, 1000, W + 100, 920); shaded(c, (0.78, 0.55, 0.36), -50, 1000, W + 50, H, 0.1, 0.2)
+    glow(c, 360, 1300, 300, (1, 0.95, 0.75), 0.5)
+    c.set_source_rgb(0.18, 0.40, 0.85); rrect(c, 300, 1050, 120, 500, 30); c.fill()
+    clock_face(c, 360, 1300, 130, 18 * 60 + 1, col=(0.98, 0.99, 1.0), rim=(0.75, 0.78, 0.85))
+    if note:
+        paper_note(c, 760, 1320, 0.5, ["Thank you", "for noticing.", "+1 min  - K"], 1, 0.08)

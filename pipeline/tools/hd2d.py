@@ -110,6 +110,12 @@ PEOPLE = {
                 iris=(0.32, 0.18, 0.10), grey=0.0, mustache=False, glasses=False, height=1.1, build=0.95, style="long"),
     "kaal": dict(skin=(0.74, 0.52, 0.38), hair=(0.86, 0.86, 0.88), shirt=(0.58, 0.36, 0.22), pants=(0.30, 0.25, 0.22),
                  iris=(0.20, 0.14, 0.10), grey=0.0, mustache=True, glasses=True, height=0.95, build=1.06, mcol=(0.88, 0.88, 0.9)),
+    "tara": dict(skin=(0.88, 0.68, 0.55), hair=(0.20, 0.10, 0.08), shirt=(0.55, 0.80, 1.0), pants=(0.95, 0.60, 0.70),
+                 iris=(0.30, 0.18, 0.10), grey=0.0, mustache=False, glasses=False, height=0.9, build=0.9, style="long"),
+    "teacher": dict(skin=(0.80, 0.58, 0.44), hair=(0.25, 0.15, 0.12), shirt=(0.30, 0.70, 0.60), pants=(0.25, 0.40, 0.55),
+                    iris=(0.25, 0.15, 0.10), grey=0.3, mustache=False, glasses=True, height=1.05, build=1.0, style="long"),
+    "villager": dict(skin=(0.70, 0.50, 0.36), hair=(0.10, 0.08, 0.08), shirt=(0.95, 0.60, 0.25), pants=(0.30, 0.30, 0.40),
+                     iris=(0.25, 0.15, 0.10), grey=0.0, mustache=True, glasses=False, height=1.02, build=1.05),
     "kabir": dict(skin=(0.78, 0.55, 0.40), hair=(0.07, 0.05, 0.06), shirt=(0.95, 0.30, 0.30), pants=(0.20, 0.30, 0.45),
                   iris=(0.28, 0.16, 0.08), grey=0.0, mustache=False, glasses=False, height=0.96, build=1.0, style="messy"),
 }
@@ -372,3 +378,5 @@ def run(folder, raw, mood="sad", **fin):
     else:
         tmp, total = render(folder, scenes)
         print(finish(folder, tmp, total, mood=mood, pops=False, **fin))
+
+PEOPLE["stark"] = PEOPLE["kabir"]

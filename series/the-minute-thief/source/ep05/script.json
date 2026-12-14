@@ -1,0 +1,78 @@
+{
+ "title": "The Minute Thief - Part 5: The Gift of Time",
+ "cast": {
+  "narrator": "sid",
+  "meera": "meera",
+  "stark": "stark",
+  "kaal": "kaal",
+  "tara": "tara",
+  "teacher": "teacher"
+ },
+ "lines": [
+  {
+   "scene": "bell",
+   "speaker": "narrator",
+   "text": "So Stark climbed the clock tower, and rang the bell."
+  },
+  {
+   "scene": "wake",
+   "speaker": "narrator",
+   "text": "The frozen town woke up, blinking and confused."
+  },
+  {
+   "scene": "confess",
+   "speaker": "kaal",
+   "text": "I took your minutes. I am sorry. My daughter needed time."
+  },
+  {
+   "scene": "silence",
+   "speaker": "narrator",
+   "text": "Nobody spoke. Then Meera's teacher stepped forward."
+  },
+  {
+   "scene": "give",
+   "speaker": "teacher",
+   "text": "Take one of mine. Not stolen. Given."
+  },
+  {
+   "scene": "another",
+   "speaker": "narrator",
+   "text": "Then another. And another. The whole town gave one minute."
+  },
+  {
+   "scene": "sky",
+   "speaker": "narrator",
+   "text": "Thousands of minutes rose into the sky like golden fireflies."
+  },
+  {
+   "scene": "fixed",
+   "speaker": "narrator",
+   "text": "The clocks fixed themselves. The flowers bloomed again."
+  },
+  {
+   "scene": "sun",
+   "speaker": "narrator",
+   "text": "And Tara walked into the sunlight, for the first time in months."
+  },
+  {
+   "scene": "thanks",
+   "speaker": "tara",
+   "text": "Thank you, everyone!"
+  },
+  {
+   "scene": "watch",
+   "speaker": "narrator",
+   "text": "That evening, Stark found his watch, with a tiny note."
+  },
+  {
+   "scene": "note",
+   "speaker": "kaal",
+   "text": "Thank you for noticing. I added one minute. Just for you."
+  },
+  {
+   "scene": "end",
+   "speaker": "narrator",
+   "text": "Who would you give one minute to? Comment below."
+  }
+ ]
+}

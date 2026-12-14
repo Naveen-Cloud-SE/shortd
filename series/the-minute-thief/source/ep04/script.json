@@ -1,0 +1,75 @@
+{
+ "title": "The Minute Thief - Part 4: Frozen",
+ "cast": {
+  "narrator": "sid",
+  "meera": "meera",
+  "stark": "stark",
+  "kaal": "kaal",
+  "tara": "tara",
+  "teacher": "teacher"
+ },
+ "lines": [
+  {
+   "scene": "burst",
+   "speaker": "narrator",
+   "text": "Crack! The stolen minutes burst into the air."
+  },
+  {
+   "scene": "frozen",
+   "speaker": "narrator",
+   "text": "Outside, the whole town froze. Mid step. Mid laugh."
+  },
+  {
+   "scene": "stopped",
+   "speaker": "stark",
+   "text": "Meera! Nobody is moving! Time has stopped!"
+  },
+  {
+   "scene": "light",
+   "speaker": "narrator",
+   "text": "Only one light was still on. Upstairs."
+  },
+  {
+   "scene": "bed",
+   "speaker": "narrator",
+   "text": "There, in a small bed, was a girl named Tara."
+  },
+  {
+   "scene": "quiet",
+   "speaker": "tara",
+   "text": "Papa? Why is everything so quiet?"
+  },
+  {
+   "scene": "sorry",
+   "speaker": "kaal",
+   "text": "I'm sorry, my little star. I only wanted more time with you."
+  },
+  {
+   "scene": "real",
+   "speaker": "tara",
+   "text": "Papa, I don't want stolen time. I want real time. With you.",
+   "gap": 0.6
+  },
+  {
+   "scene": "cried",
+   "speaker": "narrator",
+   "text": "Mister Kaal cried for the first time in years.",
+   "say": "Mister Kaahl cried for the first time in years."
+  },
+  {
+   "scene": "idea",
+   "speaker": "stark",
+   "text": "Wait! What if people give their minutes, instead of losing them?"
+  },
+  {
+   "scene": "town",
+   "speaker": "meera",
+   "text": "Then we need the whole town. Before midnight ends."
+  },
+  {
+   "scene": "end",
+   "speaker": "narrator",
+   "text": "Would you give one minute to Tara? Comment below."
+  }
+ ]
+}
