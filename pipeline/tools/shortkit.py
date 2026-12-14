@@ -65,7 +65,11 @@ def background(c, t):
         c.fill()
 
 
-def caption_chunks(lines, words_per=3):
+CAPTION = {"words": 3, "y": 1380, "size": 92, "color": (1, 1, 1)}
+
+
+def caption_chunks(lines, words_per=None):
+    words_per = words_per or CAPTION["words"]
     out = []
     for ln in lines:
         words = ln["text"].split()
@@ -81,16 +85,17 @@ def caption_chunks(lines, words_per=3):
     return out
 
 
-def captions(c, chunks, t, y=1380):
+def captions(c, chunks, t, y=None):
+    y = y or CAPTION["y"]
     for a, b, s in chunks:
         if a <= t < b:
             k = ease((t - a) / 0.12)
-            size = 92
+            size = CAPTION["size"]
             c.select_font_face(FONT, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); c.set_font_size(size)
             wd = c.text_extents(s.upper())[2]
             if wd > W - 140: size *= (W - 140) / wd
             size *= (0.85 + 0.15 * k)
-            text(c, s.upper(), W / 2, y, size, WHITE, 1, stroke=14)
+            text(c, s.upper(), W / 2, y, size, CAPTION["color"], 1, stroke=14)
             return
 
 
@@ -172,11 +177,33 @@ for _root in ["/root/.claude/plugins/synced"]:
     if _m: EARSHOT = os.path.dirname(_m[0])
 
 
-def make_music(total, sr=48000, bpm=104, seed=0):
+def make_music(total, sr=48000, bpm=104, seed=0, mood="bouncy"):
     """Original, copyright-free bouncy track: plucked pentatonic melody, bass, soft kick and hats."""
     import numpy as np
     rng = np.random.default_rng(seed)
     n = int(total * sr); out = np.zeros(n)
+    if mood == "sad":
+        # slow minor piano-like arpeggios over a soft pad: Am F C G
+        beat = 60 / 68
+        chords = [(220.0, 261.63, 329.63), (174.61, 220.0, 261.63), (130.81, 164.81, 196.0), (196.0, 246.94, 293.66)]
+        t_all = np.arange(n) / sr
+        for k in range(int(total / beat) + 1):
+            t0 = k * beat; ch = chords[(k // 4) % 4]
+            f = ch[[0, 1, 2, 1][k % 4]] * (2 if k % 8 >= 4 else 1)
+            m = int(2.5 * sr); i = int(t0 * sr)
+            if i >= n: break
+            tt = np.arange(min(m, n - i)) / sr
+            env = np.exp(-tt * 2.2) * np.minimum(1, tt / 0.01)
+            out[i:i + len(tt)] += 0.25 * env * (np.sin(2 * np.pi * f * tt) + 0.25 * np.sin(4 * np.pi * f * tt) + 0.08 * np.sin(6 * np.pi * f * tt))
+        for k in range(int(total / (4 * beat)) + 1):  # pad
+            ch = chords[k % 4]; i = int(k * 4 * beat * sr); m = int(4 * beat * sr)
+            if i >= n: break
+            tt = np.arange(min(m, n - i)) / sr
+            env = np.minimum(1, tt / 1.2) * np.minimum(1, (4 * beat - tt) / 1.2)
+            for f in ch:
+                out[i:i + len(tt)] += 0.07 * env * np.sin(2 * np.pi * f / 2 * tt)
+        fade = int(sr * 1.5); out[-fade:] *= np.linspace(1, 0, fade)
+        return out / np.abs(out).max() * 0.8
     beat = 60 / bpm
     keys = [(261.63, [0, 2, 4, 7, 9]), (293.66, [0, 2, 4, 7, 9]), (246.94, [0, 3, 5, 7, 10])]
     root, scale = keys[seed % len(keys)]
@@ -213,17 +240,17 @@ def make_music(total, sr=48000, bpm=104, seed=0):
     return out / np.abs(out).max() * 0.8
 
 
-def finish(folder, tmp, total, music=True, seed=None):
+def finish(folder, tmp, total, music=True, seed=None, mood="bouncy", pops=True):
     """Mix voice + original music (ducked under the voice) + scene-change pops; mux; final.mp4 at -14 LUFS."""
     import numpy as np, soundfile as sf
     sr = 48000
     tm = json.load(open(f"{folder}/timing.json"))
     if seed is None: seed = sum(map(ord, folder))
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{folder}/voice.wav", "-ar", str(sr), "-ac", "1", f"{folder}/_v48.wav"], check=True)
-    sf.write(f"{folder}/_music.wav", make_music(total, sr, seed=seed) if music else np.zeros(int(total * sr)), sr)
+    sf.write(f"{folder}/_music.wav", make_music(total, sr, seed=seed, mood=mood) if music else np.zeros(int(total * sr)), sr)
     # sound effects track
     sfx = np.zeros(int(total * sr))
-    if EARSHOT:
+    if EARSHOT and pops:
         def load(name):
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{EARSHOT}/{name}", "-ar", str(sr), "-ac", "1", "/tmp/_sfx.wav"], check=True)
             return sf.read("/tmp/_sfx.wav")[0]

@@ -1,0 +1,81 @@
+{
+ "title": "Dad Sold the House",
+ "cast": {
+  "narrator": {
+   "voice": "am_puck",
+   "speed": 1.0,
+   "pitch_semitones": 3
+  },
+  "arjun": {
+   "voice": "am_adam",
+   "speed": 1.02,
+   "pitch_semitones": 1
+  },
+  "dad": {
+   "voice": "am_michael",
+   "speed": 0.9,
+   "pitch_semitones": -2
+  }
+ },
+ "lines": [
+  {
+   "scene": "gate",
+   "speaker": "narrator",
+   "text": "When Arjun came home from college, there was a sold sign on his family's gate."
+  },
+  {
+   "scene": "confront",
+   "speaker": "arjun",
+   "text": "Dad, you sold our house? Without even asking me?"
+  },
+  {
+   "scene": "dadcold",
+   "speaker": "dad",
+   "text": "It was my house to sell, Arjun. Go back to college.",
+   "gap": 0.6
+  },
+  {
+   "scene": "months",
+   "speaker": "narrator",
+   "text": "Arjun was furious. For three months, he did not call his father even once."
+  },
+  {
+   "scene": "letter",
+   "speaker": "narrator",
+   "text": "Then one night, a letter came from the college office."
+  },
+  {
+   "scene": "paid",
+   "speaker": "narrator",
+   "text": "Your fees for all four years have been fully paid.",
+   "gap": 0.6
+  },
+  {
+   "scene": "run",
+   "speaker": "narrator",
+   "text": "Arjun ran to his father's little shop. The light was still on at midnight."
+  },
+  {
+   "scene": "floor",
+   "speaker": "narrator",
+   "text": "His father was asleep on the cold floor, behind the counter, under an old blanket.",
+   "gap": 0.6
+  },
+  {
+   "scene": "tears",
+   "speaker": "arjun",
+   "text": "Dad... you sold our home, for me?"
+  },
+  {
+   "scene": "smile",
+   "speaker": "dad",
+   "text": "A house is just walls, son. You are my home.",
+   "gap": 0.6
+  },
+  {
+   "scene": "end",
+   "speaker": "narrator",
+   "text": "He hid the truth to protect his son. Was he wrong? Tell us in the comments."
+  }
+ ]
+}
