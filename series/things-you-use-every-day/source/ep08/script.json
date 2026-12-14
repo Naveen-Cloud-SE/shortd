@@ -1,0 +1,66 @@
+{
+ "title": "Bubble wrap was meant for your WALLS \ud83e\udee7 #shorts",
+ "prop": "bubble",
+ "cast": {
+  "sid": "sid",
+  "bixy": "bixy"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "speaker": "sid",
+   "text": "Pop! Pop! Who even invented bubble wrap?",
+   "shot": "hook",
+   "variant": "icon"
+  },
+  {
+   "scene": "popin",
+   "speaker": "bixy",
+   "text": "Sid, it was supposed to go on your walls!",
+   "shot": "popin"
+  },
+  {
+   "scene": "walls",
+   "speaker": "sid",
+   "text": "On the walls? No way!",
+   "shot": "sid",
+   "emo": "shock"
+  },
+  {
+   "scene": "wall",
+   "speaker": "bixy",
+   "text": "In nineteen fifty seven, two inventors tried to make bubbly textured wallpaper.",
+   "shot": "holo",
+   "variant": "wall"
+  },
+  {
+   "scene": "flop",
+   "speaker": "bixy",
+   "text": "People didn't want bubbly walls, so the idea flopped.",
+   "shot": "holo",
+   "variant": "flop"
+  },
+  {
+   "scene": "ship",
+   "speaker": "bixy",
+   "text": "Then they found its real job: protecting things during shipping.",
+   "shot": "holo",
+   "variant": "box",
+   "thumb": true
+  },
+  {
+   "scene": "wow",
+   "speaker": "sid",
+   "text": "From failed wallpaper to the most fun thing ever!",
+   "shot": "sid",
+   "emo": "smile"
+  },
+  {
+   "scene": "end",
+   "speaker": "bixy",
+   "text": "Can you stop popping bubble wrap? Comment below!",
+   "shot": "end",
+   "q": "CAN YOU STOP POPPING IT?"
+  }
+ ]
+}

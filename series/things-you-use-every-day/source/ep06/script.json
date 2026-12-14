@@ -1,0 +1,66 @@
+{
+ "title": "Why do padlocks have this tiny hole? \ud83d\udd12 #shorts",
+ "prop": "lock",
+ "cast": {
+  "sid": "sid",
+  "bixy": "bixy"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "speaker": "sid",
+   "text": "Why does my padlock have a tiny hole at the bottom?",
+   "shot": "hook",
+   "variant": "icon"
+  },
+  {
+   "scene": "popin",
+   "speaker": "bixy",
+   "text": "That little hole keeps your lock working, Sid!",
+   "shot": "popin"
+  },
+  {
+   "scene": "how",
+   "speaker": "sid",
+   "text": "Really? How does it do that?",
+   "shot": "sid",
+   "emo": "shock"
+  },
+  {
+   "scene": "rain",
+   "speaker": "bixy",
+   "text": "When it rains, water can get inside the lock.",
+   "shot": "holo",
+   "variant": "lock"
+  },
+  {
+   "scene": "drain",
+   "speaker": "bixy",
+   "text": "The tiny hole lets that water drain out.",
+   "shot": "holo",
+   "variant": "water"
+  },
+  {
+   "scene": "rust",
+   "speaker": "bixy",
+   "text": "So the inside doesn't rust, and water can't freeze in there in winter.",
+   "shot": "holo",
+   "variant": "rust",
+   "thumb": true
+  },
+  {
+   "scene": "wow",
+   "speaker": "sid",
+   "text": "A tiny hole doing a big job!",
+   "shot": "sid",
+   "emo": "smile"
+  },
+  {
+   "scene": "end",
+   "speaker": "bixy",
+   "text": "What should we explain next? Comment below!",
+   "shot": "end",
+   "q": "WHAT SHOULD BIXY EXPLAIN NEXT?"
+  }
+ ]
+}

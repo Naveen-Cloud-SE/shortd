@@ -1,0 +1,68 @@
+{
+ "total": 30.005958333333332,
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "My friend says these colour squares tell what's inside my toothpaste!",
+   "speaker": "sid",
+   "start": 0.25,
+   "end": 3.938125
+  },
+  {
+   "scene": "popin",
+   "text": "Sid, that's a very popular myth!",
+   "speaker": "bixy",
+   "start": 4.288125,
+   "end": 5.9091249999999995
+  },
+  {
+   "scene": "why",
+   "text": "A myth? Then why are they there?",
+   "speaker": "sid",
+   "start": 6.259125,
+   "end": 8.075875
+  },
+  {
+   "scene": "myth",
+   "text": "Green, blue, red or black. They don't tell you the ingredients at all.",
+   "speaker": "bixy",
+   "start": 8.425875,
+   "end": 12.018208333333334
+  },
+  {
+   "scene": "sensor",
+   "text": "In the factory, a light sensor spots that square on each tube.",
+   "speaker": "bixy",
+   "start": 12.368208333333333,
+   "end": 15.5685
+  },
+  {
+   "scene": "seal",
+   "text": "It tells the machine exactly where to cut and seal the tube.",
+   "speaker": "bixy",
+   "start": 15.9185,
+   "end": 19.047333333333334
+  },
+  {
+   "scene": "box",
+   "text": "Want to know what's inside? Read the ingredients list on the box.",
+   "speaker": "bixy",
+   "start": 19.397333333333332,
+   "end": 22.878625
+  },
+  {
+   "scene": "wow",
+   "text": "So it's just a mark for the machine! Mind blown.",
+   "speaker": "sid",
+   "start": 23.228624999999997,
+   "end": 26.097791666666666
+  },
+  {
+   "scene": "end",
+   "text": "Did you believe this myth too? Comment below!",
+   "speaker": "bixy",
+   "start": 26.447791666666664,
+   "end": 28.85595833333333
+  }
+ ]
+}

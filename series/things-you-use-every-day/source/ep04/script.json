@@ -1,0 +1,66 @@
+{
+ "title": "Why is your chips packet half air? \ud83e\udd54 #shorts",
+ "prop": "chips",
+ "cast": {
+  "sid": "sid",
+  "bixy": "bixy"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "speaker": "sid",
+   "text": "Half of this chips packet is just air! Are they cheating me?",
+   "shot": "hook",
+   "variant": "icon"
+  },
+  {
+   "scene": "popin",
+   "speaker": "bixy",
+   "text": "Not exactly, Sid. And that's not even normal air!",
+   "shot": "popin"
+  },
+  {
+   "scene": "what",
+   "speaker": "sid",
+   "text": "Then what is it?",
+   "shot": "sid",
+   "emo": "shock"
+  },
+  {
+   "scene": "n2",
+   "speaker": "bixy",
+   "text": "It's mostly nitrogen gas, and it doesn't react with your chips.",
+   "shot": "holo",
+   "variant": "bag"
+  },
+  {
+   "scene": "fresh",
+   "speaker": "bixy",
+   "text": "Oxygen would make the oil in the chips go stale. Nitrogen keeps them fresh.",
+   "shot": "holo",
+   "variant": "fresh"
+  },
+  {
+   "scene": "cushion",
+   "speaker": "bixy",
+   "text": "And the puffy bag works like a cushion, so your chips don't get crushed.",
+   "shot": "holo",
+   "variant": "crush",
+   "thumb": true
+  },
+  {
+   "scene": "wow",
+   "speaker": "sid",
+   "text": "So the air is actually protecting my chips!",
+   "shot": "sid",
+   "emo": "smile"
+  },
+  {
+   "scene": "end",
+   "speaker": "bixy",
+   "text": "What's your favourite chips flavour? Comment below!",
+   "shot": "end",
+   "q": "FAVOURITE FLAVOUR?"
+  }
+ ]
+}

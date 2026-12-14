@@ -1,0 +1,66 @@
+{
+ "title": "This tiny jeans pocket isn't for coins \ud83d\udc56 #shorts",
+ "prop": "jeans",
+ "cast": {
+  "sid": "sid",
+  "bixy": "bixy"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "speaker": "sid",
+   "text": "What is this tiny pocket in my jeans even for?",
+   "shot": "hook",
+   "variant": "icon"
+  },
+  {
+   "scene": "popin",
+   "speaker": "bixy",
+   "text": "Sid, that pocket is about one hundred and fifty years old!",
+   "shot": "popin"
+  },
+  {
+   "scene": "what",
+   "speaker": "sid",
+   "text": "What? Seriously?",
+   "shot": "sid",
+   "emo": "shock"
+  },
+  {
+   "scene": "old",
+   "speaker": "bixy",
+   "text": "Jeans had this pocket way back in the eighteen hundreds.",
+   "shot": "holo",
+   "variant": "pocket"
+  },
+  {
+   "scene": "watch",
+   "speaker": "bixy",
+   "text": "Back then, people didn't wear wristwatches. They carried pocket watches.",
+   "shot": "holo",
+   "variant": "watch"
+  },
+  {
+   "scene": "inside",
+   "speaker": "bixy",
+   "text": "So this little pocket kept the watch safe. It's called the watch pocket!",
+   "shot": "holo",
+   "variant": "inside",
+   "thumb": true
+  },
+  {
+   "scene": "wow",
+   "speaker": "sid",
+   "text": "So my coin pocket is actually a watch pocket!",
+   "shot": "sid",
+   "emo": "smile"
+  },
+  {
+   "scene": "end",
+   "speaker": "bixy",
+   "text": "What do you keep in your tiny pocket? Comment below!",
+   "shot": "end",
+   "q": "WHAT'S IN YOUR TINY POCKET?"
+  }
+ ]
+}

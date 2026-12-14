@@ -1,0 +1,61 @@
+{
+ "total": 26.05516666666667,
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Why do only the F and J keys have these tiny bumps?",
+   "speaker": "sid",
+   "start": 0.25,
+   "end": 3.6125
+  },
+  {
+   "scene": "popin",
+   "text": "Those bumps are secret guides for your fingers, Sid!",
+   "speaker": "bixy",
+   "start": 3.9625,
+   "end": 6.70325
+  },
+  {
+   "scene": "guides",
+   "text": "Guides? For what?",
+   "speaker": "sid",
+   "start": 7.05325,
+   "end": 8.447208333333334
+  },
+  {
+   "scene": "rest",
+   "text": "When you type without looking, your index fingers rest on F and J.",
+   "speaker": "bixy",
+   "start": 8.797208333333334,
+   "end": 12.459083333333334
+  },
+  {
+   "scene": "home",
+   "text": "That's called the home row. The bumps help you find it just by touch.",
+   "speaker": "bixy",
+   "start": 12.809083333333334,
+   "end": 16.15
+  },
+  {
+   "scene": "fast",
+   "text": "So your eyes stay on the screen, and you type faster.",
+   "speaker": "bixy",
+   "start": 16.5,
+   "end": 19.224416666666666
+  },
+  {
+   "scene": "wow",
+   "text": "So that's how pros type without looking!",
+   "speaker": "sid",
+   "start": 19.574416666666668,
+   "end": 21.959791666666668
+  },
+  {
+   "scene": "end",
+   "text": "Try it now! Close your eyes and find F and J!",
+   "speaker": "bixy",
+   "start": 22.30979166666667,
+   "end": 24.90516666666667
+  }
+ ]
+}

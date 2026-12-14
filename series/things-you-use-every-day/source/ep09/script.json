@@ -1,0 +1,66 @@
+{
+ "title": "Why does your charger cable have a lump? \ud83d\udd0c #shorts",
+ "prop": "ferrite",
+ "cast": {
+  "sid": "sid",
+  "bixy": "bixy"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "speaker": "sid",
+   "text": "Why does my laptop charger have this weird lump on the cable?",
+   "shot": "hook",
+   "variant": "icon"
+  },
+  {
+   "scene": "popin",
+   "speaker": "bixy",
+   "text": "That lump is a noise blocker, Sid!",
+   "shot": "popin"
+  },
+  {
+   "scene": "noise",
+   "speaker": "sid",
+   "text": "Noise? But I don't hear anything.",
+   "shot": "sid",
+   "emo": "neutral"
+  },
+  {
+   "scene": "antenna",
+   "speaker": "bixy",
+   "text": "Not sound. Electrical noise! Cables can act like tiny antennas.",
+   "shot": "holo",
+   "variant": "noise"
+  },
+  {
+   "scene": "send",
+   "speaker": "bixy",
+   "text": "They can send out or pick up interference.",
+   "shot": "holo",
+   "variant": "noise"
+  },
+  {
+   "scene": "bead",
+   "speaker": "bixy",
+   "text": "Inside the lump is ferrite, a magnetic material that blocks that noise.",
+   "shot": "holo",
+   "variant": "bead",
+   "thumb": true
+  },
+  {
+   "scene": "wow",
+   "speaker": "sid",
+   "text": "So the lump keeps my gadgets from messing with each other!",
+   "shot": "sid",
+   "emo": "smile"
+  },
+  {
+   "scene": "end",
+   "speaker": "bixy",
+   "text": "Which everyday thing confuses you? Comment below!",
+   "shot": "end",
+   "q": "WHAT CONFUSES YOU?"
+  }
+ ]
+}

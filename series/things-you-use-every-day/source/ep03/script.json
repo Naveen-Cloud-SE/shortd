@@ -1,0 +1,66 @@
+{
+ "title": "Why do F and J have bumps? \u2328\ufe0f #shorts",
+ "prop": "keys",
+ "cast": {
+  "sid": "sid",
+  "bixy": "bixy"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "speaker": "sid",
+   "text": "Why do only the F and J keys have these tiny bumps?",
+   "shot": "hook",
+   "variant": "plain"
+  },
+  {
+   "scene": "popin",
+   "speaker": "bixy",
+   "text": "Those bumps are secret guides for your fingers, Sid!",
+   "shot": "popin"
+  },
+  {
+   "scene": "guides",
+   "speaker": "sid",
+   "text": "Guides? For what?",
+   "shot": "sid",
+   "emo": "neutral"
+  },
+  {
+   "scene": "rest",
+   "speaker": "bixy",
+   "text": "When you type without looking, your index fingers rest on F and J.",
+   "shot": "holo",
+   "variant": "hands"
+  },
+  {
+   "scene": "home",
+   "speaker": "bixy",
+   "text": "That's called the home row. The bumps help you find it just by touch.",
+   "shot": "holo",
+   "variant": "hands"
+  },
+  {
+   "scene": "fast",
+   "speaker": "bixy",
+   "text": "So your eyes stay on the screen, and you type faster.",
+   "shot": "holo",
+   "variant": "fast",
+   "thumb": true
+  },
+  {
+   "scene": "wow",
+   "speaker": "sid",
+   "text": "So that's how pros type without looking!",
+   "shot": "sid",
+   "emo": "smile"
+  },
+  {
+   "scene": "end",
+   "speaker": "bixy",
+   "text": "Try it now! Close your eyes and find F and J!",
+   "shot": "end",
+   "q": "DID YOU FIND THEM?"
+  }
+ ]
+}

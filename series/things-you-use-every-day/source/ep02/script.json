@@ -1,0 +1,66 @@
+{
+ "title": "Your car hides this secret! \u26fd #shorts",
+ "prop": "fuel",
+ "cast": {
+  "sid": "sid",
+  "bixy": "bixy"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "speaker": "sid",
+   "text": "Every time I reach the petrol pump, I park on the wrong side!",
+   "shot": "hook",
+   "variant": "icon"
+  },
+  {
+   "scene": "popin",
+   "speaker": "bixy",
+   "text": "Sid! Your car already tells you the answer.",
+   "shot": "popin"
+  },
+  {
+   "scene": "where",
+   "speaker": "sid",
+   "text": "Really? Where is it?",
+   "shot": "sid",
+   "emo": "shock"
+  },
+  {
+   "scene": "gauge",
+   "speaker": "bixy",
+   "text": "Look at the fuel gauge. See that tiny arrow next to the pump icon?",
+   "shot": "holo",
+   "variant": "gauge"
+  },
+  {
+   "scene": "car",
+   "speaker": "bixy",
+   "text": "The arrow points to the side where your fuel door is.",
+   "shot": "holo",
+   "variant": "car"
+  },
+  {
+   "scene": "most",
+   "speaker": "bixy",
+   "text": "Arrow on the left? Fuel door on the left. Most newer cars have it.",
+   "shot": "holo",
+   "variant": "car2",
+   "thumb": true
+  },
+  {
+   "scene": "wow",
+   "speaker": "sid",
+   "text": "All these years, it was right there!",
+   "shot": "sid",
+   "emo": "smile"
+  },
+  {
+   "scene": "end",
+   "speaker": "bixy",
+   "text": "Did you know this one? Comment below!",
+   "shot": "end",
+   "q": "DID YOU KNOW THIS?"
+  }
+ ]
+}

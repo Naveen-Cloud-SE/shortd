@@ -1,0 +1,61 @@
+{
+ "total": 23.07004166666667,
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Why does my padlock have a tiny hole at the bottom?",
+   "speaker": "sid",
+   "start": 0.25,
+   "end": 3.141125
+  },
+  {
+   "scene": "popin",
+   "text": "That little hole keeps your lock working, Sid!",
+   "speaker": "bixy",
+   "start": 3.4911250000000003,
+   "end": 5.679916666666667
+  },
+  {
+   "scene": "how",
+   "text": "Really? How does it do that?",
+   "speaker": "sid",
+   "start": 6.029916666666667,
+   "end": 7.649916666666667
+  },
+  {
+   "scene": "rain",
+   "text": "When it rains, water can get inside the lock.",
+   "speaker": "bixy",
+   "start": 7.9999166666666675,
+   "end": 10.36725
+  },
+  {
+   "scene": "drain",
+   "text": "The tiny hole lets that water drain out.",
+   "speaker": "bixy",
+   "start": 10.71725,
+   "end": 12.902666666666667
+  },
+  {
+   "scene": "rust",
+   "text": "So the inside doesn't rust, and water can't freeze in there in winter.",
+   "speaker": "bixy",
+   "start": 13.252666666666666,
+   "end": 16.705333333333332
+  },
+  {
+   "scene": "wow",
+   "text": "A tiny hole doing a big job!",
+   "speaker": "sid",
+   "start": 17.055333333333333,
+   "end": 19.272541666666665
+  },
+  {
+   "scene": "end",
+   "text": "What should we explain next? Comment below!",
+   "speaker": "bixy",
+   "start": 19.622541666666667,
+   "end": 21.920041666666666
+  }
+ ]
+}

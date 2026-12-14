@@ -1,0 +1,61 @@
+{
+ "total": 25.058625000000003,
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Every time I reach the petrol pump, I park on the wrong side!",
+   "speaker": "sid",
+   "start": 0.25,
+   "end": 3.9112916666666666
+  },
+  {
+   "scene": "popin",
+   "text": "Sid! Your car already tells you the answer.",
+   "speaker": "bixy",
+   "start": 4.261291666666667,
+   "end": 6.4868749999999995
+  },
+  {
+   "scene": "where",
+   "text": "Really? Where is it?",
+   "speaker": "sid",
+   "start": 6.836875,
+   "end": 8.278791666666667
+  },
+  {
+   "scene": "gauge",
+   "text": "Look at the fuel gauge. See that tiny arrow next to the pump icon?",
+   "speaker": "bixy",
+   "start": 8.628791666666666,
+   "end": 12.262916666666666
+  },
+  {
+   "scene": "car",
+   "text": "The arrow points to the side where your fuel door is.",
+   "speaker": "bixy",
+   "start": 12.612916666666667,
+   "end": 15.347958333333334
+  },
+  {
+   "scene": "most",
+   "text": "Arrow on the left? Fuel door on the left. Most newer cars have it.",
+   "speaker": "bixy",
+   "start": 15.697958333333334,
+   "end": 19.193583333333333
+  },
+  {
+   "scene": "wow",
+   "text": "All these years, it was right there!",
+   "speaker": "sid",
+   "start": 19.543583333333334,
+   "end": 21.55529166666667
+  },
+  {
+   "scene": "end",
+   "text": "Did you know this one? Comment below!",
+   "speaker": "bixy",
+   "start": 21.905291666666667,
+   "end": 23.908625
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "title": "The toothpaste colour code is a MYTH \ud83e\udea5 #shorts",
+ "prop": "toothpaste",
+ "cast": {
+  "sid": "sid",
+  "bixy": "bixy"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "speaker": "sid",
+   "text": "My friend says these colour squares tell what's inside my toothpaste!",
+   "shot": "hook",
+   "variant": "icon"
+  },
+  {
+   "scene": "popin",
+   "speaker": "bixy",
+   "text": "Sid, that's a very popular myth!",
+   "shot": "popin"
+  },
+  {
+   "scene": "why",
+   "speaker": "sid",
+   "text": "A myth? Then why are they there?",
+   "shot": "sid",
+   "emo": "shock"
+  },
+  {
+   "scene": "myth",
+   "speaker": "bixy",
+   "text": "Green, blue, red or black. They don't tell you the ingredients at all.",
+   "shot": "holo",
+   "variant": "myth"
+  },
+  {
+   "scene": "sensor",
+   "speaker": "bixy",
+   "text": "In the factory, a light sensor spots that square on each tube.",
+   "shot": "holo",
+   "variant": "machine"
+  },
+  {
+   "scene": "seal",
+   "speaker": "bixy",
+   "text": "It tells the machine exactly where to cut and seal the tube.",
+   "shot": "holo",
+   "variant": "seal"
+  },
+  {
+   "scene": "box",
+   "speaker": "bixy",
+   "text": "Want to know what's inside? Read the ingredients list on the box.",
+   "shot": "holo",
+   "variant": "box",
+   "thumb": true
+  },
+  {
+   "scene": "wow",
+   "speaker": "sid",
+   "text": "So it's just a mark for the machine! Mind blown.",
+   "shot": "sid",
+   "emo": "smile"
+  },
+  {
+   "scene": "end",
+   "speaker": "bixy",
+   "text": "Did you believe this myth too? Comment below!",
+   "shot": "end",
+   "q": "DID YOU BELIEVE IT?"
+  }
+ ]
+}
