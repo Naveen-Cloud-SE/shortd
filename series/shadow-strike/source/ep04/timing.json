@@ -1,0 +1,75 @@
+{
+ "total": 32.04079166666667,
+ "lines": [
+  {
+   "scene": "dark",
+   "text": "The alley was so dark, it seemed to swallow the light.",
+   "speaker": "narrator",
+   "start": 0.25,
+   "end": 3.3310833333333334
+  },
+  {
+   "scene": "close",
+   "text": "Stark, stay close. Something's not right.",
+   "speaker": "meera",
+   "start": 3.6810833333333335,
+   "end": 6.009125
+  },
+  {
+   "scene": "waiting",
+   "text": "At the end, the man was waiting, sitting on the stolen gold.",
+   "speaker": "narrator",
+   "start": 6.359125000000001,
+   "end": 9.739541666666668
+  },
+  {
+   "scene": "found",
+   "text": "You found me. Clever children.",
+   "speaker": "stranger",
+   "start": 10.089541666666667,
+   "end": 12.142166666666668
+  },
+  {
+   "scene": "why",
+   "text": "Why don't you have a shadow?",
+   "speaker": "stark",
+   "start": 12.492166666666668,
+   "end": 13.699916666666669
+  },
+  {
+   "scene": "one",
+   "text": "Because I am one. I left my person fifty years ago.",
+   "speaker": "stranger",
+   "start": 14.049916666666668,
+   "end": 17.738166666666668
+  },
+  {
+   "scene": "learned",
+   "text": "He was a shadow who had learned to look like a man.",
+   "speaker": "narrator",
+   "start": 18.13816666666667,
+   "end": 20.639875000000004
+  },
+  {
+   "scene": "never",
+   "text": "With this gold, I'll never be anyone's shadow again!",
+   "speaker": "stranger",
+   "start": 20.989875000000005,
+   "end": 24.356125000000006
+  },
+  {
+   "scene": "out",
+   "text": "Then every street lamp went out. And he vanished.",
+   "speaker": "narrator",
+   "start": 24.706125000000004,
+   "end": 27.495125000000005
+  },
+  {
+   "scene": "end",
+   "text": "Can a shadow be stopped? Follow for the final part.",
+   "speaker": "narrator",
+   "start": 27.845125000000003,
+   "end": 30.89079166666667
+  }
+ ]
+}

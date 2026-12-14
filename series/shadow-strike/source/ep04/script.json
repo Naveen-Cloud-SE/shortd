@@ -1,0 +1,323 @@
+{
+ "title": "Shadow Strike - Part 4: The Alley",
+ "kit": "shadowkit",
+ "kinds": {
+  "meera": "meera",
+  "stark": "stark",
+  "mayor": "dad",
+  "stranger": "stranger",
+  "oldman": "oldman"
+ },
+ "cast": {
+  "narrator": "sid",
+  "meera": "meera",
+  "stark": "stark",
+  "mayor": "mayor",
+  "stranger": "stranger",
+  "oldman": "oldman"
+ },
+ "mood": "suspense",
+ "duck": [],
+ "lines": [
+  {
+   "scene": "dark",
+   "speaker": "narrator",
+   "text": "The alley was so dark, it seemed to swallow the light.",
+   "shot": {
+    "set": "alley",
+    "set_args": {
+     "gold": false
+    },
+    "cam": [
+     1.0,
+     1.1,
+     540,
+     1100
+    ],
+    "actors": [
+     [
+      "meera",
+      400,
+      1880,
+      0.72,
+      {
+       "emotion": "sad",
+       "walk": 0.8,
+       "look": 0.3
+      }
+     ],
+     [
+      "stark",
+      680,
+      1885,
+      0.7,
+      {
+       "emotion": "sad",
+       "walk": 0.8,
+       "look": -0.3
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "close",
+   "speaker": "meera",
+   "text": "Stark, stay close. Something's not right.",
+   "shot": {
+    "set": "alley",
+    "set_args": {
+     "gold": false
+    },
+    "cam": [
+     1.2,
+     1.2,
+     540,
+     1000
+    ],
+    "cu": [
+     "meera",
+     {
+      "emotion": "sad",
+      "look": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "scene": "waiting",
+   "speaker": "narrator",
+   "text": "At the end, the man was waiting, sitting on the stolen gold.",
+   "shot": {
+    "set": "alley",
+    "cam": [
+     1.0,
+     1.25,
+     540,
+     1300
+    ],
+    "actors": [
+     [
+      "stranger",
+      540,
+      1290,
+      0.42,
+      {
+       "emotion": "smile"
+      }
+     ],
+     [
+      "meera",
+      380,
+      1880,
+      0.7,
+      {
+       "emotion": "shock"
+      }
+     ],
+     [
+      "stark",
+      700,
+      1885,
+      0.68,
+      {
+       "emotion": "shock"
+      }
+     ]
+    ],
+    "sfx": [
+     [
+      0.0,
+      "drone",
+      0.18,
+      {
+       "dur": 3.5
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "found",
+   "speaker": "stranger",
+   "text": "You found me. Clever children.",
+   "shot": {
+    "set": "alley",
+    "cam": [
+     1.2,
+     1.2,
+     540,
+     1000
+    ],
+    "cu": [
+     "stranger",
+     {
+      "emotion": "smile"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "why",
+   "speaker": "stark",
+   "text": "Why don't you have a shadow?",
+   "shot": {
+    "set": "alley",
+    "cam": [
+     1.2,
+     1.2,
+     540,
+     1000
+    ],
+    "cu": [
+     "stark",
+     {
+      "emotion": "angry"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "one",
+   "speaker": "stranger",
+   "text": "Because I am one. I left my person fifty years ago.",
+   "shot": {
+    "set": "alley",
+    "cam": [
+     1.2,
+     1.2,
+     540,
+     1000
+    ],
+    "cu": [
+     "stranger",
+     {
+      "emotion": "neutral"
+     }
+    ]
+   },
+   "gap": 0.4
+  },
+  {
+   "scene": "learned",
+   "speaker": "narrator",
+   "text": "He was a shadow who had learned to look like a man.",
+   "shot": {
+    "set": "alley",
+    "cam": [
+     1.1,
+     1.2,
+     540,
+     1300
+    ],
+    "actors": [
+     [
+      "stranger",
+      540,
+      1700,
+      0.72,
+      {
+       "emotion": "smile",
+       "fade": 0.35
+      }
+     ]
+    ],
+    "fx": [
+     [
+      "shadow",
+      {
+       "kind": "stranger",
+       "x": 540,
+       "y": 1700,
+       "s": 0.72,
+       "a": 0.5
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "never",
+   "speaker": "stranger",
+   "text": "With this gold, I'll never be anyone's shadow again!",
+   "shot": {
+    "set": "alley",
+    "cam": [
+     1.2,
+     1.2,
+     540,
+     1000
+    ],
+    "cu": [
+     "stranger",
+     {
+      "emotion": "smile",
+      "arm_out": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "scene": "out",
+   "speaker": "narrator",
+   "text": "Then every street lamp went out. And he vanished.",
+   "shot": {
+    "set": "night",
+    "set_args": {
+     "lamps": 0.0
+    },
+    "cam": [
+     1.05,
+     1.05,
+     540,
+     1100
+    ],
+    "actors": [
+     [
+      "stranger",
+      540,
+      1750,
+      0.72,
+      {
+       "emotion": "smile",
+       "fade": 0.6
+      }
+     ]
+    ],
+    "fx": [
+     [
+      "dark",
+      {
+       "k0": 0.1,
+       "k1": 0.6,
+       "a": 0.5
+      }
+     ]
+    ],
+    "sfx": [
+     [
+      0.2,
+      "thud",
+      0.35,
+      {}
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "end",
+   "speaker": "narrator",
+   "text": "Can a shadow be stopped? Follow for the final part.",
+   "shot": {
+    "set": "night",
+    "set_args": {
+     "lamps": 0.0
+    },
+    "end": {
+     "q": "HOW DO YOU STOP A SHADOW?",
+     "sub": "Comment below"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "total": 31.11445833333333,
+ "lines": [
+  {
+   "scene": "nofollow",
+   "text": "This morning, Meera's shadow didn't follow her.",
+   "speaker": "narrator",
+   "start": 0.25,
+   "end": 2.9013333333333335
+  },
+  {
+   "scene": "why",
+   "text": "Wait. Why isn't my shadow moving?",
+   "speaker": "meera",
+   "start": 3.2513333333333336,
+   "end": 5.221708333333334
+  },
+  {
+   "scene": "stood",
+   "text": "It stood up off the ground, and handed her a note.",
+   "speaker": "narrator",
+   "start": 5.5717083333333335,
+   "end": 8.212625
+  },
+  {
+   "scene": "note",
+   "text": "We quit. Nobody listens to shadows.",
+   "speaker": "meera",
+   "start": 8.562625,
+   "end": 10.800666666666668
+  },
+  {
+   "scene": "mine",
+   "text": "Meera! My shadow left me too! Everyone's shadow is gone!",
+   "speaker": "stark",
+   "start": 11.200666666666667,
+   "end": 14.283541666666666
+  },
+  {
+   "scene": "walking",
+   "text": "All over town, shadows were walking away from their people.",
+   "speaker": "narrator",
+   "start": 14.633541666666666,
+   "end": 17.753666666666668
+  },
+  {
+   "scene": "square",
+   "text": "They gathered in the old square, like a silent crowd.",
+   "speaker": "narrator",
+   "start": 18.103666666666665,
+   "end": 21.074375
+  },
+  {
+   "scene": "strike",
+   "text": "Why would shadows go on strike?",
+   "speaker": "stark",
+   "start": 21.424374999999998,
+   "end": 22.981499999999997
+  },
+  {
+   "scene": "bank",
+   "text": "Then one shadow pointed at the bank. Its door was wide open.",
+   "speaker": "narrator",
+   "start": 23.3315,
+   "end": 26.933416666666666
+  },
+  {
+   "scene": "end",
+   "text": "What did the shadows see? Follow for part two.",
+   "speaker": "narrator",
+   "start": 27.283416666666664,
+   "end": 29.96445833333333
+  }
+ ]
+}

@@ -1,0 +1,495 @@
+{
+ "title": "Shadow Strike - Part 3: No Shadow",
+ "kit": "shadowkit",
+ "kinds": {
+  "meera": "meera",
+  "stark": "stark",
+  "mayor": "dad",
+  "stranger": "stranger",
+  "oldman": "oldman"
+ },
+ "cast": {
+  "narrator": "sid",
+  "meera": "meera",
+  "stark": "stark",
+  "mayor": "mayor",
+  "stranger": "stranger",
+  "oldman": "oldman"
+ },
+ "mood": "suspense",
+ "duck": [],
+ "lines": [
+  {
+   "scene": "agree",
+   "speaker": "narrator",
+   "text": "To catch the thief, the shadows agreed to come back. Just for one hour.",
+   "shot": {
+    "set": "town",
+    "cam": [
+     1.05,
+     1.0,
+     540,
+     1100
+    ],
+    "fx": [
+     [
+      "shadow_crowd",
+      {
+       "y": 1650,
+       "s": 0.55,
+       "n": 7,
+       "walk": 1.5,
+       "drift": -1.0,
+       "x0": 300,
+       "dx": 150
+      }
+     ]
+    ],
+    "over": [
+     [
+      "txt",
+      {
+       "s": "1 HOUR ONLY",
+       "y": 420
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "sun",
+   "speaker": "stark",
+   "text": "Everyone in the square, step into the sunlight!",
+   "shot": {
+    "set": "town",
+    "cam": [
+     1.3,
+     1.3,
+     540,
+     900
+    ],
+    "cu": [
+     "stark",
+     {
+      "emotion": "smile",
+      "arm_out": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "scene": "found",
+   "speaker": "narrator",
+   "text": "One by one, every shadow found its person.",
+   "shot": {
+    "set": "town",
+    "cam": [
+     1.05,
+     1.05,
+     540,
+     1250
+    ],
+    "actors": [
+     [
+      "villager",
+      120,
+      1820,
+      0.62,
+      {
+       "shadow": {
+        "flat": true,
+        "a": 0.42
+       },
+       "emotion": "smile"
+      }
+     ],
+     [
+      "teacher",
+      300,
+      1850,
+      0.62,
+      {
+       "shadow": {
+        "flat": true,
+        "a": 0.42
+       }
+      }
+     ],
+     [
+      "dad",
+      480,
+      1820,
+      0.62,
+      {
+       "shadow": {
+        "flat": true,
+        "a": 0.42
+       },
+       "emotion": "smile"
+      }
+     ],
+     [
+      "mom",
+      660,
+      1850,
+      0.62,
+      {
+       "shadow": {
+        "flat": true,
+        "a": 0.42
+       }
+      }
+     ],
+     [
+      "arjun",
+      840,
+      1820,
+      0.62,
+      {
+       "shadow": {
+        "flat": true,
+        "a": 0.42
+       },
+       "emotion": "smile"
+      }
+     ],
+     [
+      "oldman",
+      1000,
+      1850,
+      0.6,
+      {
+       "shadow": {
+        "flat": true,
+        "a": 0.42
+       }
+      }
+     ]
+    ],
+    "fx": [
+     [
+      "sparkles",
+      {
+       "box": [
+        0,
+        1500,
+        1080,
+        1900
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "baker",
+   "speaker": "narrator",
+   "text": "The baker. The teacher. Even the mayor.",
+   "shot": {
+    "set": "town",
+    "cam": [
+     1.15,
+     1.25,
+     540,
+     1500
+    ],
+    "actors": [
+     [
+      "villager",
+      120,
+      1820,
+      0.62,
+      {
+       "shadow": {
+        "flat": true,
+        "a": 0.42
+       },
+       "emotion": "smile"
+      }
+     ],
+     [
+      "teacher",
+      300,
+      1850,
+      0.62,
+      {
+       "shadow": {
+        "flat": true,
+        "a": 0.42
+       }
+      }
+     ],
+     [
+      "dad",
+      480,
+      1820,
+      0.62,
+      {
+       "shadow": {
+        "flat": true,
+        "a": 0.42
+       },
+       "emotion": "smile"
+      }
+     ],
+     [
+      "mom",
+      660,
+      1850,
+      0.62,
+      {
+       "shadow": {
+        "flat": true,
+        "a": 0.42
+       }
+      }
+     ],
+     [
+      "arjun",
+      840,
+      1820,
+      0.62,
+      {
+       "shadow": {
+        "flat": true,
+        "a": 0.42
+       },
+       "emotion": "smile"
+      }
+     ],
+     [
+      "oldman",
+      1000,
+      1850,
+      0.6,
+      {
+       "shadow": {
+        "flat": true,
+        "a": 0.42
+       }
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "who",
+   "speaker": "meera",
+   "text": "Everyone has a shadow. So who is it?",
+   "shot": {
+    "set": "town",
+    "cam": [
+     1.3,
+     1.3,
+     540,
+     900
+    ],
+    "cu": [
+     "meera",
+     {
+      "emotion": "neutral",
+      "look": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "scene": "tall",
+   "speaker": "narrator",
+   "text": "Then a tall man in a long coat stepped out from the crowd.",
+   "shot": {
+    "set": "town",
+    "cam": [
+     1.05,
+     1.05,
+     540,
+     1250
+    ],
+    "actors": [
+     [
+      "villager",
+      120,
+      1820,
+      0.62,
+      {
+       "shadow": {
+        "flat": true,
+        "a": 0.42
+       },
+       "emotion": "smile"
+      }
+     ],
+     [
+      "teacher",
+      300,
+      1850,
+      0.62,
+      {
+       "shadow": {
+        "flat": true,
+        "a": 0.42
+       }
+      }
+     ],
+     [
+      "dad",
+      480,
+      1820,
+      0.62,
+      {
+       "shadow": {
+        "flat": true,
+        "a": 0.42
+       },
+       "emotion": "smile"
+      }
+     ],
+     [
+      "stranger",
+      1150,
+      1780,
+      0.72,
+      {
+       "walk_to": 720,
+       "emotion": "smile",
+       "look": -0.5
+      }
+     ]
+    ],
+    "sfx": [
+     [
+      0.0,
+      "drone",
+      0.15,
+      {
+       "dur": 3.0
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "nothing",
+   "speaker": "narrator",
+   "text": "The sun shone straight on him. And on the ground... nothing.",
+   "shot": {
+    "set": "town",
+    "cam": [
+     1.3,
+     1.6,
+     640,
+     1500
+    ],
+    "actors": [
+     [
+      "stranger",
+      640,
+      1780,
+      0.72,
+      {
+       "emotion": "smile"
+      }
+     ]
+    ],
+    "fx": [
+     [
+      "ground_q",
+      {
+       "x": 640,
+       "y": 1780
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "him",
+   "speaker": "stark",
+   "text": "It's him! He has no shadow!",
+   "shot": {
+    "set": "town",
+    "cam": [
+     1.3,
+     1.3,
+     540,
+     900
+    ],
+    "cu": [
+     "stark",
+     {
+      "emotion": "shock",
+      "arm_out": 1.0
+     }
+    ],
+    "sfx": [
+     [
+      0.0,
+      "thud",
+      0.35,
+      {}
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "alley",
+   "speaker": "narrator",
+   "text": "The man smiled, and walked straight into a dark alley.",
+   "shot": {
+    "set": "town",
+    "cam": [
+     1.05,
+     1.05,
+     540,
+     1250
+    ],
+    "actors": [
+     [
+      "stranger",
+      640,
+      1780,
+      0.72,
+      {
+       "walk_to": 1200,
+       "emotion": "smile",
+       "look": 1
+      }
+     ],
+     [
+      "meera",
+      250,
+      1850,
+      0.7,
+      {
+       "emotion": "shock"
+      }
+     ],
+     [
+      "stark",
+      430,
+      1855,
+      0.68,
+      {
+       "emotion": "shock"
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "end",
+   "speaker": "narrator",
+   "text": "Should they follow him? Follow for part four.",
+   "shot": {
+    "set": "alley",
+    "set_args": {
+     "gold": false
+    },
+    "end": {
+     "q": "SHOULD THEY FOLLOW HIM?",
+     "sub": "Comment below"
+    }
+   }
+  }
+ ]
+}

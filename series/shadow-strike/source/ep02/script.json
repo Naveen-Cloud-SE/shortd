@@ -1,0 +1,289 @@
+{
+ "title": "Shadow Strike - Part 2: Silent Witnesses",
+ "kit": "shadowkit",
+ "kinds": {
+  "meera": "meera",
+  "stark": "stark",
+  "mayor": "dad",
+  "stranger": "stranger",
+  "oldman": "oldman"
+ },
+ "cast": {
+  "narrator": "sid",
+  "meera": "meera",
+  "stark": "stark",
+  "mayor": "mayor",
+  "stranger": "stranger",
+  "oldman": "oldman"
+ },
+ "mood": "suspense",
+ "duck": [],
+ "lines": [
+  {
+   "scene": "vault",
+   "speaker": "narrator",
+   "text": "The bank's gold coins were gone. Every single one.",
+   "shot": {
+    "set": "vault",
+    "cam": [
+     1.0,
+     1.15,
+     540,
+     900
+    ],
+    "over": [
+     [
+      "empty",
+      {}
+     ]
+    ],
+    "sfx": [
+     [
+      0.4,
+      "thud",
+      0.4,
+      {}
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "mayor",
+   "speaker": "mayor",
+   "text": "Nobody saw anything! The cameras show nothing!",
+   "shot": {
+    "set": "bank",
+    "cam": [
+     1.3,
+     1.3,
+     540,
+     1000
+    ],
+    "cu": [
+     "dad",
+     {
+      "emotion": "angry",
+      "arm_out": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "scene": "did",
+   "speaker": "meera",
+   "text": "Nobody saw it. But the shadows did.",
+   "shot": {
+    "set": "bank",
+    "cam": [
+     1.3,
+     1.3,
+     540,
+     1000
+    ],
+    "cu": [
+     "meera",
+     {
+      "emotion": "neutral",
+      "look": 0.4
+     }
+    ]
+   },
+   "gap": 0.4
+  },
+  {
+   "scene": "always",
+   "speaker": "narrator",
+   "text": "Shadows are always there. Behind every wall. Under every lamp.",
+   "shot": {
+    "set": "night",
+    "cam": [
+     1.05,
+     1.0,
+     540,
+     1100
+    ],
+    "fx": [
+     [
+      "shadow",
+      {
+       "kind": "villager",
+       "x": 230,
+       "y": 1600,
+       "s": 0.6
+      }
+     ],
+     [
+      "shadow",
+      {
+       "kind": "mom",
+       "x": 860,
+       "y": 1620,
+       "s": 0.6
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "asked",
+   "speaker": "stark",
+   "text": "So they saw the thief. And nobody asked them.",
+   "shot": {
+    "set": "night",
+    "cam": [
+     1.25,
+     1.25,
+     540,
+     1000
+    ],
+    "cu": [
+     "stark",
+     {
+      "emotion": "sad"
+     }
+    ]
+   }
+  },
+  {
+   "scene": "kneel",
+   "speaker": "narrator",
+   "text": "Meera knelt down, and spoke to her own shadow.",
+   "shot": {
+    "set": "wall",
+    "cam": [
+     1.05,
+     1.05,
+     540,
+     1250
+    ],
+    "actors": [
+     [
+      "meera",
+      330,
+      1820,
+      0.8,
+      {
+       "emotion": "smile",
+       "look": 1
+      }
+     ]
+    ],
+    "fx": [
+     [
+      "shadow",
+      {
+       "kind": "meera",
+       "x": 730,
+       "y": 1820,
+       "s": 0.8,
+       "look": -1
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "listening",
+   "speaker": "meera",
+   "text": "I'm listening now. Please, tell me what you saw.",
+   "shot": {
+    "set": "wall",
+    "cam": [
+     1.3,
+     1.3,
+     540,
+     1000
+    ],
+    "cu": [
+     "meera",
+     {
+      "emotion": "smile",
+      "look": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "scene": "draws",
+   "speaker": "narrator",
+   "text": "Her shadow slowly began to draw on the wall.",
+   "shot": {
+    "set": "wall",
+    "cam": [
+     1.0,
+     1.0,
+     540,
+     1100
+    ],
+    "fx": [
+     [
+      "shadow",
+      {
+       "kind": "meera",
+       "x": 200,
+       "y": 1820,
+       "s": 0.75,
+       "arm_out": 1.0
+      }
+     ],
+     [
+      "wall_draw",
+      {
+       "x": 640,
+       "y": 1220,
+       "s": 0.85
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "figure",
+   "speaker": "narrator",
+   "text": "A tall figure, in a long coat, with no shadow at all.",
+   "shot": {
+    "set": "wall",
+    "cam": [
+     1.15,
+     1.3,
+     640,
+     1000
+    ],
+    "fx": [
+     [
+      "wall_draw",
+      {
+       "x": 640,
+       "y": 1220,
+       "s": 0.85,
+       "done": true
+      }
+     ]
+    ],
+    "sfx": [
+     [
+      0.0,
+      "drone",
+      0.18,
+      {
+       "dur": 3.5
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "end",
+   "speaker": "narrator",
+   "text": "Who has no shadow? Comment your guess.",
+   "shot": {
+    "set": "wall",
+    "set_args": {},
+    "end": {
+     "q": "WHO HAS NO SHADOW?",
+     "sub": "Comment below"
+    }
+   }
+  }
+ ]
+}

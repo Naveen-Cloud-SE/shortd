@@ -1,0 +1,82 @@
+{
+ "total": 37.230875000000005,
+ "lines": [
+  {
+   "scene": "light",
+   "text": "Stark! A shadow can't exist without darkness!",
+   "speaker": "meera",
+   "start": 0.25,
+   "end": 2.7310416666666666
+  },
+  {
+   "scene": "lot",
+   "text": "Then we need light. A lot of it!",
+   "speaker": "stark",
+   "start": 3.0810416666666667,
+   "end": 4.629
+  },
+  {
+   "scene": "help",
+   "text": "And the shadows of the whole town came to help.",
+   "speaker": "narrator",
+   "start": 4.979,
+   "end": 7.378208333333333
+  },
+  {
+   "scene": "torches",
+   "text": "Everyone grabbed a torch, a lamp, or a phone light.",
+   "speaker": "narrator",
+   "start": 7.728208333333333,
+   "end": 10.801791666666666
+  },
+  {
+   "scene": "lit",
+   "text": "They lit up the alley from every side. There was nowhere left to hide.",
+   "speaker": "narrator",
+   "start": 11.151791666666666,
+   "end": 14.822958333333332
+  },
+  {
+   "scene": "no",
+   "text": "No! Please! Anything but the light!",
+   "speaker": "stranger",
+   "start": 15.172958333333334,
+   "end": 17.541
+  },
+  {
+   "scene": "shrink",
+   "text": "He shrank smaller and smaller, until he was just a shadow again.",
+   "speaker": "narrator",
+   "start": 17.891000000000002,
+   "end": 21.482083333333335
+  },
+  {
+   "scene": "home",
+   "text": "And it slid back to an old man who had been missing it for fifty years.",
+   "speaker": "narrator",
+   "start": 21.832083333333337,
+   "end": 25.555625000000003
+  },
+  {
+   "scene": "friend",
+   "text": "Welcome home, old friend.",
+   "speaker": "oldman",
+   "start": 25.905625000000004,
+   "end": 27.94495833333334
+  },
+  {
+   "scene": "gold",
+   "text": "The gold went back to the bank. And now, everyone says good morning to their shadow.",
+   "speaker": "narrator",
+   "start": 28.344958333333338,
+   "end": 32.76258333333334
+  },
+  {
+   "scene": "end",
+   "text": "Will you say hi to your shadow today? Comment below!",
+   "speaker": "narrator",
+   "start": 33.11258333333334,
+   "end": 36.080875000000006
+  }
+ ]
+}

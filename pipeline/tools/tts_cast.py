@@ -22,6 +22,7 @@ FX = {"": "",
       "bright": ",highpass=f=110,equalizer=f=3200:t=q:w=1.2:g=2",
       "sparkle": ",highpass=f=140,equalizer=f=4000:t=q:w=1.2:g=2.5,aecho=0.8:0.4:22:0.12",
       "bixy": ",highpass=f=150,flanger=delay=0.5:depth=0.6:speed=0.4:width=40,equalizer=f=4000:t=q:w=1.2:g=2",
+      "well": ",highpass=f=90,lowpass=f=6000,aecho=0.8:0.7:90|180|270:0.35|0.22|0.12,equalizer=f=300:t=q:w=1:g=3",
       "memory": ",highpass=f=120,lowpass=f=7000,aecho=0.8:0.6:60|120:0.25|0.12,equalizer=f=2500:t=q:w=1.2:g=1.5"}
 
 

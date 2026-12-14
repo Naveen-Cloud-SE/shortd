@@ -111,5 +111,67 @@
   "pitch_semitones": 5,
   "formant": "preserved",
   "fx": "bixy"
+ },
+ "stranger": {
+  "voice": {
+   "am_onyx": 0.6,
+   "bm_george": 0.4
+  },
+  "speed": 0.9,
+  "pitch_semitones": -3,
+  "fx": "villain"
+ },
+ "oldman": {
+  "voice": {
+   "am_michael": 0.7,
+   "bm_george": 0.3
+  },
+  "speed": 0.86,
+  "pitch_semitones": -2,
+  "fx": "warm"
+ },
+ "mayor": {
+  "voice": {
+   "am_michael": 1.0
+  },
+  "speed": 0.95,
+  "pitch_semitones": -1,
+  "fx": "warm"
+ },
+ "riya": {
+  "voice": {
+   "af_bella": 0.5,
+   "af_sky": 0.5
+  },
+  "speed": 1.02,
+  "pitch_semitones": 2,
+  "formant": "preserved",
+  "fx": "bright"
+ },
+ "arjun": {
+  "voice": {
+   "am_adam": 1.0
+  },
+  "speed": 1.02,
+  "pitch_semitones": 1,
+  "fx": "bright"
+ },
+ "headmaster": {
+  "voice": {
+   "bm_george": 0.6,
+   "am_michael": 0.4
+  },
+  "speed": 0.92,
+  "pitch_semitones": -1,
+  "fx": "warm"
+ },
+ "well": {
+  "voice": {
+   "bm_george": 0.6,
+   "am_michael": 0.4
+  },
+  "speed": 0.88,
+  "pitch_semitones": -2,
+  "fx": "well"
  }
 }

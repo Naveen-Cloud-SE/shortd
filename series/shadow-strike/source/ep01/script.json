@@ -1,0 +1,369 @@
+{
+ "title": "Shadow Strike - Part 1: The Note",
+ "kit": "shadowkit",
+ "kinds": {
+  "meera": "meera",
+  "stark": "stark",
+  "mayor": "dad",
+  "stranger": "stranger",
+  "oldman": "oldman"
+ },
+ "cast": {
+  "narrator": "sid",
+  "meera": "meera",
+  "stark": "stark",
+  "mayor": "mayor",
+  "stranger": "stranger",
+  "oldman": "oldman"
+ },
+ "mood": "suspense",
+ "duck": [],
+ "lines": [
+  {
+   "scene": "nofollow",
+   "speaker": "narrator",
+   "text": "This morning, Meera's shadow didn't follow her.",
+   "shot": {
+    "set": "home",
+    "cam": [
+     1.05,
+     1.0,
+     540,
+     1100
+    ],
+    "actors": [
+     [
+      "meera",
+      520,
+      1760,
+      0.8,
+      {
+       "walk_to": 800,
+       "emotion": "smile",
+       "look": 1
+      }
+     ]
+    ],
+    "fx": [
+     [
+      "flat",
+      {
+       "kind": "meera",
+       "x": 520,
+       "y": 1760,
+       "s": 0.8,
+       "a": 0.5
+      }
+     ]
+    ],
+    "sfx": [
+     [
+      0.0,
+      "chime",
+      0.15,
+      {
+       "base": 1046.5
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "why",
+   "speaker": "meera",
+   "text": "Wait. Why isn't my shadow moving?",
+   "shot": {
+    "set": "home",
+    "cam": [
+     1.3,
+     1.3,
+     540,
+     1000
+    ],
+    "cu": [
+     "meera",
+     {
+      "emotion": "shock",
+      "look": -0.6
+     }
+    ]
+   }
+  },
+  {
+   "scene": "stood",
+   "speaker": "narrator",
+   "text": "It stood up off the ground, and handed her a note.",
+   "shot": {
+    "set": "home",
+    "cam": [
+     1.05,
+     1.05,
+     540,
+     1150
+    ],
+    "actors": [
+     [
+      "meera",
+      800,
+      1780,
+      0.8,
+      {
+       "emotion": "shock",
+       "look": -1
+      }
+     ]
+    ],
+    "fx": [
+     [
+      "shadow",
+      {
+       "kind": "meera",
+       "x": 420,
+       "y": 1780,
+       "s": 0.8,
+       "rise": [
+        0.05,
+        0.5
+       ]
+      }
+     ],
+     [
+      "note",
+      {
+       "x": 610,
+       "y": 1250,
+       "s": 0.35,
+       "lines": [
+        "We quit."
+       ],
+       "k0": 0.6
+      }
+     ]
+    ],
+    "sfx": [
+     [
+      0.2,
+      "rise",
+      0.15,
+      {}
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "note",
+   "speaker": "meera",
+   "text": "We quit. Nobody listens to shadows.",
+   "shot": {
+    "set": "home",
+    "cam": [
+     1.3,
+     1.3,
+     540,
+     1000
+    ],
+    "fx": [],
+    "over": [
+     [
+      "note",
+      {
+       "x": 540,
+       "y": 900,
+       "s": 1.15,
+       "k0": 0.0
+      }
+     ]
+    ]
+   },
+   "gap": 0.4
+  },
+  {
+   "scene": "mine",
+   "speaker": "stark",
+   "text": "Meera! My shadow left me too! Everyone's shadow is gone!",
+   "shot": {
+    "set": "town",
+    "cam": [
+     1.3,
+     1.3,
+     540,
+     900
+    ],
+    "cu": [
+     "stark",
+     {
+      "emotion": "shock",
+      "arm_out": 0.9,
+      "arm_l": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "scene": "walking",
+   "speaker": "narrator",
+   "text": "All over town, shadows were walking away from their people.",
+   "shot": {
+    "set": "town",
+    "cam": [
+     1.05,
+     1.0,
+     540,
+     1100
+    ],
+    "fx": [
+     [
+      "shadow_crowd",
+      {
+       "y": 1600,
+       "s": 0.55,
+       "n": 7,
+       "walk": 1.6,
+       "drift": 1.0,
+       "x0": -200,
+       "dx": 150
+      }
+     ]
+    ],
+    "actors": [
+     [
+      "villager",
+      150,
+      1880,
+      0.6,
+      {
+       "emotion": "shock",
+       "look": 1
+      }
+     ],
+     [
+      "mom",
+      930,
+      1880,
+      0.6,
+      {
+       "emotion": "shock",
+       "look": -1
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "square",
+   "speaker": "narrator",
+   "text": "They gathered in the old square, like a silent crowd.",
+   "shot": {
+    "set": "town",
+    "cam": [
+     1.2,
+     1.35,
+     540,
+     1350
+    ],
+    "fx": [
+     [
+      "shadow_crowd",
+      {
+       "y": 1700,
+       "s": 0.55,
+       "n": 8
+      }
+     ]
+    ],
+    "sfx": [
+     [
+      0.0,
+      "drone",
+      0.15,
+      {
+       "dur": 3.0
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "strike",
+   "speaker": "stark",
+   "text": "Why would shadows go on strike?",
+   "shot": {
+    "set": "town",
+    "cam": [
+     1.3,
+     1.3,
+     540,
+     900
+    ],
+    "cu": [
+     "stark",
+     {
+      "emotion": "neutral",
+      "look": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "scene": "bank",
+   "speaker": "narrator",
+   "text": "Then one shadow pointed at the bank. Its door was wide open.",
+   "shot": {
+    "set": "bank",
+    "set_args": {
+     "open_k": 1.0
+    },
+    "cam": [
+     1.0,
+     1.1,
+     540,
+     1150
+    ],
+    "fx": [
+     [
+      "shadow",
+      {
+       "kind": "villager",
+       "x": 200,
+       "y": 1800,
+       "s": 0.75,
+       "arm_out": 1.0
+      }
+     ],
+     [
+      "point",
+      {
+       "x0": 330,
+       "y0": 1150,
+       "x1": 520,
+       "y1": 1080
+      }
+     ]
+    ],
+    "sfx": [
+     [
+      0.6,
+      "creak",
+      0.2,
+      {}
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "end",
+   "speaker": "narrator",
+   "text": "What did the shadows see? Follow for part two.",
+   "shot": {
+    "set": "bank",
+    "set_args": {
+     "open_k": 1.0
+    },
+    "end": {
+     "q": "WHAT DID THEY SEE?",
+     "sub": "Comment below"
+    }
+   }
+  }
+ ]
+}
