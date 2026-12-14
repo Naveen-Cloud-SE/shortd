@@ -1,6 +1,59 @@
 {
  "_note": "Channel's own original voices (Kokoro blends + processing). Locked by Naveen 2026-12-14: Sid = narrator (version B).",
- "sid":    {"voice": {"am_eric": 0.5, "am_echo": 0.5}, "speed": 0.93, "pitch_semitones": 0, "fx": "warm"},
- "chitti": {"voice": {"am_puck": 1.0}, "speed": 1.08, "pitch_semitones": 5, "formant": "preserved", "fx": "bright"},
- "meera":  {"voice": {"af_sky": 0.6, "af_bella": 0.4}, "speed": 1.05, "pitch_semitones": 3, "formant": "preserved", "fx": "bright"}
+ "sid": {
+  "voice": {
+   "am_eric": 0.5,
+   "am_echo": 0.5
+  },
+  "speed": 0.93,
+  "pitch_semitones": 0,
+  "fx": "warm"
+ },
+ "chitti": {
+  "voice": {
+   "am_puck": 1.0
+  },
+  "speed": 1.08,
+  "pitch_semitones": 5,
+  "formant": "preserved",
+  "fx": "bright"
+ },
+ "meera": {
+  "voice": {
+   "af_sky": 0.6,
+   "af_bella": 0.4
+  },
+  "speed": 1.05,
+  "pitch_semitones": 3,
+  "formant": "preserved",
+  "fx": "bright"
+ },
+ "lumo": {
+  "voice": {
+   "af_sky": 0.5,
+   "am_puck": 0.5
+  },
+  "speed": 1.04,
+  "pitch_semitones": 6,
+  "formant": "preserved",
+  "fx": "sparkle"
+ },
+ "mom": {
+  "voice": {
+   "af_heart": 0.7,
+   "af_bella": 0.3
+  },
+  "speed": 0.9,
+  "pitch_semitones": 0,
+  "fx": "memory"
+ },
+ "kabir": {
+  "voice": {
+   "am_puck": 1.0
+  },
+  "speed": 0.98,
+  "pitch_semitones": 4,
+  "formant": "preserved",
+  "fx": "bright"
+ }
 }

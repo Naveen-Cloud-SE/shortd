@@ -1,0 +1,82 @@
+{
+ "total": 33.859,
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Wait! If the room fades, we disappear too?",
+   "speaker": "kabir",
+   "start": 0.25,
+   "end": 2.3895833333333334
+  },
+  {
+   "scene": "key_talk",
+   "text": "Only one thing can save it. The golden key this room lost long ago.",
+   "speaker": "lumo",
+   "start": 2.7395833333333335,
+   "end": 6.5521666666666665
+  },
+  {
+   "scene": "search",
+   "text": "So they searched. Under teddy bears. Inside umbrellas.",
+   "speaker": "narrator",
+   "start": 6.902166666666666,
+   "end": 10.166208333333334
+  },
+  {
+   "scene": "socks",
+   "text": "Found a sock! Found another sock! Still no key!",
+   "speaker": "kabir",
+   "start": 10.516208333333333,
+   "end": 12.909125
+  },
+  {
+   "scene": "where",
+   "text": "Lumo, where did the key go?",
+   "speaker": "meera",
+   "start": 13.259125000000001,
+   "end": 14.850375000000001
+  },
+  {
+   "scene": "hid",
+   "text": "Your mother hid it. Somewhere only her daughter would look.",
+   "speaker": "lumo",
+   "start": 15.200375000000001,
+   "end": 17.62825
+  },
+  {
+   "scene": "look",
+   "text": "Meera looked down at the music box in her hands.",
+   "speaker": "narrator",
+   "start": 17.978250000000003,
+   "end": 20.639833333333335
+  },
+  {
+   "scene": "found",
+   "text": "She lifted the tiny dancer, and there it was.",
+   "speaker": "narrator",
+   "start": 20.989833333333337,
+   "end": 23.803208333333338
+  },
+  {
+   "scene": "warn",
+   "text": "But Meera, if you take the key out, the song stops forever.",
+   "speaker": "lumo",
+   "start": 24.15320833333334,
+   "end": 27.102375000000006
+  },
+  {
+   "scene": "cry",
+   "text": "Mom's song... gone forever?",
+   "speaker": "meera",
+   "start": 27.452375000000007,
+   "end": 29.114416666666674
+  },
+  {
+   "scene": "end",
+   "text": "Her mother's song, or the way home. What would you choose?",
+   "speaker": "narrator",
+   "start": 29.614416666666674,
+   "end": 32.70900000000001
+  }
+ ]
+}

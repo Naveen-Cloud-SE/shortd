@@ -106,6 +106,8 @@ PEOPLE = {
     # The Blue Door kids (bright palette)
     "meera": dict(skin=(0.86, 0.64, 0.50), hair=(0.12, 0.07, 0.07), shirt=(0.99, 0.76, 0.18), pants=(0.22, 0.52, 0.86),
                   iris=(0.32, 0.18, 0.10), grey=0.0, mustache=False, glasses=False, height=1.0, build=0.92, style="long"),
+    "mom": dict(skin=(0.86, 0.64, 0.50), hair=(0.12, 0.07, 0.07), shirt=(0.74, 0.56, 0.92), pants=(0.55, 0.38, 0.75),
+                iris=(0.32, 0.18, 0.10), grey=0.0, mustache=False, glasses=False, height=1.1, build=0.95, style="long"),
     "kabir": dict(skin=(0.78, 0.55, 0.40), hair=(0.07, 0.05, 0.06), shirt=(0.95, 0.30, 0.30), pants=(0.20, 0.30, 0.45),
                   iris=(0.28, 0.16, 0.08), grey=0.0, mustache=False, glasses=False, height=0.96, build=1.0, style="messy"),
 }
@@ -339,7 +341,13 @@ def dad_sleeping(c, x, y, s, t):
 def end_question(c, p, t, q, sub="Comment your answer below"):
     k = seg(p, 0.35, 0.55)
     c.set_source_rgba(0, 0, 0, 0.55 * k); c.rectangle(0, 0, W, H); c.fill()
-    text(c, q, W / 2, 760, 96, ACCENT, k, stroke=14)
+    size = 96
+    c.select_font_face(FONT, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
+    while size > 50:
+        c.set_font_size(size)
+        if c.text_extents(q)[2] <= W - 100: break
+        size -= 4
+    text(c, q, W / 2, 760, size, ACCENT, k, stroke=14)
     text(c, sub, W / 2, 880, 46, WHITE, k)
     k2 = seg(p, 0.6, 0.75)
     rrect(c, W / 2 - 230, 1020, 460, 100, 50); c.set_source_rgba(*RED, k2); c.fill()

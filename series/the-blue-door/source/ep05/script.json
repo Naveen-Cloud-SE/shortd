@@ -1,0 +1,83 @@
+{
+ "title": "The Blue Door - Part 5: The New Keeper",
+ "cast": {
+  "narrator": "sid",
+  "meera": "meera",
+  "kabir": "kabir",
+  "lumo": "lumo",
+  "mom": "mom"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "speaker": "meera",
+   "text": "Then I'll be the keeper."
+  },
+  {
+   "scene": "no",
+   "speaker": "lumo",
+   "text": "Meera, no! You'd have to stay here forever!"
+  },
+  {
+   "scene": "idea",
+   "speaker": "meera",
+   "text": "Not here. Out there, where people are still losing things."
+  },
+  {
+   "scene": "glow",
+   "speaker": "narrator",
+   "text": "Lumo's light flickered. Then it glowed brighter than ever.",
+   "say": "Loomo's light flickered. Then it glowed brighter than ever."
+  },
+  {
+   "scene": "love",
+   "speaker": "lumo",
+   "text": "A keeper of the outside world? Nobody has ever done that. I love it!"
+  },
+  {
+   "scene": "night",
+   "speaker": "narrator",
+   "text": "That night, lost things floated home, one by one."
+  },
+  {
+   "scene": "grandpa",
+   "speaker": "narrator",
+   "text": "A grandpa found his old glasses. A little girl found her teddy."
+  },
+  {
+   "scene": "ball",
+   "speaker": "kabir",
+   "text": "And I'm keeping my cricket ball!"
+  },
+  {
+   "scene": "window",
+   "speaker": "narrator",
+   "text": "When Meera got home, the music box was waiting on her window."
+  },
+  {
+   "scene": "song",
+   "speaker": "narrator",
+   "text": "And it was playing her mother's song again."
+  },
+  {
+   "scene": "thanks",
+   "speaker": "meera",
+   "text": "Thank you, Mom."
+  },
+  {
+   "scene": "wall",
+   "speaker": "narrator",
+   "text": "Then, on her bedroom wall, a tiny blue door appeared."
+  },
+  {
+   "scene": "partner",
+   "speaker": "lumo",
+   "text": "Hi, partner!"
+  },
+  {
+   "scene": "end",
+   "speaker": "narrator",
+   "text": "What would you want back from the lost room?"
+  }
+ ]
+}

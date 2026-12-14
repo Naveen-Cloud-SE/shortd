@@ -1,0 +1,69 @@
+{
+ "title": "The Blue Door - Part 3: The Golden Key",
+ "cast": {
+  "narrator": "sid",
+  "meera": "meera",
+  "kabir": "kabir",
+  "lumo": "lumo",
+  "mom": "mom"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "speaker": "kabir",
+   "text": "Wait! If the room fades, we disappear too?"
+  },
+  {
+   "scene": "key_talk",
+   "speaker": "lumo",
+   "text": "Only one thing can save it. The golden key this room lost long ago."
+  },
+  {
+   "scene": "search",
+   "speaker": "narrator",
+   "text": "So they searched. Under teddy bears. Inside umbrellas."
+  },
+  {
+   "scene": "socks",
+   "speaker": "kabir",
+   "text": "Found a sock! Found another sock! Still no key!"
+  },
+  {
+   "scene": "where",
+   "speaker": "meera",
+   "text": "Lumo, where did the key go?",
+   "say": "Loomo, where did the key go?"
+  },
+  {
+   "scene": "hid",
+   "speaker": "lumo",
+   "text": "Your mother hid it. Somewhere only her daughter would look."
+  },
+  {
+   "scene": "look",
+   "speaker": "narrator",
+   "text": "Meera looked down at the music box in her hands."
+  },
+  {
+   "scene": "found",
+   "speaker": "narrator",
+   "text": "She lifted the tiny dancer, and there it was."
+  },
+  {
+   "scene": "warn",
+   "speaker": "lumo",
+   "text": "But Meera, if you take the key out, the song stops forever."
+  },
+  {
+   "scene": "cry",
+   "speaker": "meera",
+   "text": "Mom's song... gone forever?",
+   "gap": 0.5
+  },
+  {
+   "scene": "end",
+   "speaker": "narrator",
+   "text": "Her mother's song, or the way home. What would you choose?"
+  }
+ ]
+}

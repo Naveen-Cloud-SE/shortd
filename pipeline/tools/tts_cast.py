@@ -19,7 +19,9 @@ FX = {"": "",
       "holo": ",chorus=0.5:0.9:25:0.2:0.25:2,aecho=0.8:0.4:45:0.12,highpass=f=120",
       "villain": ",aecho=0.8:0.6:30:0.35,equalizer=f=150:t=q:w=1:g=4",
       "warm": ",highpass=f=70,equalizer=f=180:t=q:w=1:g=2,equalizer=f=4500:t=q:w=1.5:g=1.2,aecho=0.8:0.5:40:0.06",
-      "bright": ",highpass=f=110,equalizer=f=3200:t=q:w=1.2:g=2"}
+      "bright": ",highpass=f=110,equalizer=f=3200:t=q:w=1.2:g=2",
+      "sparkle": ",highpass=f=140,equalizer=f=4000:t=q:w=1.2:g=2.5,aecho=0.8:0.4:22:0.12",
+      "memory": ",highpass=f=120,lowpass=f=7000,aecho=0.8:0.6:60|120:0.25|0.12,equalizer=f=2500:t=q:w=1.2:g=1.5"}
 
 
 def say(text, c):

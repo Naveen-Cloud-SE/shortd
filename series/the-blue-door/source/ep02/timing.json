@@ -1,0 +1,89 @@
+{
+ "total": 34.38704166666666,
+ "lines": [
+  {
+   "scene": "dark",
+   "text": "The voice in the dark belonged to something tiny.",
+   "speaker": "narrator",
+   "start": 0.25,
+   "end": 3.0454166666666667
+  },
+  {
+   "scene": "hello",
+   "text": "Hello! Sorry, sorry! I didn't mean to scare you!",
+   "speaker": "lumo",
+   "start": 3.3954166666666667,
+   "end": 5.659916666666667
+  },
+  {
+   "scene": "point",
+   "text": "Whoa! A talking lamp!",
+   "speaker": "kabir",
+   "start": 6.009916666666667,
+   "end": 7.067583333333334
+  },
+  {
+   "scene": "intro",
+   "text": "I'm Lumo. The keeper of lost things.",
+   "speaker": "lumo",
+   "start": 7.417583333333334,
+   "end": 9.413833333333335
+  },
+  {
+   "scene": "close",
+   "text": "Lumo floated close to Meera, and his light turned soft.",
+   "speaker": "narrator",
+   "start": 9.763833333333334,
+   "end": 12.997291666666667
+  },
+  {
+   "scene": "eyes",
+   "text": "You have her eyes. Your mother's eyes.",
+   "speaker": "lumo",
+   "start": 13.347291666666667,
+   "end": 15.137375
+  },
+  {
+   "scene": "ask",
+   "text": "You knew my mom?",
+   "speaker": "meera",
+   "start": 15.487375,
+   "end": 16.476875
+  },
+  {
+   "scene": "memory",
+   "text": "She found this door when she was your age. She was the keeper before me.",
+   "speaker": "lumo",
+   "start": 16.976875,
+   "end": 20.499624999999998
+  },
+  {
+   "scene": "smile",
+   "text": "So that's why she always smiled at blue doors.",
+   "speaker": "meera",
+   "start": 20.849625,
+   "end": 23.2415
+  },
+  {
+   "scene": "flicker",
+   "text": "But then, every shelf began to flicker.",
+   "speaker": "narrator",
+   "start": 23.5915,
+   "end": 25.94175
+  },
+  {
+   "scene": "panic",
+   "text": "Oh no. The room is fading. And when it fades, the door never opens again.",
+   "speaker": "lumo",
+   "start": 26.29175,
+   "end": 30.490541666666665
+  },
+  {
+   "scene": "end",
+   "text": "Can they save it? Follow for part three.",
+   "speaker": "narrator",
+   "start": 30.840541666666667,
+   "end": 33.23704166666667
+  }
+ ]
+}
