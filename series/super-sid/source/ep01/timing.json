@@ -1,0 +1,89 @@
+{
+ "total": 33.903124999999996,
+ "lines": [
+  {
+   "scene": "float",
+   "text": "One fine morning, I woke up... floating.",
+   "speaker": "narrator",
+   "start": 0.25,
+   "end": 2.739333333333333
+  },
+  {
+   "scene": "ceiling",
+   "text": "Whoa! Whoa! Why am I touching the ceiling?",
+   "speaker": "sid",
+   "start": 3.139333333333333,
+   "end": 5.462375
+  },
+  {
+   "scene": "laser",
+   "text": "Then I sneezed. And lasers shot out of my eyes.",
+   "speaker": "narrator",
+   "start": 5.812374999999999,
+   "end": 8.77675
+  },
+  {
+   "scene": "poster",
+   "text": "Oops. Sorry, poster.",
+   "speaker": "sid",
+   "start": 9.12675,
+   "end": 10.722541666666666
+  },
+  {
+   "scene": "mom",
+   "text": "Sid! Why is your room smoking?",
+   "speaker": "mom",
+   "start": 11.122541666666667,
+   "end": 12.862583333333333
+  },
+  {
+   "scene": "toast",
+   "text": "Nothing, Mom! Just making toast!",
+   "speaker": "sid",
+   "start": 13.212583333333333,
+   "end": 15.422583333333332
+  },
+  {
+   "scene": "bus",
+   "text": "Outside, I ran faster than the school bus.",
+   "speaker": "narrator",
+   "start": 15.772583333333333,
+   "end": 18.400291666666668
+  },
+  {
+   "scene": "car",
+   "text": "I lifted a car with one hand. Like a pillow.",
+   "speaker": "narrator",
+   "start": 18.750291666666666,
+   "end": 21.513708333333334
+  },
+  {
+   "scene": "hero",
+   "text": "Okay. I'm basically a superhero now.",
+   "speaker": "sid",
+   "start": 21.86370833333333,
+   "end": 24.460541666666664
+  },
+  {
+   "scene": "scream",
+   "text": "Then, near the old clock tower, someone screamed.",
+   "speaker": "narrator",
+   "start": 24.810541666666666,
+   "end": 27.605333333333334
+  },
+  {
+   "scene": "help",
+   "text": "Help! Somebody please help!",
+   "speaker": "tara",
+   "start": 27.955333333333332,
+   "end": 29.510416666666664
+  },
+  {
+   "scene": "end",
+   "text": "Looks like a job for me. Part two, tomorrow.",
+   "speaker": "narrator",
+   "start": 29.910416666666666,
+   "end": 32.753125
+  }
+ ]
+}

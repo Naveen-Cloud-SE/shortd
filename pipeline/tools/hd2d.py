@@ -116,6 +116,13 @@ PEOPLE = {
                     iris=(0.25, 0.15, 0.10), grey=0.3, mustache=False, glasses=True, height=1.05, build=1.0, style="long"),
     "villager": dict(skin=(0.70, 0.50, 0.36), hair=(0.10, 0.08, 0.08), shirt=(0.95, 0.60, 0.25), pants=(0.30, 0.30, 0.40),
                      iris=(0.25, 0.15, 0.10), grey=0.0, mustache=True, glasses=False, height=1.02, build=1.05),
+    # Sid: our narrator as a character (24-25, stylish quiff, light stubble). Update from Naveen's photos when they arrive.
+    "sid": dict(skin=(0.97, 0.80, 0.68), hair=(0.08, 0.06, 0.06), shirt=(0.16, 0.25, 0.55), pants=(0.22, 0.30, 0.48),
+                iris=(0.24, 0.14, 0.08), grey=0.0, mustache=False, mcol=(0.12, 0.09, 0.08), glasses=False, height=1.08, build=1.02,
+                style="quiff", beard=False),
+    "sid_sleepy": dict(skin=(0.97, 0.80, 0.68), hair=(0.08, 0.06, 0.06), shirt=(0.62, 0.78, 0.98), pants=(0.62, 0.78, 0.98),
+                       iris=(0.24, 0.14, 0.08), grey=0.0, mustache=False, mcol=(0.12, 0.09, 0.08), glasses=False, height=1.08, build=1.02,
+                       style="messy", beard=False),
     "kabir": dict(skin=(0.78, 0.55, 0.40), hair=(0.07, 0.05, 0.06), shirt=(0.95, 0.30, 0.30), pants=(0.20, 0.30, 0.45),
                   iris=(0.28, 0.16, 0.08), grey=0.0, mustache=False, glasses=False, height=0.96, build=1.0, style="messy"),
 }
@@ -191,6 +198,10 @@ def person(c, x, y, s=1.0, kind="arjun", t=None, emotion="neutral", talk=0.0, bl
     g = cairo.RadialGradient(-30, hy - 40, 10, 0, hy, 125)
     g.add_color_stop_rgb(0, *lit(skin, 0.18)); g.add_color_stop_rgb(0.7, *skin); g.add_color_stop_rgb(1, *dk(skin, 0.22))
     c.set_source(g); c.fill_preserve(); c.set_source_rgba(*dk(skin, 0.5), 0.5); c.set_line_width(4); c.stroke()
+    if P.get("beard"):  # light stubble along the jaw
+        c.save(); c.translate(0, hy); c.scale(1, 1.08)
+        c.new_path(); c.arc(0, 0, 108, 0.06 * math.pi, 0.94 * math.pi); c.arc_negative(0, -12, 92, 0.9 * math.pi, 0.1 * math.pi); c.close_path()
+        c.restore(); c.set_source_rgba(*hair, 0.24); c.fill()
     # front hair
     c.new_path()
     if style == "long":  # centre parting, soft side curtains
@@ -206,6 +217,13 @@ def person(c, x, y, s=1.0, kind="arjun", t=None, emotion="neutral", talk=0.0, bl
             c.curve_to(dx - 30, dy + 10, dx - 10, dy - 25, dx + 10, dy - 5)
         c.curve_to(118, hy - 30, 110, hy - 10, 114, hy + 0)
         c.curve_to(90, hy - 70, 30, hy - 80, 0, hy - 72); c.curve_to(-40, hy - 82, -95, hy - 60, -114, hy + 0)
+    elif style == "quiff":  # volume swept up and to the side
+        c.move_to(-114, hy + 5)
+        c.curve_to(-130, hy - 110, -70, hy - 185, 30, hy - 178)
+        c.curve_to(110, hy - 172, 140, hy - 110, 118, hy - 25)
+        c.curve_to(104, hy - 62, 82, hy - 88, 50, hy - 90)
+        c.curve_to(10, hy - 96, -50, hy - 88, -80, hy - 70)
+        c.curve_to(-100, hy - 52, -108, hy - 22, -114, hy + 5)
     elif kind == "arjun":  # swept fringe
         c.move_to(-114, hy + 5)
         c.curve_to(-125, hy - 90, -60, hy - 150, 20, hy - 140)
@@ -224,7 +242,11 @@ def person(c, x, y, s=1.0, kind="arjun", t=None, emotion="neutral", talk=0.0, bl
             ang = a * 2 * math.pi / 5
             c.set_source_rgb(1.0, 0.45, 0.6); c.arc(78 + 14 * math.cos(ang), hy - 92 + 14 * math.sin(ang), 11, 0, 2 * math.pi); c.fill()
         c.set_source_rgb(1, 0.9, 0.3); c.arc(78, hy - 92, 8, 0, 2 * math.pi); c.fill()
-    if kind == "arjun" or style:  # hair strands
+    if style == "quiff":  # shine streaks follow the quiff
+        c.set_source_rgba(1, 1, 1, 0.16); c.set_line_width(6)
+        for dx in (-50, -10, 30):
+            c.move_to(dx - 40, hy - 95); c.curve_to(dx - 20, hy - 150, dx + 30, hy - 168, dx + 70, hy - 150); c.stroke()
+    elif kind == "arjun" or style:  # hair strands
         c.set_source_rgba(1, 1, 1, 0.12); c.set_line_width(5)
         for dx in (-40, 0, 40):
             c.move_to(dx - 30, hy - 120); c.curve_to(dx, hy - 115, dx + 30, hy - 95, dx + 50, hy - 70); c.stroke()
@@ -271,8 +293,12 @@ def person(c, x, y, s=1.0, kind="arjun", t=None, emotion="neutral", talk=0.0, bl
     my = ey + 66
     if P["mustache"]:
         c.set_source_rgb(*P.get("mcol", (0.25, 0.22, 0.22)))
-        c.move_to(-46, my + 4); c.curve_to(-30, my - 16, -6, my - 12, 0, my - 4); c.curve_to(6, my - 12, 30, my - 16, 46, my + 4)
-        c.curve_to(26, my - 2, 8, my + 2, 0, my); c.curve_to(-8, my + 2, -26, my - 2, -46, my + 4); c.fill()
+        if P.get("beard"):  # thin, neat moustache
+            c.move_to(-36, my + 2); c.curve_to(-20, my - 10, -4, my - 8, 0, my - 3); c.curve_to(4, my - 8, 20, my - 10, 36, my + 2)
+            c.curve_to(20, my - 2, 6, my + 0, 0, my - 1); c.curve_to(-6, my + 0, -20, my - 2, -36, my + 2); c.fill()
+        else:
+            c.move_to(-46, my + 4); c.curve_to(-30, my - 16, -6, my - 12, 0, my - 4); c.curve_to(6, my - 12, 30, my - 16, 46, my + 4)
+            c.curve_to(26, my - 2, 8, my + 2, 0, my); c.curve_to(-8, my + 2, -26, my - 2, -46, my + 4); c.fill()
     # mouth
     mo = talk
     mouth_y = my + (10 if P["mustache"] else 0)

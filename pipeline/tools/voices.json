@@ -92,5 +92,14 @@
   "speed": 0.95,
   "pitch_semitones": 0,
   "fx": "warm"
+ },
+ "mom_home": {
+  "voice": {
+   "af_heart": 0.7,
+   "af_bella": 0.3
+  },
+  "speed": 0.98,
+  "pitch_semitones": 0,
+  "fx": "warm"
  }
 }

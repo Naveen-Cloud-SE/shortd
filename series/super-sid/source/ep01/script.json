@@ -1,0 +1,74 @@
+{
+ "title": "Super Sid - Part 1",
+ "cast": {
+  "narrator": "sid",
+  "sid": "sid",
+  "mom": "mom_home",
+  "tara": "tara"
+ },
+ "lines": [
+  {
+   "scene": "float",
+   "speaker": "narrator",
+   "text": "One fine morning, I woke up... floating.",
+   "gap": 0.4
+  },
+  {
+   "scene": "ceiling",
+   "speaker": "sid",
+   "text": "Whoa! Whoa! Why am I touching the ceiling?"
+  },
+  {
+   "scene": "laser",
+   "speaker": "narrator",
+   "text": "Then I sneezed. And lasers shot out of my eyes."
+  },
+  {
+   "scene": "poster",
+   "speaker": "sid",
+   "text": "Oops. Sorry, poster.",
+   "gap": 0.4
+  },
+  {
+   "scene": "mom",
+   "speaker": "mom",
+   "text": "Sid! Why is your room smoking?"
+  },
+  {
+   "scene": "toast",
+   "speaker": "sid",
+   "text": "Nothing, Mom! Just making toast!"
+  },
+  {
+   "scene": "bus",
+   "speaker": "narrator",
+   "text": "Outside, I ran faster than the school bus."
+  },
+  {
+   "scene": "car",
+   "speaker": "narrator",
+   "text": "I lifted a car with one hand. Like a pillow."
+  },
+  {
+   "scene": "hero",
+   "speaker": "sid",
+   "text": "Okay. I'm basically a superhero now."
+  },
+  {
+   "scene": "scream",
+   "speaker": "narrator",
+   "text": "Then, near the old clock tower, someone screamed."
+  },
+  {
+   "scene": "help",
+   "speaker": "tara",
+   "text": "Help! Somebody please help!",
+   "gap": 0.4
+  },
+  {
+   "scene": "end",
+   "speaker": "narrator",
+   "text": "Looks like a job for me. Part two, tomorrow."
+  }
+ ]
+}

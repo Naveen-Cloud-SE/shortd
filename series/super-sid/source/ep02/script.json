@@ -1,0 +1,83 @@
+{
+ "title": "Super Sid - Part 2",
+ "cast": {
+  "narrator": "sid",
+  "sid": "sid",
+  "mom": "mom_home",
+  "tara": "tara"
+ },
+ "lines": [
+  {
+   "scene": "kite",
+   "speaker": "narrator",
+   "text": "A little girl's kite was stuck on top of the clock tower."
+  },
+  {
+   "scene": "cry",
+   "speaker": "tara",
+   "text": "My kite! It's gone forever!"
+  },
+  {
+   "scene": "pose",
+   "speaker": "sid",
+   "text": "Don't worry. I've got this."
+  },
+  {
+   "scene": "fly",
+   "speaker": "narrator",
+   "text": "I flew past the birds, past the clouds..."
+  },
+  {
+   "scene": "flip",
+   "speaker": "narrator",
+   "text": "grabbed the kite, and did a super cool flip."
+  },
+  {
+   "scene": "who",
+   "speaker": "tara",
+   "text": "Wow! Mister, who are you?"
+  },
+  {
+   "scene": "super",
+   "speaker": "sid",
+   "text": "Just call me... Super Sid.",
+   "gap": 0.4
+  },
+  {
+   "scene": "cheer",
+   "speaker": "narrator",
+   "text": "The whole town cheered. I was famous!"
+  },
+  {
+   "scene": "wake",
+   "speaker": "mom",
+   "text": "Sid! Wake up! It's ten o'clock!"
+  },
+  {
+   "scene": "what",
+   "speaker": "sid",
+   "text": "Wait... what?",
+   "gap": 0.4
+  },
+  {
+   "scene": "nopower",
+   "speaker": "narrator",
+   "text": "No powers. No cape. Just my blanket."
+  },
+  {
+   "scene": "maybe",
+   "speaker": "sid",
+   "text": "Maybe the dream is still running."
+  },
+  {
+   "scene": "sleep",
+   "speaker": "sid",
+   "text": "Five more minutes. I have a city to save."
+  },
+  {
+   "scene": "end",
+   "speaker": "narrator",
+   "text": "Ever had a dream like this? Comment below!"
+  }
+ ]
+}
