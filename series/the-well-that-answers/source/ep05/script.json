@@ -1,0 +1,437 @@
+{
+ "title": "The Well That Answers - Part 5",
+ "kit": "wellkit",
+ "kinds": {
+  "riya": "riya",
+  "arjun": "arjun",
+  "headmaster": "headmaster",
+  "fake": "headmaster"
+ },
+ "cast": {
+  "narrator": "sid",
+  "riya": "riya",
+  "arjun": "arjun",
+  "headmaster": "headmaster",
+  "fake": "headmaster",
+  "well": "well"
+ },
+ "mood": "magic",
+ "duck": [],
+ "lines": [
+  {
+   "scene": "undo",
+   "speaker": "fake",
+   "text": "Nobody can undo the swap. Unless someone gives up their question.",
+   "shot": {
+    "set": "village",
+    "cam": [
+     1.25,
+     1.25,
+     540,
+     1000
+    ],
+    "cu": [
+     "headmaster",
+     {
+      "emotion": "smile",
+      "look": -0.3
+     }
+    ]
+   }
+  },
+  {
+   "scene": "used",
+   "speaker": "arjun",
+   "text": "I already used mine. On a maths test.",
+   "shot": {
+    "set": "village",
+    "cam": [
+     1.25,
+     1.25,
+     540,
+     1000
+    ],
+    "cu": [
+     "arjun",
+     {
+      "emotion": "sad",
+      "sweat": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "scene": "still",
+   "speaker": "narrator",
+   "text": "But the whole village still had their questions left.",
+   "shot": {
+    "set": "village",
+    "cam": [
+     1.0,
+     1.0,
+     540,
+     1250
+    ],
+    "actors": [
+     [
+      "villager",
+      110,
+      1850,
+      0.6,
+      {
+       "emotion": "smile"
+      }
+     ],
+     [
+      "teacher",
+      282,
+      1870,
+      0.6,
+      {}
+     ],
+     [
+      "mom",
+      454,
+      1850,
+      0.6,
+      {
+       "emotion": "smile"
+      }
+     ],
+     [
+      "dad",
+      626,
+      1870,
+      0.6,
+      {}
+     ],
+     [
+      "oldman",
+      798,
+      1850,
+      0.58,
+      {
+       "emotion": "smile"
+      }
+     ],
+     [
+      "villager",
+      970,
+      1870,
+      0.6,
+      {}
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "truth",
+   "speaker": "narrator",
+   "text": "Riya ran through the village, telling everyone the truth.",
+   "shot": {
+    "set": "village",
+    "cam": [
+     1.05,
+     1.05,
+     540,
+     1250
+    ],
+    "actors": [
+     [
+      "riya",
+      100,
+      1830,
+      0.76,
+      {
+       "walk_to": 900,
+       "emotion": "smile",
+       "look": 1
+      }
+     ],
+     [
+      "villager",
+      300,
+      1870,
+      0.6,
+      {
+       "emotion": "shock"
+      }
+     ],
+     [
+      "mom",
+      700,
+      1870,
+      0.6,
+      {
+       "emotion": "shock"
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "gift",
+   "speaker": "narrator",
+   "text": "One by one, they came to the well. And gave their question as a gift.",
+   "shot": {
+    "set": "village",
+    "set_args": {
+     "glow_k": 0.7
+    },
+    "cam": [
+     1.0,
+     1.0,
+     540,
+     1250
+    ],
+    "actors": [
+     [
+      "villager",
+      110,
+      1850,
+      0.6,
+      {
+       "emotion": "smile"
+      }
+     ],
+     [
+      "teacher",
+      282,
+      1870,
+      0.6,
+      {}
+     ],
+     [
+      "mom",
+      454,
+      1850,
+      0.6,
+      {
+       "emotion": "smile"
+      }
+     ],
+     [
+      "dad",
+      626,
+      1870,
+      0.6,
+      {}
+     ],
+     [
+      "oldman",
+      798,
+      1850,
+      0.58,
+      {
+       "emotion": "smile"
+      }
+     ],
+     [
+      "villager",
+      970,
+      1870,
+      0.6,
+      {}
+     ]
+    ],
+    "fx": [
+     [
+      "orbs_in",
+      {}
+     ]
+    ],
+    "sfx": [
+     [
+      0.3,
+      "chime",
+      0.15,
+      {}
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "back",
+   "speaker": "riya",
+   "text": "We don't need answers. We need our headmaster back!",
+   "shot": {
+    "set": "village",
+    "cam": [
+     1.25,
+     1.25,
+     540,
+     1000
+    ],
+    "cu": [
+     "riya",
+     {
+      "emotion": "smile",
+      "arm_out": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "scene": "undid",
+   "speaker": "narrator",
+   "text": "The well glowed brighter, and brighter, and the swap undid itself.",
+   "shot": {
+    "set": "village",
+    "set_args": {
+     "glow_k": 1.0
+    },
+    "cam": [
+     1.05,
+     1.25,
+     540,
+     1250
+    ],
+    "fx": [
+     [
+      "glowup",
+      {
+       "k0": 0.1,
+       "k1": 0.75
+      }
+     ]
+    ],
+    "sfx": [
+     [
+      0.2,
+      "rise",
+      0.15,
+      {}
+     ],
+     [
+      1.6,
+      "chime",
+      0.25,
+      {
+       "base": 1568
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "home",
+   "speaker": "headmaster",
+   "text": "Riya. Arjun. Thank you. It's good to be home.",
+   "shot": {
+    "set": "village",
+    "cam": [
+     1.25,
+     1.25,
+     540,
+     1000
+    ],
+    "cu": [
+     "headmaster",
+     {
+      "emotion": "smile",
+      "tears": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "scene": "quiet",
+   "speaker": "narrator",
+   "text": "And the well? It's quiet now. Just a well.",
+   "shot": {
+    "set": "village",
+    "cam": [
+     1.1,
+     1.0,
+     540,
+     1250
+    ],
+    "actors": [
+     [
+      "riya",
+      260,
+      1830,
+      0.72,
+      {
+       "emotion": "smile"
+      }
+     ],
+     [
+      "headmaster",
+      540,
+      1840,
+      0.76,
+      {
+       "emotion": "smile"
+      }
+     ],
+     [
+      "arjun",
+      820,
+      1835,
+      0.72,
+      {
+       "emotion": "smile"
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "maths",
+   "speaker": "arjun",
+   "text": "So... will I pass my maths test?",
+   "shot": {
+    "set": "village",
+    "cam": [
+     1.25,
+     1.25,
+     540,
+     1000
+    ],
+    "cu": [
+     "arjun",
+     {
+      "emotion": "smile",
+      "look": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "scene": "study",
+   "speaker": "headmaster",
+   "text": "Only if you study, Arjun.",
+   "shot": {
+    "set": "village",
+    "cam": [
+     1.25,
+     1.25,
+     540,
+     1000
+    ],
+    "cu": [
+     "headmaster",
+     {
+      "emotion": "smile",
+      "look": -0.2
+     }
+    ]
+   },
+   "gap": 0.3
+  },
+  {
+   "scene": "end",
+   "speaker": "narrator",
+   "text": "What would you ask the well? Comment below!",
+   "shot": {
+    "set": "village",
+    "set_args": {},
+    "end": {
+     "q": "WHAT WOULD YOU ASK?",
+     "sub": "Comment below"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "total": 39.76283333333334,
+ "lines": [
+  {
+   "scene": "undo",
+   "text": "Nobody can undo the swap. Unless someone gives up their question.",
+   "speaker": "fake",
+   "start": 0.25,
+   "end": 4.5795
+  },
+  {
+   "scene": "used",
+   "text": "I already used mine. On a maths test.",
+   "speaker": "arjun",
+   "start": 4.9295,
+   "end": 7.105916666666667
+  },
+  {
+   "scene": "still",
+   "text": "But the whole village still had their questions left.",
+   "speaker": "narrator",
+   "start": 7.455916666666667,
+   "end": 10.294125000000001
+  },
+  {
+   "scene": "truth",
+   "text": "Riya ran through the village, telling everyone the truth.",
+   "speaker": "narrator",
+   "start": 10.644125,
+   "end": 13.827250000000001
+  },
+  {
+   "scene": "gift",
+   "text": "One by one, they came to the well. And gave their question as a gift.",
+   "speaker": "narrator",
+   "start": 14.17725,
+   "end": 18.087875
+  },
+  {
+   "scene": "back",
+   "text": "We don't need answers. We need our headmaster back!",
+   "speaker": "riya",
+   "start": 18.437875000000002,
+   "end": 21.138375000000003
+  },
+  {
+   "scene": "undid",
+   "text": "The well glowed brighter, and brighter, and the swap undid itself.",
+   "speaker": "narrator",
+   "start": 21.488375,
+   "end": 25.017791666666668
+  },
+  {
+   "scene": "home",
+   "text": "Riya. Arjun. Thank you. It's good to be home.",
+   "speaker": "headmaster",
+   "start": 25.36779166666667,
+   "end": 28.61654166666667
+  },
+  {
+   "scene": "quiet",
+   "text": "And the well? It's quiet now. Just a well.",
+   "speaker": "narrator",
+   "start": 28.966541666666668,
+   "end": 31.2895
+  },
+  {
+   "scene": "maths",
+   "text": "So... will I pass my maths test?",
+   "speaker": "arjun",
+   "start": 31.6395,
+   "end": 33.465833333333336
+  },
+  {
+   "scene": "study",
+   "text": "Only if you study, Arjun.",
+   "speaker": "headmaster",
+   "start": 33.81583333333334,
+   "end": 36.005
+  },
+  {
+   "scene": "end",
+   "text": "What would you ask the well? Comment below!",
+   "speaker": "narrator",
+   "start": 36.30500000000001,
+   "end": 38.61283333333334
+  }
+ ]
+}

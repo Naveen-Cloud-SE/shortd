@@ -1,0 +1,75 @@
+{
+ "total": 32.42175,
+ "lines": [
+  {
+   "scene": "ran",
+   "text": "Riya didn't go to his office. She ran straight to the well.",
+   "speaker": "narrator",
+   "start": 0.25,
+   "end": 3.6386666666666665
+  },
+  {
+   "scene": "yet",
+   "text": "I haven't used my question yet.",
+   "speaker": "riya",
+   "start": 3.9886666666666666,
+   "end": 5.840875
+  },
+  {
+   "scene": "careful",
+   "text": "Wait. Think carefully. You only get one question.",
+   "speaker": "arjun",
+   "start": 6.190875,
+   "end": 8.792583333333333
+  },
+  {
+   "scene": "leaned",
+   "text": "She leaned over the edge, and asked.",
+   "speaker": "narrator",
+   "start": 9.142583333333334,
+   "end": 11.163583333333335
+  },
+  {
+   "scene": "where",
+   "text": "Where is the real headmaster?",
+   "speaker": "riya",
+   "start": 11.513583333333335,
+   "end": 13.013708333333335
+  },
+  {
+   "scene": "ripple",
+   "text": "The water rippled. And a tired voice answered from deep below.",
+   "speaker": "narrator",
+   "start": 13.413708333333336,
+   "end": 17.00754166666667
+  },
+  {
+   "scene": "down",
+   "text": "Down here, Riya. I've been answering questions for twenty years.",
+   "speaker": "well",
+   "start": 17.35754166666667,
+   "end": 21.927958333333336
+  },
+  {
+   "scene": "voice",
+   "text": "The voice in the well... is the headmaster?",
+   "speaker": "arjun",
+   "start": 22.277958333333338,
+   "end": 24.446666666666673
+  },
+  {
+   "scene": "trapped",
+   "text": "The voice in the well was the real headmaster, trapped all along.",
+   "speaker": "narrator",
+   "start": 24.79666666666667,
+   "end": 28.387375000000002
+  },
+  {
+   "scene": "end",
+   "text": "But who trapped him? Follow for part four.",
+   "speaker": "narrator",
+   "start": 28.737375000000004,
+   "end": 31.271750000000004
+  }
+ ]
+}

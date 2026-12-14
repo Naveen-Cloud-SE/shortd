@@ -1,0 +1,68 @@
+{
+ "total": 31.665041666666664,
+ "lines": [
+  {
+   "scene": "watch",
+   "text": "The next day at school, Riya watched the headmaster closely.",
+   "speaker": "narrator",
+   "start": 0.25,
+   "end": 3.500958333333333
+  },
+  {
+   "scene": "same",
+   "text": "He looked the same. Same glasses. Same grey coat.",
+   "speaker": "narrator",
+   "start": 3.8509583333333333,
+   "end": 6.854333333333333
+  },
+  {
+   "scene": "honesty",
+   "text": "Good morning, children. Today, we learn about honesty.",
+   "speaker": "headmaster",
+   "start": 7.2043333333333335,
+   "end": 10.890291666666666
+  },
+  {
+   "scene": "talks",
+   "text": "He even talks the same.",
+   "speaker": "arjun",
+   "start": 11.240291666666668,
+   "end": 12.598833333333335
+  },
+  {
+   "scene": "left",
+   "text": "But he wrote with his left hand. And the real headmaster was right handed.",
+   "speaker": "narrator",
+   "start": 12.948833333333335,
+   "end": 17.033125000000002
+  },
+  {
+   "scene": "photos",
+   "text": "Arjun, look! In every old photo, he writes with his right hand!",
+   "speaker": "riya",
+   "start": 17.383125,
+   "end": 21.197666666666667
+  },
+  {
+   "scene": "smile",
+   "text": "Then the headmaster looked straight at Riya, and smiled a little too wide.",
+   "speaker": "narrator",
+   "start": 21.547666666666665,
+   "end": 25.39095833333333
+  },
+  {
+   "scene": "see",
+   "text": "Riya. Please see me after class.",
+   "speaker": "fake",
+   "start": 25.74095833333333,
+   "end": 27.875833333333333
+  },
+  {
+   "scene": "end",
+   "text": "Should she meet him alone? Comment below.",
+   "speaker": "narrator",
+   "start": 28.27583333333333,
+   "end": 30.515041666666665
+  }
+ ]
+}

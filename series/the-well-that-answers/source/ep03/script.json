@@ -1,0 +1,309 @@
+{
+ "title": "The Well That Answers - Part 3",
+ "kit": "wellkit",
+ "kinds": {
+  "riya": "riya",
+  "arjun": "arjun",
+  "headmaster": "headmaster",
+  "fake": "headmaster"
+ },
+ "cast": {
+  "narrator": "sid",
+  "riya": "riya",
+  "arjun": "arjun",
+  "headmaster": "headmaster",
+  "fake": "headmaster",
+  "well": "well"
+ },
+ "mood": "suspense",
+ "duck": [],
+ "lines": [
+  {
+   "scene": "ran",
+   "speaker": "narrator",
+   "text": "Riya didn't go to his office. She ran straight to the well.",
+   "shot": {
+    "set": "village",
+    "cam": [
+     1.05,
+     1.05,
+     540,
+     1250
+    ],
+    "actors": [
+     [
+      "riya",
+      100,
+      1830,
+      0.76,
+      {
+       "walk_to": 360,
+       "emotion": "shock",
+       "look": 1
+      }
+     ],
+     [
+      "arjun",
+      -80,
+      1835,
+      0.74,
+      {
+       "walk_to": 180,
+       "emotion": "shock",
+       "look": 1
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "yet",
+   "speaker": "riya",
+   "text": "I haven't used my question yet.",
+   "shot": {
+    "set": "village",
+    "cam": [
+     1.25,
+     1.25,
+     540,
+     1000
+    ],
+    "cu": [
+     "riya",
+     {
+      "emotion": "neutral",
+      "look": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "scene": "careful",
+   "speaker": "arjun",
+   "text": "Wait. Think carefully. You only get one question.",
+   "shot": {
+    "set": "village",
+    "cam": [
+     1.25,
+     1.25,
+     540,
+     1000
+    ],
+    "cu": [
+     "arjun",
+     {
+      "emotion": "sad",
+      "look": -0.4
+     }
+    ]
+   }
+  },
+  {
+   "scene": "leaned",
+   "speaker": "narrator",
+   "text": "She leaned over the edge, and asked.",
+   "shot": {
+    "set": "village",
+    "cam": [
+     1.15,
+     1.3,
+     540,
+     1350
+    ],
+    "actors": [
+     [
+      "riya",
+      380,
+      1700,
+      0.78,
+      {
+       "emotion": "neutral",
+       "look": 1,
+       "arm_out": 0.5
+      }
+     ],
+     [
+      "arjun",
+      820,
+      1835,
+      0.72,
+      {
+       "emotion": "sad",
+       "look": -1
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "where",
+   "speaker": "riya",
+   "text": "Where is the real headmaster?",
+   "shot": {
+    "set": "village",
+    "cam": [
+     1.2,
+     1.3,
+     540,
+     1300
+    ],
+    "actors": [
+     [
+      "riya",
+      380,
+      1700,
+      0.8,
+      {
+       "emotion": "neutral",
+       "look": 1,
+       "arm_out": 0.6
+      }
+     ]
+    ],
+    "fx": [
+     [
+      "shout",
+      {
+       "x": 520,
+       "y": 1100
+      }
+     ]
+    ]
+   },
+   "gap": 0.4
+  },
+  {
+   "scene": "ripple",
+   "speaker": "narrator",
+   "text": "The water rippled. And a tired voice answered from deep below.",
+   "shot": {
+    "set": "wellcu",
+    "set_args": {
+     "glow_k": 0.8
+    },
+    "cam": [
+     1.0,
+     1.08,
+     540,
+     1100
+    ],
+    "fx": [
+     [
+      "echo",
+      {
+       "s": "",
+       "y": 1460
+      }
+     ]
+    ],
+    "sfx": [
+     [
+      0.0,
+      "drone",
+      0.15,
+      {
+       "dur": 3.0
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "down",
+   "speaker": "well",
+   "text": "Down here, Riya. I've been answering questions for twenty years.",
+   "shot": {
+    "set": "wellcu",
+    "set_args": {
+     "glow_k": 0.9
+    },
+    "cam": [
+     1.0,
+     1.08,
+     540,
+     1100
+    ],
+    "fx": [
+     [
+      "echo",
+      {
+       "s": "DOWN HERE...",
+       "y": 1460
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "voice",
+   "speaker": "arjun",
+   "text": "The voice in the well... is the headmaster?",
+   "shot": {
+    "set": "village",
+    "cam": [
+     1.25,
+     1.25,
+     540,
+     1000
+    ],
+    "cu": [
+     "arjun",
+     {
+      "emotion": "shock",
+      "look": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "scene": "trapped",
+   "speaker": "narrator",
+   "text": "The voice in the well was the real headmaster, trapped all along.",
+   "shot": {
+    "set": "village",
+    "set_args": {
+     "glow_k": 0.9
+    },
+    "cam": [
+     1.3,
+     1.1,
+     540,
+     1300
+    ],
+    "fx": [
+     [
+      "sparkles",
+      {
+       "box": [
+        300,
+        1000,
+        780,
+        1300
+       ],
+       "col": [
+        0.6,
+        0.9,
+        1
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "end",
+   "speaker": "narrator",
+   "text": "But who trapped him? Follow for part four.",
+   "shot": {
+    "set": "village",
+    "set_args": {
+     "glow_k": 0.8
+    },
+    "end": {
+     "q": "WHO TRAPPED HIM?",
+     "sub": "Comment below"
+    }
+   }
+  }
+ ]
+}

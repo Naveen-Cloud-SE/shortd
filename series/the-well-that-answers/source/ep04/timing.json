@@ -1,0 +1,68 @@
+{
+ "total": 30.780458333333335,
+ "lines": [
+  {
+   "scene": "selfish",
+   "text": "Twenty years ago, I asked this well a selfish question.",
+   "speaker": "well",
+   "start": 0.25,
+   "end": 4.15225
+  },
+  {
+   "scene": "old",
+   "text": "I asked: how can I never grow old?",
+   "speaker": "well",
+   "start": 4.50225,
+   "end": 7.094541666666666
+  },
+  {
+   "scene": "traded",
+   "text": "The well answered, by trading places with him.",
+   "speaker": "narrator",
+   "start": 7.444541666666667,
+   "end": 10.051958333333333
+  },
+  {
+   "scene": "face",
+   "text": "Its spirit took my face. And I became the well.",
+   "speaker": "well",
+   "start": 10.401958333333333,
+   "end": 13.961833333333333
+  },
+  {
+   "scene": "itself",
+   "text": "So the man at school... is the well itself?",
+   "speaker": "riya",
+   "start": 14.311833333333333,
+   "end": 16.612458333333333
+  },
+  {
+   "scene": "steps",
+   "text": "Behind them, footsteps. The fake headmaster had followed them.",
+   "speaker": "narrator",
+   "start": 16.962458333333334,
+   "end": 20.578375
+  },
+  {
+   "scene": "ask",
+   "text": "Riya. You weren't supposed to ask that.",
+   "speaker": "fake",
+   "start": 20.928375000000003,
+   "end": 23.209458333333338
+  },
+  {
+   "scene": "glow",
+   "text": "He grabbed the well rope, and the water began to glow.",
+   "speaker": "narrator",
+   "start": 23.559458333333335,
+   "end": 26.459125
+  },
+  {
+   "scene": "end",
+   "text": "Can Riya save him? Follow for the final part.",
+   "speaker": "narrator",
+   "start": 26.809125,
+   "end": 29.630458333333337
+  }
+ ]
+}

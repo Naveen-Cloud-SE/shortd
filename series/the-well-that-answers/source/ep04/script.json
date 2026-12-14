@@ -1,0 +1,316 @@
+{
+ "title": "The Well That Answers - Part 4",
+ "kit": "wellkit",
+ "kinds": {
+  "riya": "riya",
+  "arjun": "arjun",
+  "headmaster": "headmaster",
+  "fake": "headmaster"
+ },
+ "cast": {
+  "narrator": "sid",
+  "riya": "riya",
+  "arjun": "arjun",
+  "headmaster": "headmaster",
+  "fake": "headmaster",
+  "well": "well"
+ },
+ "mood": "suspense",
+ "duck": [],
+ "lines": [
+  {
+   "scene": "selfish",
+   "speaker": "well",
+   "text": "Twenty years ago, I asked this well a selfish question.",
+   "shot": {
+    "set": "wellcu",
+    "set_args": {
+     "glow_k": 0.8
+    },
+    "cam": [
+     1.0,
+     1.08,
+     540,
+     1100
+    ],
+    "fx": [
+     [
+      "echo",
+      {
+       "s": "",
+       "y": 1460
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "old",
+   "speaker": "well",
+   "text": "I asked: how can I never grow old?",
+   "shot": {
+    "set": "village",
+    "cam": [
+     1.05,
+     1.05,
+     540,
+     1250
+    ],
+    "actors": [
+     [
+      "headmaster",
+      380,
+      1700,
+      0.78,
+      {
+       "emotion": "smile",
+       "look": 1
+      }
+     ]
+    ],
+    "fx": [
+     [
+      "sepia",
+      {
+       "a": 0.3
+      }
+     ]
+    ],
+    "over": [
+     [
+      "txt",
+      {
+       "s": "20 YEARS AGO",
+       "y": 420,
+       "size": 64,
+       "col": [
+        0.6,
+        0.4,
+        0.2
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "traded",
+   "speaker": "narrator",
+   "text": "The well answered, by trading places with him.",
+   "shot": {
+    "set": "village",
+    "set_args": {
+     "glow_k": 0.8
+    },
+    "cam": [
+     1.05,
+     1.05,
+     540,
+     1250
+    ],
+    "fx": [
+     [
+      "swap",
+      {
+       "x": 540,
+       "y": 1750,
+       "s": 0.78
+      }
+     ],
+     [
+      "sepia",
+      {
+       "a": 0.25
+      }
+     ]
+    ],
+    "sfx": [
+     [
+      0.3,
+      "rise",
+      0.15,
+      {}
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "face",
+   "speaker": "well",
+   "text": "Its spirit took my face. And I became the well.",
+   "shot": {
+    "set": "wellcu",
+    "set_args": {
+     "glow_k": 0.9
+    },
+    "cam": [
+     1.0,
+     1.08,
+     540,
+     1100
+    ],
+    "fx": [
+     [
+      "echo",
+      {
+       "s": "I BECAME THE WELL",
+       "y": 1460
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "itself",
+   "speaker": "riya",
+   "text": "So the man at school... is the well itself?",
+   "shot": {
+    "set": "village",
+    "cam": [
+     1.25,
+     1.25,
+     540,
+     1000
+    ],
+    "cu": [
+     "riya",
+     {
+      "emotion": "shock",
+      "look": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "scene": "steps",
+   "speaker": "narrator",
+   "text": "Behind them, footsteps. The fake headmaster had followed them.",
+   "shot": {
+    "set": "village",
+    "cam": [
+     1.05,
+     1.05,
+     540,
+     1250
+    ],
+    "actors": [
+     [
+      "headmaster",
+      1150,
+      1800,
+      0.8,
+      {
+       "walk_to": 880,
+       "emotion": "neutral",
+       "look": -1
+      }
+     ],
+     [
+      "riya",
+      260,
+      1830,
+      0.74,
+      {
+       "emotion": "shock",
+       "look": 1
+      }
+     ],
+     [
+      "arjun",
+      500,
+      1835,
+      0.72,
+      {
+       "emotion": "shock",
+       "look": 1
+      }
+     ]
+    ],
+    "sfx": [
+     [
+      0.0,
+      "drone",
+      0.18,
+      {
+       "dur": 3.0
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "ask",
+   "speaker": "fake",
+   "text": "Riya. You weren't supposed to ask that.",
+   "shot": {
+    "set": "village",
+    "cam": [
+     1.25,
+     1.25,
+     540,
+     1000
+    ],
+    "cu": [
+     "headmaster",
+     {
+      "emotion": "angry",
+      "look": -0.3
+     }
+    ]
+   }
+  },
+  {
+   "scene": "glow",
+   "speaker": "narrator",
+   "text": "He grabbed the well rope, and the water began to glow.",
+   "shot": {
+    "set": "village",
+    "set_args": {
+     "glow_k": 1.0
+    },
+    "cam": [
+     1.1,
+     1.3,
+     540,
+     1250
+    ],
+    "actors": [
+     [
+      "headmaster",
+      760,
+      1760,
+      0.78,
+      {
+       "emotion": "angry",
+       "arm_l": 1.0
+      }
+     ]
+    ],
+    "fx": [
+     [
+      "glowup",
+      {
+       "k0": 0.2,
+       "k1": 0.9
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "end",
+   "speaker": "narrator",
+   "text": "Can Riya save him? Follow for the final part.",
+   "shot": {
+    "set": "village",
+    "set_args": {
+     "glow_k": 1.0
+    },
+    "end": {
+     "q": "CAN RIYA SAVE HIM?",
+     "sub": "Comment below"
+    }
+   }
+  }
+ ]
+}
