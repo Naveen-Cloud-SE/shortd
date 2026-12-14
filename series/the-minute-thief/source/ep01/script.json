@@ -1,0 +1,83 @@
+{
+ "title": "The Minute Thief - Part 1",
+ "cast": {
+  "narrator": "sid",
+  "meera": "meera",
+  "kabir": "kabir",
+  "kaal": "kaal"
+ },
+ "lines": [
+  {
+   "scene": "tower",
+   "speaker": "narrator",
+   "text": "Every clock in this town is three minutes slow."
+  },
+  {
+   "scene": "noticed",
+   "speaker": "narrator",
+   "text": "Nobody noticed. Except Kabir.",
+   "say": "Nobody noticed. Except Kabeer."
+  },
+  {
+   "scene": "watch",
+   "speaker": "kabir",
+   "text": "My watch says six o'clock. The tower says five fifty seven."
+  },
+  {
+   "scene": "tired",
+   "speaker": "meera",
+   "text": "So? Clocks get tired too, Kabir.",
+   "say": "So? Clocks get tired too, Kabeer.",
+   "gap": 0.5
+  },
+  {
+   "scene": "next",
+   "speaker": "narrator",
+   "text": "But the next day, every clock was six minutes slow."
+  },
+  {
+   "scene": "flowers",
+   "speaker": "narrator",
+   "text": "And the flowers in the park wilted before lunch."
+  },
+  {
+   "scene": "know",
+   "speaker": "kabir",
+   "text": "Something is stealing time. And I know who fixes every clock."
+  },
+  {
+   "scene": "shop",
+   "speaker": "narrator",
+   "text": "Old Mister Kaal. The clock repairman.",
+   "say": "Old Mister Kaahl. The clock repairman."
+  },
+  {
+   "scene": "peek",
+   "speaker": "narrator",
+   "text": "That night, they peeked through his window."
+  },
+  {
+   "scene": "jars",
+   "speaker": "narrator",
+   "text": "Inside were hundreds of glass jars, glowing like tiny suns."
+  },
+  {
+   "scene": "minutes",
+   "speaker": "meera",
+   "text": "Kabir... are those... minutes?",
+   "say": "Kabeer... are those... minutes?",
+   "gap": 0.6
+  },
+  {
+   "scene": "turn",
+   "speaker": "narrator",
+   "text": "Then Mister Kaal looked up. Straight at them.",
+   "say": "Then Mister Kaahl looked up. Straight at them."
+  },
+  {
+   "scene": "end",
+   "speaker": "narrator",
+   "text": "Is he a thief? Follow for part two."
+  }
+ ]
+}

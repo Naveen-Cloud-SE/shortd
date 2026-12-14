@@ -108,6 +108,8 @@ PEOPLE = {
                   iris=(0.32, 0.18, 0.10), grey=0.0, mustache=False, glasses=False, height=1.0, build=0.92, style="long"),
     "mom": dict(skin=(0.86, 0.64, 0.50), hair=(0.12, 0.07, 0.07), shirt=(0.74, 0.56, 0.92), pants=(0.55, 0.38, 0.75),
                 iris=(0.32, 0.18, 0.10), grey=0.0, mustache=False, glasses=False, height=1.1, build=0.95, style="long"),
+    "kaal": dict(skin=(0.74, 0.52, 0.38), hair=(0.86, 0.86, 0.88), shirt=(0.58, 0.36, 0.22), pants=(0.30, 0.25, 0.22),
+                 iris=(0.20, 0.14, 0.10), grey=0.0, mustache=True, glasses=True, height=0.95, build=1.06, mcol=(0.88, 0.88, 0.9)),
     "kabir": dict(skin=(0.78, 0.55, 0.40), hair=(0.07, 0.05, 0.06), shirt=(0.95, 0.30, 0.30), pants=(0.20, 0.30, 0.45),
                   iris=(0.28, 0.16, 0.08), grey=0.0, mustache=False, glasses=False, height=0.96, build=1.0, style="messy"),
 }
@@ -262,7 +264,7 @@ def person(c, x, y, s=1.0, kind="arjun", t=None, emotion="neutral", talk=0.0, bl
     # mustache
     my = ey + 66
     if P["mustache"]:
-        c.set_source_rgb(0.25, 0.22, 0.22)
+        c.set_source_rgb(*P.get("mcol", (0.25, 0.22, 0.22)))
         c.move_to(-46, my + 4); c.curve_to(-30, my - 16, -6, my - 12, 0, my - 4); c.curve_to(6, my - 12, 30, my - 16, 46, my + 4)
         c.curve_to(26, my - 2, 8, my + 2, 0, my); c.curve_to(-8, my + 2, -26, my - 2, -46, my + 4); c.fill()
     # mouth

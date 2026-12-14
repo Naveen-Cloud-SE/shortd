@@ -55,5 +55,14 @@
   "pitch_semitones": 4,
   "formant": "preserved",
   "fx": "bright"
+ },
+ "kaal": {
+  "voice": {
+   "am_onyx": 0.5,
+   "am_michael": 0.5
+  },
+  "speed": 0.88,
+  "pitch_semitones": -2,
+  "fx": "warm"
  }
 }

@@ -206,6 +206,31 @@ def make_music(total, sr=48000, bpm=104, seed=0, mood="bouncy"):
                 out[i:i + len(tt)] += 0.07 * env * np.sin(2 * np.pi * f / 2 * tt)
         fade = int(sr * 1.5); out[-fade:] *= np.linspace(1, 0, fade)
         return out / np.abs(out).max() * 0.8
+    if mood == "suspense":
+        # ticking clock + low minor pad (D minor -> Bb -> Gm -> A) + sparse plucks: tension without darkness
+        beat = 60 / 100
+        chords = [(146.83, 174.61, 220.0), (116.54, 146.83, 174.61), (98.0, 116.54, 146.83), (110.0, 138.59, 164.81)]
+        for k in range(int(total / (beat / 2)) + 1):  # tick-tock
+            i = int(k * beat / 2 * sr)
+            if i >= n: break
+            tt = np.arange(min(int(0.03 * sr), n - i)) / sr
+            f = 2600 if k % 2 == 0 else 2000
+            out[i:i + len(tt)] += 0.10 * np.sin(2 * np.pi * f * tt) * np.exp(-tt * 260)
+        for k in range(int(total / (4 * beat)) + 1):
+            ch = chords[k % 4]; i = int(k * 4 * beat * sr)
+            if i >= n: break
+            tt = np.arange(min(int(4 * beat * sr), n - i)) / sr
+            env = np.minimum(1, tt / 0.6) * np.minimum(1, (4 * beat - tt) / 0.6)
+            for f in ch:
+                out[i:i + len(tt)] += 0.09 * env * (np.sin(2 * np.pi * f * tt) + 0.4 * np.sin(2 * np.pi * f * 1.004 * tt))
+            out[i:i + len(tt)] += 0.14 * env * np.sin(2 * np.pi * ch[0] / 2 * tt)
+            for j, f in enumerate((ch[2] * 2, ch[1] * 2)):  # two plucks per bar
+                ii = i + int((1.5 + 2 * j) * beat * sr)
+                if ii >= n: continue
+                t2 = np.arange(min(int(0.8 * sr), n - ii)) / sr
+                out[ii:ii + len(t2)] += 0.12 * np.exp(-t2 * 6) * np.sin(2 * np.pi * f * t2)
+        fade = int(sr * 1.5); out[-fade:] *= np.linspace(1, 0, fade); out[:int(sr * .4)] *= np.linspace(0, 1, int(sr * .4))
+        return out / np.abs(out).max() * 0.8
     if mood == "magic":
         # wonder/mystery: music-box arpeggios (D major -> B minor) over a warm pad, soft low pulse
         beat = 60 / 84
