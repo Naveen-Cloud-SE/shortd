@@ -1,0 +1,817 @@
+{
+ "total": 588.1193333333332,
+ "lines": [
+  {
+   "scene": "open_shock",
+   "text": "Last week, I woke up... and I wasn't me.",
+   "speaker": "narrator",
+   "start": 0.25,
+   "end": 2.81075
+  },
+  {
+   "scene": "open_three",
+   "text": "Over four nights, I swapped lives with four different creatures.",
+   "speaker": "narrator",
+   "start": 3.41075,
+   "end": 6.774958333333334
+  },
+  {
+   "scene": "open_three",
+   "text": "One of them nearly got me squashed. One showed me the world in slow motion. One turned me into a weightlifter.",
+   "speaker": "narrator",
+   "start": 7.124958333333334,
+   "end": 13.303125000000001
+  },
+  {
+   "scene": "open_three",
+   "text": "And the last one... honestly, it made me cry.",
+   "speaker": "narrator",
+   "start": 13.653125,
+   "end": 16.1035
+  },
+  {
+   "scene": "open_bixy",
+   "text": "And I was there for all of it! Hi, I'm Bixy. Sid's robot buddy, and the reason this happened.",
+   "speaker": "bixy",
+   "start": 16.8035,
+   "end": 21.952041666666666
+  },
+  {
+   "scene": "open_machine",
+   "text": "Yeah. About that. Bixy built a machine called the Life Swapper.",
+   "speaker": "narrator",
+   "start": 22.302041666666668,
+   "end": 25.730291666666666
+  },
+  {
+   "scene": "open_machine",
+   "text": "It was supposed to swap Sid's life with a superhero. I may have... pressed the wrong button.",
+   "speaker": "bixy",
+   "start": 26.080291666666668,
+   "end": 30.98
+  },
+  {
+   "scene": "open_machine",
+   "text": "Four times. So here's what happened. Starting with the worst one.",
+   "speaker": "narrator",
+   "start": 31.330000000000002,
+   "end": 34.73408333333334
+  },
+  {
+   "scene": "title",
+   "text": "What if you swapped lives with...",
+   "speaker": "narrator",
+   "start": 35.23408333333334,
+   "end": 36.91833333333334
+  },
+  {
+   "scene": "ch1",
+   "text": "Swap number one. The cockroach.",
+   "speaker": "narrator",
+   "start": 38.318333333333335,
+   "end": 40.381125000000004
+  },
+  {
+   "scene": "floor_wake",
+   "text": "Night one. I open my eyes, and the floor is... huge. A breadcrumb the size of a sofa is sitting right next to me.",
+   "speaker": "narrator",
+   "start": 41.381125000000004,
+   "end": 47.76716666666667
+  },
+  {
+   "scene": "floor_wake",
+   "text": "I try to scream, but all that comes out is a tiny click. Then I look down. Six legs. A brown shell. Two long antennae.",
+   "speaker": "narrator",
+   "start": 48.11716666666667,
+   "end": 54.71754166666667
+  },
+  {
+   "scene": "floor_wake",
+   "text": "I'm a cockroach. And somewhere above me, in my own room, I hear my alarm go off.",
+   "speaker": "narrator",
+   "start": 55.06754166666667,
+   "end": 59.60554166666667
+  },
+  {
+   "scene": "roach_reveal",
+   "text": "And then I see him. A cockroach, in MY body, wearing MY favourite hoodie, scrolling MY phone.",
+   "speaker": "narrator",
+   "start": 60.20554166666667,
+   "end": 65.32316666666667
+  },
+  {
+   "scene": "roach_reveal",
+   "text": "Ooh, what is this glowing rectangle? Is it... delicious?",
+   "speaker": "roach",
+   "start": 65.67316666666667,
+   "end": 68.46020833333334
+  },
+  {
+   "scene": "roach_reveal",
+   "text": "Don't lick my phone!",
+   "speaker": "narrator",
+   "start": 68.81020833333334,
+   "end": 70.25908333333334
+  },
+  {
+   "scene": "bixy_rule",
+   "text": "Okay, okay, good news! The swap reverses at midnight. Sid just has to survive one day as a cockroach.",
+   "speaker": "bixy",
+   "start": 70.60908333333333,
+   "end": 77.12758333333333
+  },
+  {
+   "scene": "bixy_rule",
+   "text": "How hard can that be?",
+   "speaker": "narrator",
+   "start": 77.47758333333333,
+   "end": 79.12733333333333
+  },
+  {
+   "scene": "slipper",
+   "text": "Very hard. Eight AM. Mom walks into the kitchen, sees a cockroach on the floor, and grabs her slipper.",
+   "speaker": "narrator",
+   "start": 79.72733333333333,
+   "end": 85.77504166666667
+  },
+  {
+   "scene": "slipper",
+   "text": "The slipper comes down like a falling building. And my legs just... move. Before I can even think.",
+   "speaker": "narrator",
+   "start": 86.12504166666666,
+   "end": 91.33379166666666
+  },
+  {
+   "scene": "fact_speed",
+   "text": "That's real! A cockroach can run about three miles an hour. For something that tiny, that's like you sprinting faster than a car.",
+   "speaker": "bixy",
+   "start": 91.68379166666666,
+   "end": 98.58195833333333
+  },
+  {
+   "scene": "walls",
+   "text": "I sprint under the fridge, through a crack in the wall, and suddenly I'm in a dark city of pipes and wires.",
+   "speaker": "narrator",
+   "start": 98.93195833333333,
+   "end": 104.42033333333333
+  },
+  {
+   "scene": "walls",
+   "text": "Hundreds of cockroaches. Just... chilling. Most of them aren't even moving.",
+   "speaker": "narrator",
+   "start": 104.77033333333333,
+   "end": 108.76245833333333
+  },
+  {
+   "scene": "walls_bixy",
+   "text": "Cockroaches spend most of their time resting. They're basically champions of lazy.",
+   "speaker": "bixy",
+   "start": 109.11245833333332,
+   "end": 113.75341666666665
+  },
+  {
+   "scene": "roach_kitchen",
+   "text": "Meanwhile, upstairs, roach-me is having the best day of his life.",
+   "speaker": "narrator",
+   "start": 114.10341666666666,
+   "end": 117.74383333333333
+  },
+  {
+   "scene": "roach_kitchen",
+   "text": "This 'fridge' is full of treasure! I shall eat the entire cake. Also the onions. Also the paper bag.",
+   "speaker": "roach",
+   "start": 118.09383333333332,
+   "end": 123.97529166666665
+  },
+  {
+   "scene": "roach_kitchen",
+   "text": "He also replies to my friends' group chat. With one word. Crumbs. Forty seven times.",
+   "speaker": "narrator",
+   "start": 124.32529166666666,
+   "end": 129.59341666666666
+  },
+  {
+   "scene": "flood",
+   "text": "At noon, a pipe bursts. Water floods the tunnel, and I'm trapped underwater.",
+   "speaker": "narrator",
+   "start": 130.19341666666665,
+   "end": 134.62691666666666
+  },
+  {
+   "scene": "flood",
+   "text": "I'm panicking. Ten seconds. Thirty seconds. A full minute... and I'm still fine?",
+   "speaker": "narrator",
+   "start": 134.97691666666665,
+   "end": 139.40724999999998
+  },
+  {
+   "scene": "fact_breath",
+   "text": "Cockroaches can hold their breath for about forty minutes! They breathe through tiny holes along their body, and they can close them.",
+   "speaker": "bixy",
+   "start": 139.75725,
+   "end": 146.51479166666667
+  },
+  {
+   "scene": "fact_breath",
+   "text": "Forty minutes? I can't even hold my breath through an ad.",
+   "speaker": "narrator",
+   "start": 146.86479166666666,
+   "end": 149.73008333333334
+  },
+  {
+   "scene": "old_roach",
+   "text": "By evening, I'm starving. Then an old cockroach crawls up and says: kid, relax. We can go a whole month without food.",
+   "speaker": "narrator",
+   "start": 150.08008333333333,
+   "end": 156.81095833333333
+  },
+  {
+   "scene": "fact_food",
+   "text": "True! A roach can last about a month without food, but only around a week without water.",
+   "speaker": "bixy",
+   "start": 157.16095833333333,
+   "end": 162.20616666666666
+  },
+  {
+   "scene": "old_roach",
+   "text": "And then he tells me the creepiest fact of the entire day.",
+   "speaker": "narrator",
+   "start": 162.55616666666666,
+   "end": 165.64620833333333
+  },
+  {
+   "scene": "fact_head",
+   "text": "A cockroach can live for about a week without its head. It breathes through its body, not its mouth. It only dies because it can't drink.",
+   "speaker": "bixy",
+   "start": 165.99620833333333,
+   "end": 173.35770833333333
+  },
+  {
+   "scene": "fact_head",
+   "text": "Please never tell me that again.",
+   "speaker": "narrator",
+   "start": 173.70770833333333,
+   "end": 175.65283333333332
+  },
+  {
+   "scene": "midnight1",
+   "text": "Eleven fifty nine PM. I crawl back to my room. Roach-me is fast asleep in my bed, covered in cake.",
+   "speaker": "narrator",
+   "start": 176.25283333333334,
+   "end": 182.35645833333334
+  },
+  {
+   "scene": "midnight1",
+   "text": "Three... two... one... SWAP!",
+   "speaker": "bixy",
+   "start": 182.70645833333333,
+   "end": 184.18854166666665
+  },
+  {
+   "scene": "back1",
+   "text": "I wake up in my own body. And I will never look at a cockroach the same way again.",
+   "speaker": "narrator",
+   "start": 184.98854166666666,
+   "end": 189.55091666666667
+  },
+  {
+   "scene": "fact_old",
+   "text": "Cockroaches have been around for more than two hundred and eighty million years. Way before the dinosaurs.",
+   "speaker": "narrator",
+   "start": 189.90091666666666,
+   "end": 195.58358333333334
+  },
+  {
+   "scene": "back1",
+   "text": "Honestly? They're survivors. Gross survivors... but survivors.",
+   "speaker": "narrator",
+   "start": 195.93358333333333,
+   "end": 199.57425
+  },
+  {
+   "scene": "back1_bixy",
+   "text": "Sooo... want to try the machine again tonight?",
+   "speaker": "bixy",
+   "start": 199.92425,
+   "end": 202.106
+  },
+  {
+   "scene": "back1_bixy",
+   "text": "Absolutely not.",
+   "speaker": "narrator",
+   "start": 202.456,
+   "end": 203.829375
+  },
+  {
+   "scene": "back1_bixy",
+   "text": "...I tried it again that night.",
+   "speaker": "narrator",
+   "start": 204.829375,
+   "end": 206.5945
+  },
+  {
+   "scene": "ch2",
+   "text": "Swap number two. The housefly.",
+   "speaker": "narrator",
+   "start": 207.3945,
+   "end": 209.475875
+  },
+  {
+   "scene": "ceiling",
+   "text": "Night two. This time, I wake up on the ceiling. Upside down. And I don't fall.",
+   "speaker": "narrator",
+   "start": 210.475875,
+   "end": 214.54895833333333
+  },
+  {
+   "scene": "fact_feet",
+   "text": "Houseflies have sticky pads on their feet, so they can walk on walls and even ceilings.",
+   "speaker": "bixy",
+   "start": 214.89895833333333,
+   "end": 219.460125
+  },
+  {
+   "scene": "flyview",
+   "text": "But the weirdest part is my eyes. I can see in front of me, beside me... even behind me. Almost all the way around.",
+   "speaker": "narrator",
+   "start": 219.810125,
+   "end": 226.26420833333333
+  },
+  {
+   "scene": "flyview",
+   "text": "That's because a fly's eye is made of thousands of tiny lenses. Nearly a full circle of vision!",
+   "speaker": "bixy",
+   "start": 226.61420833333332,
+   "end": 232.06799999999998
+  },
+  {
+   "scene": "newspaper",
+   "text": "Then Dad walks in, sees me on the wall, and swings a newspaper.",
+   "speaker": "narrator",
+   "start": 232.41799999999998,
+   "end": 236.04279166666663
+  },
+  {
+   "scene": "newspaper_slow",
+   "text": "But here's the thing. To me, his arm is moving... in... slow... motion.",
+   "speaker": "narrator",
+   "start": 236.39279166666665,
+   "end": 240.30749999999998
+  },
+  {
+   "scene": "fact_fps",
+   "text": "People see about sixty images every second. A fly sees about two hundred and fifty. So the whole world looks about four times slower!",
+   "speaker": "bixy",
+   "start": 240.9075,
+   "end": 248.85679166666665
+  },
+  {
+   "scene": "newspaper_slow",
+   "text": "I just float out of the way. Dad swings again. Misses again. I have never felt so powerful.",
+   "speaker": "narrator",
+   "start": 249.20679166666667,
+   "end": 254.32975000000002
+  },
+  {
+   "scene": "newspaper_slow",
+   "text": "Dad has been trying to hit me for five whole minutes. I have been trying not to laugh for five whole minutes.",
+   "speaker": "narrator",
+   "start": 254.67975,
+   "end": 260.40995833333335
+  },
+  {
+   "scene": "sandwich",
+   "text": "Then I land on a sandwich and... I can taste it. With my feet.",
+   "speaker": "narrator",
+   "start": 260.7599583333334,
+   "end": 264.2421666666667
+  },
+  {
+   "scene": "fact_taste",
+   "text": "Flies have taste sensors on their feet. They taste food just by walking on it!",
+   "speaker": "bixy",
+   "start": 264.5921666666667,
+   "end": 268.77225000000004
+  },
+  {
+   "scene": "sandwich",
+   "text": "Which sounds cool... until you remember everywhere else a fly walks.",
+   "speaker": "narrator",
+   "start": 269.12225,
+   "end": 272.84954166666665
+  },
+  {
+   "scene": "sandwich",
+   "text": "Like the garbage bin. Yep.",
+   "speaker": "bixy",
+   "start": 273.1995416666667,
+   "end": 274.773125
+  },
+  {
+   "scene": "sandwich",
+   "text": "I spend the whole afternoon zooming around the house. I fly into the window eleven times. Every single time, it surprises me.",
+   "speaker": "narrator",
+   "start": 275.123125,
+   "end": 282.52095833333334
+  },
+  {
+   "scene": "fly_evening",
+   "text": "But by evening, the fun stops. Bixy tells me something that makes my wings go cold.",
+   "speaker": "narrator",
+   "start": 283.12095833333336,
+   "end": 288.2501666666667
+  },
+  {
+   "scene": "fact_life",
+   "text": "A housefly usually lives about one month. For a fly, one day is a big piece of its whole life.",
+   "speaker": "bixy",
+   "start": 288.6001666666667,
+   "end": 294.0965416666667
+  },
+  {
+   "scene": "fly_evening",
+   "text": "One whole day... gone. And I spent it dodging newspapers.",
+   "speaker": "narrator",
+   "start": 294.44654166666675,
+   "end": 297.7962916666667
+  },
+  {
+   "scene": "back2",
+   "text": "At midnight, the swap reverses. And for the first time, I looked at the clock and thought: a day is actually a lot of time.",
+   "speaker": "narrator",
+   "start": 298.39629166666674,
+   "end": 304.9205833333334
+  },
+  {
+   "scene": "back2",
+   "text": "I should use mine better.",
+   "speaker": "narrator",
+   "start": 305.27058333333343,
+   "end": 306.9748750000001
+  },
+  {
+   "scene": "back2",
+   "text": "Deep. Okay! Next swap!",
+   "speaker": "bixy",
+   "start": 307.3248750000001,
+   "end": 308.65537500000005
+  },
+  {
+   "scene": "ch3",
+   "text": "Swap number three. The ant.",
+   "speaker": "narrator",
+   "start": 309.65537500000005,
+   "end": 311.5395416666667
+  },
+  {
+   "scene": "ant_wake",
+   "text": "Night three. I wake up in a dark tunnel, squeezed between thousands of bodies. Everybody is moving. Nobody is talking.",
+   "speaker": "narrator",
+   "start": 312.5395416666667,
+   "end": 319.22550000000007
+  },
+  {
+   "scene": "ant_wake",
+   "text": "I'm an ant. And apparently, it's my first day of work.",
+   "speaker": "narrator",
+   "start": 319.57550000000003,
+   "end": 322.6227916666667
+  },
+  {
+   "scene": "ant_colony",
+   "text": "Nobody tells me what to do. But somehow, every single ant knows exactly where to go.",
+   "speaker": "narrator",
+   "start": 323.2227916666667,
+   "end": 328.39020833333336
+  },
+  {
+   "scene": "fact_pher",
+   "text": "Ants talk with smell! They leave chemical trails called pheromones, so other ants can follow them straight to food.",
+   "speaker": "bixy",
+   "start": 328.7402083333334,
+   "end": 334.8529166666667
+  },
+  {
+   "scene": "ant_trail",
+   "text": "So I follow the smell. Out of the tunnel, across the garden, up the wall... and straight into our kitchen.",
+   "speaker": "narrator",
+   "start": 335.20291666666674,
+   "end": 340.6648333333334
+  },
+  {
+   "scene": "ant_trail",
+   "text": "Somebody dropped a sugar cube. To me, it's the size of a car.",
+   "speaker": "narrator",
+   "start": 341.0148333333334,
+   "end": 344.6821666666667
+  },
+  {
+   "scene": "ant_lift",
+   "text": "I grab it, expecting nothing... and I lift it. Over my head. Like it's a pillow.",
+   "speaker": "narrator",
+   "start": 345.03216666666674,
+   "end": 349.27979166666677
+  },
+  {
+   "scene": "fact_strength",
+   "text": "Ants can carry about ten to fifty times their own body weight! If you could do that, you'd be lifting a car.",
+   "speaker": "bixy",
+   "start": 349.87979166666673,
+   "end": 355.4650416666667
+  },
+  {
+   "scene": "ant_danger",
+   "text": "Then the floor starts shaking. Boom. Boom. Boom.",
+   "speaker": "narrator",
+   "start": 355.81504166666673,
+   "end": 358.7252083333334
+  },
+  {
+   "scene": "ant_danger",
+   "text": "I can't hear a thing. Ants don't have ears. But I can feel every footstep through my legs.",
+   "speaker": "narrator",
+   "start": 359.0752083333334,
+   "end": 364.00450000000006
+  },
+  {
+   "scene": "fact_ears",
+   "text": "That's true! Ants feel vibrations through their feet instead of hearing them.",
+   "speaker": "bixy",
+   "start": 364.3545000000001,
+   "end": 368.0247500000001
+  },
+  {
+   "scene": "ant_slipper",
+   "text": "It's Mom. Again. With the same slipper.",
+   "speaker": "narrator",
+   "start": 368.37475000000006,
+   "end": 370.6989583333334
+  },
+  {
+   "scene": "ant_slipper",
+   "text": "But this time, I'm not alone. I give off a smell that means danger, and in seconds, a hundred ants turn around at once.",
+   "speaker": "narrator",
+   "start": 371.0489583333334,
+   "end": 377.7085000000001
+  },
+  {
+   "scene": "ant_team",
+   "text": "We carry the sugar cube out together, like a tiny army. Mom just stands there and stares.",
+   "speaker": "narrator",
+   "start": 378.0585000000001,
+   "end": 383.4830833333334
+  },
+  {
+   "scene": "ant_home",
+   "text": "Back in the colony, nobody says well done. Nobody needs to. Everyone just... helped.",
+   "speaker": "narrator",
+   "start": 384.08308333333343,
+   "end": 388.95195833333344
+  },
+  {
+   "scene": "fact_count",
+   "text": "Scientists estimate there are about twenty quadrillion ants on Earth. That's around two and a half million ants for every single person!",
+   "speaker": "bixy",
+   "start": 389.30195833333346,
+   "end": 396.78950000000015
+  },
+  {
+   "scene": "ant_home",
+   "text": "Two and a half million each. And not one of them works alone.",
+   "speaker": "narrator",
+   "start": 397.1395000000001,
+   "end": 400.38262500000013
+  },
+  {
+   "scene": "back_ant",
+   "text": "At midnight, I swapped back. And the next day, when my friend needed help moving house, I didn't make an excuse. I just showed up.",
+   "speaker": "narrator",
+   "start": 400.9826250000001,
+   "end": 407.71441666666675
+  },
+  {
+   "scene": "back_ant",
+   "text": "Who knew a tiny ant could teach you about teamwork? Okay. One swap left. The big one.",
+   "speaker": "bixy",
+   "start": 408.0644166666668,
+   "end": 412.8284166666668
+  },
+  {
+   "scene": "ch4",
+   "text": "Swap number four. My dog, Bruno.",
+   "speaker": "narrator",
+   "start": 413.8284166666668,
+   "end": 416.2082916666668
+  },
+  {
+   "scene": "dog_wake",
+   "text": "Night four. I wake up on a rug. And my nose... my nose is going crazy.",
+   "speaker": "narrator",
+   "start": 417.2082916666668,
+   "end": 421.4217916666668
+  },
+  {
+   "scene": "dog_wake",
+   "text": "I can smell yesterday's toast. The rain outside. Mom's perfume from two rooms away. Every smell, all at once.",
+   "speaker": "narrator",
+   "start": 421.7717916666668,
+   "end": 428.41341666666676
+  },
+  {
+   "scene": "fact_smell",
+   "text": "Dogs smell somewhere between ten thousand and a hundred thousand times better than people! They have about three hundred million smell receptors. You have about six million.",
+   "speaker": "bixy",
+   "start": 428.7634166666668,
+   "end": 437.98945833333346
+  },
+  {
+   "scene": "dog_mirror",
+   "text": "I run to the mirror. Floppy ears. Wagging tail. I'm Bruno. My dog.",
+   "speaker": "narrator",
+   "start": 438.3394583333334,
+   "end": 442.41912500000007
+  },
+  {
+   "scene": "dog_colors",
+   "text": "And the world looks different. Mom's red scarf looks brownish grey. But the blue sky? Bright as ever.",
+   "speaker": "narrator",
+   "start": 442.7691250000001,
+   "end": 448.0834166666668
+  },
+  {
+   "scene": "dog_colors",
+   "text": "Dogs mostly see blues and yellows. Reds and greens look like browns and greys to them.",
+   "speaker": "bixy",
+   "start": 448.43341666666674,
+   "end": 453.72775000000007
+  },
+  {
+   "scene": "dog_colors",
+   "text": "So that's probably why Bruno keeps losing his red ball in the green grass. He isn't being silly. It's just hard for him to see.",
+   "speaker": "narrator",
+   "start": 454.0777500000001,
+   "end": 461.36000000000007
+  },
+  {
+   "scene": "bruno_sid",
+   "text": "And upstairs, Bruno is in my body. He wakes up, looks at my hands, and immediately... licks them.",
+   "speaker": "narrator",
+   "start": 461.7100000000001,
+   "end": 466.97804166666674
+  },
+  {
+   "scene": "bruno_leaves",
+   "text": "Then Bruno-as-me grabs my bag and runs out the door. Off to my college, my friends, my whole day.",
+   "speaker": "narrator",
+   "start": 467.32804166666676,
+   "end": 472.9660833333334
+  },
+  {
+   "scene": "door_wait",
+   "text": "And me? I just... wait.",
+   "speaker": "narrator",
+   "start": 473.31608333333344,
+   "end": 474.98516666666677
+  },
+  {
+   "scene": "door_wait",
+   "text": "I sit at the door. I hear every footstep on the street. Every scooter. Every gate.",
+   "speaker": "narrator",
+   "start": 476.18516666666676,
+   "end": 480.67070833333344
+  },
+  {
+   "scene": "fact_hear",
+   "text": "Dogs can hear sounds about four times farther away than people can.",
+   "speaker": "bixy",
+   "start": 481.0207083333334,
+   "end": 484.7149583333334
+  },
+  {
+   "scene": "door_wait",
+   "text": "A delivery bike. Not him. The neighbour's gate. Not him. A kid laughing outside. Not him.",
+   "speaker": "narrator",
+   "start": 485.0649583333334,
+   "end": 489.92987500000004
+  },
+  {
+   "scene": "door_wait",
+   "text": "Every sound could be him. It never is.",
+   "speaker": "narrator",
+   "start": 490.52987500000006,
+   "end": 492.93454166666675
+  },
+  {
+   "scene": "door_nap",
+   "text": "Morning goes. Afternoon goes. I nap by the door, just in case.",
+   "speaker": "narrator",
+   "start": 493.7345416666667,
+   "end": 497.68662500000005
+  },
+  {
+   "scene": "door_nap",
+   "text": "And that's when I realised. This is Bruno's normal day. Every single day. Waiting for me.",
+   "speaker": "narrator",
+   "start": 498.48662500000006,
+   "end": 503.45066666666673
+  },
+  {
+   "scene": "door_nap",
+   "text": "And when I finally do come home... I'm usually on my phone.",
+   "speaker": "narrator",
+   "start": 504.25066666666675,
+   "end": 507.5610000000001
+  },
+  {
+   "scene": "door_home",
+   "text": "At six PM, I hear it. My own footsteps. The door opens...",
+   "speaker": "narrator",
+   "start": 508.7610000000001,
+   "end": 512.4520833333335
+  },
+  {
+   "scene": "door_home",
+   "text": "And my whole body explodes with happiness. My tail won't stop. I don't care where he went. He's home.",
+   "speaker": "narrator",
+   "start": 513.0520833333334,
+   "end": 518.742375
+  },
+  {
+   "scene": "door_home",
+   "text": "Bruno-as-me kneels down and hugs me. And for one second, I swear, he understood everything.",
+   "speaker": "narrator",
+   "start": 519.542375,
+   "end": 524.4875833333333
+  },
+  {
+   "scene": "back3",
+   "text": "At midnight, we swapped back.",
+   "speaker": "narrator",
+   "start": 525.4875833333333,
+   "end": 527.2328333333334
+  },
+  {
+   "scene": "park",
+   "text": "The next morning, I didn't touch my phone. I took Bruno to the park instead. For two whole hours.",
+   "speaker": "narrator",
+   "start": 527.8328333333333,
+   "end": 533.3121666666666
+  },
+  {
+   "scene": "park",
+   "text": "He didn't care about the park. He cared that I was there.",
+   "speaker": "narrator",
+   "start": 533.9121666666666,
+   "end": 536.8726666666666
+  },
+  {
+   "scene": "park_bixy",
+   "text": "And the cockroach?",
+   "speaker": "bixy",
+   "start": 537.6726666666666,
+   "end": 538.6529583333332
+  },
+  {
+   "scene": "park_bixy",
+   "text": "We have an understanding now. He stays in the wall. I stay out of the wall.",
+   "speaker": "narrator",
+   "start": 539.0029583333333,
+   "end": 542.9937499999999
+  },
+  {
+   "scene": "outro",
+   "text": "So. Four swaps. A survivor, a speed demon, a weightlifter, and a best friend.",
+   "speaker": "narrator",
+   "start": 543.7937499999999,
+   "end": 548.449
+  },
+  {
+   "scene": "outro",
+   "text": "Which one would you swap with? Cockroach, housefly, ant, or your pet? Tell me in the comments.",
+   "speaker": "narrator",
+   "start": 548.799,
+   "end": 553.7351249999999
+  },
+  {
+   "scene": "outro",
+   "text": "And if this video made you look at a tiny creature a little differently, give it a like. It really helps us make more.",
+   "speaker": "narrator",
+   "start": 554.085125,
+   "end": 560.1233749999999
+  },
+  {
+   "scene": "outro_bixy",
+   "text": "And if you want to see what happens when I press the wrong button again...",
+   "speaker": "bixy",
+   "start": 560.4733749999999,
+   "end": 563.7069583333332
+  },
+  {
+   "scene": "outro_end",
+   "text": "Subscribe to Beyond Fiction. See you in the next swap.",
+   "speaker": "narrator",
+   "start": 564.0569583333332,
+   "end": 567.3193333333332
+  }
+ ]
+}

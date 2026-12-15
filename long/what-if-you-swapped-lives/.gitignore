@@ -1,0 +1,6 @@
+_*
+stills/
+final_check/
+*.log
+voice.wav
+rebuild.sh
