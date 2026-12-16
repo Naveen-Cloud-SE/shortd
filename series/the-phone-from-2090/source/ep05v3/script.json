@@ -1,0 +1,107 @@
+{
+ "title": "2090 Ep 5 v3",
+ "cast": {
+  "narrator": {
+   "voice": "am_puck",
+   "speed": 1.0,
+   "pitch_semitones": 3
+  },
+  "riya": {
+   "voice": "af_bella",
+   "speed": 1.0,
+   "pitch_semitones": 2
+  },
+  "phone": {
+   "voice": "af_nova",
+   "speed": 0.95,
+   "pitch_semitones": -1,
+   "fx": "phone"
+  },
+  "bolt": {
+   "voice": "am_echo",
+   "speed": 1.0,
+   "pitch_semitones": 4,
+   "fx": "robot"
+  },
+  "future": {
+   "voice": "af_bella",
+   "speed": 0.95,
+   "pitch_semitones": -1,
+   "fx": "holo"
+  },
+  "villain": {
+   "voice": "am_onyx",
+   "speed": 0.9,
+   "pitch_semitones": -3,
+   "fx": "villain"
+  }
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "speaker": "narrator",
+   "text": "Ten seconds until midnight... and a red ship wants Riya's phone.",
+   "gap": 0.4
+  },
+  {
+   "scene": "villain",
+   "speaker": "villain",
+   "text": "Ten seconds, girl. Give us the phone.",
+   "gap": 0.3
+  },
+  {
+   "scene": "throw",
+   "speaker": "riya",
+   "text": "Bolt! Catch!",
+   "gap": 0.3
+  },
+  {
+   "scene": "portal",
+   "speaker": "bolt",
+   "text": "Got it! Opening the time portal now!",
+   "gap": 0.4
+  },
+  {
+   "scene": "suck",
+   "speaker": "narrator",
+   "text": "The portal pulled in the red ship, along with every single drone.",
+   "gap": 0.5
+  },
+  {
+   "scene": "quiet",
+   "speaker": "narrator",
+   "text": "Then the clock struck midnight, and everything went quiet.",
+   "gap": 0.6
+  },
+  {
+   "scene": "final",
+   "speaker": "phone",
+   "text": "One new message. You did it. Thank you, Riya. Love, Riya, twenty ninety.",
+   "gap": 0.5
+  },
+  {
+   "scene": "goodbye",
+   "speaker": "bolt",
+   "text": "Goodbye, Riya. Thank you for trusting me.",
+   "gap": 0.4
+  },
+  {
+   "scene": "riyabye",
+   "speaker": "riya",
+   "text": "Goodbye, Bolt. Maybe I will see you in twenty ninety?",
+   "gap": 0.6
+  },
+  {
+   "scene": "end",
+   "speaker": "narrator",
+   "text": "The end.",
+   "gap": 0.4
+  },
+  {
+   "scene": "end2",
+   "speaker": "narrator",
+   "text": "A new story starts tomorrow. Follow Beyond Fiction TV.",
+   "gap": 0.3
+  }
+ ]
+}

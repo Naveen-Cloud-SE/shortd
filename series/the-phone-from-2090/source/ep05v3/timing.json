@@ -1,0 +1,82 @@
+{
+ "total": 34.06195833333332,
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Ten seconds until midnight... and a red ship wants Riya's phone.",
+   "speaker": "narrator",
+   "start": 0.25,
+   "end": 3.7204166666666665
+  },
+  {
+   "scene": "villain",
+   "text": "Ten seconds, girl. Give us the phone.",
+   "speaker": "villain",
+   "start": 4.120416666666666,
+   "end": 6.476041666666666
+  },
+  {
+   "scene": "throw",
+   "text": "Bolt! Catch!",
+   "speaker": "riya",
+   "start": 6.776041666666666,
+   "end": 7.668916666666666
+  },
+  {
+   "scene": "portal",
+   "text": "Got it! Opening the time portal now!",
+   "speaker": "bolt",
+   "start": 7.968916666666666,
+   "end": 10.204916666666666
+  },
+  {
+   "scene": "suck",
+   "text": "The portal pulled in the red ship, along with every single drone.",
+   "speaker": "narrator",
+   "start": 10.604916666666666,
+   "end": 13.946916666666667
+  },
+  {
+   "scene": "quiet",
+   "text": "Then the clock struck midnight, and everything went quiet.",
+   "speaker": "narrator",
+   "start": 14.446916666666667,
+   "end": 17.174041666666668
+  },
+  {
+   "scene": "final",
+   "text": "One new message. You did it. Thank you, Riya. Love, Riya, twenty ninety.",
+   "speaker": "phone",
+   "start": 17.774041666666665,
+   "end": 21.613416666666666
+  },
+  {
+   "scene": "goodbye",
+   "text": "Goodbye, Riya. Thank you for trusting me.",
+   "speaker": "bolt",
+   "start": 22.113416666666666,
+   "end": 24.574875
+  },
+  {
+   "scene": "riyabye",
+   "text": "Goodbye, Bolt. Maybe I will see you in twenty ninety?",
+   "speaker": "riya",
+   "start": 24.974874999999997,
+   "end": 27.95725
+  },
+  {
+   "scene": "end",
+   "text": "The end.",
+   "speaker": "narrator",
+   "start": 28.557249999999996,
+   "end": 29.14620833333333
+  },
+  {
+   "scene": "end2",
+   "text": "A new story starts tomorrow. Follow Beyond Fiction TV.",
+   "speaker": "narrator",
+   "start": 29.54620833333333,
+   "end": 32.96195833333333
+  }
+ ]
+}
