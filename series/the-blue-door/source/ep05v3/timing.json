@@ -1,0 +1,103 @@
+{
+ "total": 39.914291666666664,
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Then I'll be the keeper.",
+   "speaker": "meera",
+   "start": 0.25,
+   "end": 1.6347083333333334
+  },
+  {
+   "scene": "no",
+   "text": "Meera, no! You'd have to stay here forever!",
+   "speaker": "lumo",
+   "start": 1.9847083333333333,
+   "end": 4.004791666666667
+  },
+  {
+   "scene": "idea",
+   "text": "Not here. Out there, where people are still losing things.",
+   "speaker": "meera",
+   "start": 4.354791666666667,
+   "end": 7.465625000000001
+  },
+  {
+   "scene": "glow",
+   "text": "Lumo's light flickered. Then it glowed brighter than ever.",
+   "speaker": "narrator",
+   "start": 7.815625000000001,
+   "end": 10.979000000000001
+  },
+  {
+   "scene": "love",
+   "text": "A keeper of the outside world? Nobody has ever done that. I love it!",
+   "speaker": "lumo",
+   "start": 11.329,
+   "end": 15.055
+  },
+  {
+   "scene": "night",
+   "text": "That night, lost things floated home, one by one.",
+   "speaker": "narrator",
+   "start": 15.405000000000001,
+   "end": 18.185708333333334
+  },
+  {
+   "scene": "grandpa",
+   "text": "A grandpa found his old glasses. A little girl found her teddy.",
+   "speaker": "narrator",
+   "start": 18.535708333333336,
+   "end": 22.377458333333337
+  },
+  {
+   "scene": "ball",
+   "text": "And I'm keeping my cricket ball!",
+   "speaker": "kabir",
+   "start": 22.727458333333335,
+   "end": 24.263333333333335
+  },
+  {
+   "scene": "window",
+   "text": "When Meera got home, the music box was waiting on her window.",
+   "speaker": "narrator",
+   "start": 24.613333333333333,
+   "end": 27.900166666666667
+  },
+  {
+   "scene": "song",
+   "text": "And it was playing her mother's song again.",
+   "speaker": "narrator",
+   "start": 28.250166666666665,
+   "end": 30.348916666666664
+  },
+  {
+   "scene": "thanks",
+   "text": "Thank you, Mom.",
+   "speaker": "meera",
+   "start": 30.698916666666666,
+   "end": 31.698166666666665
+  },
+  {
+   "scene": "wall",
+   "text": "Then, on her bedroom wall, a tiny blue door appeared.",
+   "speaker": "narrator",
+   "start": 32.04816666666667,
+   "end": 35.17270833333333
+  },
+  {
+   "scene": "partner",
+   "text": "Hi, partner!",
+   "speaker": "lumo",
+   "start": 35.522708333333334,
+   "end": 36.36604166666667
+  },
+  {
+   "scene": "end",
+   "text": "What would you want back from the lost room?",
+   "speaker": "narrator",
+   "start": 36.71604166666667,
+   "end": 38.76429166666667
+  }
+ ]
+}
