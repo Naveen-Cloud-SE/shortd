@@ -27,3 +27,6 @@ Every new Short and every rebuilt video uses it.
    Add new sets/props to the episode file (or the kit if reusable). Never reuse the exact same shot list: each video gets shots drawn for its own story.
 4. `python3 render.py stills` → look at stills.jpg, fix overlaps / cut-offs / empty frames.
 5. `python3 render.py` (video) then `python3 render.py audio` (sound design + mix → final mp4). Check loudness and a few frames.
+
+## AI disclosure (Naveen, 16 Dec 2026)
+Every upload must be marked as made with AI. After uploading, open YouTube Studio → the video → Details → Show more → AI use → "Yes, AI was used" → Save. Windsor cannot set this flag.
