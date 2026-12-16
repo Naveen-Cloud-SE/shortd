@@ -23,7 +23,7 @@ import cartoon
 W, H, FPS = 1080, 1920, 30
 CYAN = (0.40, 0.92, 1.0); RED = (1.0, 0.22, 0.30); GOLD = (1, 0.84, 0.12)
 D = None; L = []; TOTAL = 0.0; ENV = np.zeros(1)
-SHOTS = {}; HARD_CUTS = set(); KEY = set(); CUT_WORDS = {}; NO_SUBS = set()
+SHOTS = {}; HARD_CUTS = set(); KEY = set(); CUT_WORDS = {}; NO_SUBS = set(); SUBS_UNTIL = {}
 HOOK = None            # (line1, line2, t0, t1, col2)
 SUB_Y = 1470
 hd2d.PEOPLE["riya2090"] = dict(hd2d.PEOPLE["riya"], shirt=(1.0, 0.55, 0.20), pants=(0.20, 0.28, 0.45))
@@ -290,6 +290,16 @@ def char(c, x, y, s, t, kind="riya2090", who="riya", emotion="neutral", look=0.0
 def riya(c, x, y, s, t, **kw): char(c, x, y, s, t, kind="riya2090", who="riya", **kw)
 
 
+def light_figure(c, x, y, s, t, kind, who, k=1.0, col=(1, 0.80, 0.45), add=(0.30, 0.22, 0.08), **kw):
+    """A character made of warm light (memories, a loved one's farewell)."""
+    c.push_group(); char(c, x, y, s, t, kind=kind, who=who, **kw); pat = c.pop_group()
+    glow(c, x, y - 450 * s, 520 * s, col, 0.35 * k)
+    c.push_group(); c.set_source(pat); c.paint()
+    c.set_operator(cairo.OPERATOR_ATOP); c.set_source_rgba(*col, 0.35); c.paint()
+    c.set_operator(cairo.OPERATOR_ADD); c.set_source_rgba(*add, 1.0); c.mask(pat); c.set_operator(cairo.OPERATOR_OVER)
+    hp = c.pop_group(); c.set_source(hp); c.paint_with_alpha(k * (0.93 + 0.07 * math.sin(t * 5)))
+
+
 def hologram(c, x, y, s, t, kind="riya2090", who="future", k=1.0, **kw):
     """A glowing cyan light-version of a character (e.g. Future Riya)."""
     c.push_group(); char(c, x, y, s, t, kind=kind, who=who, **kw); pat = c.pop_group()
@@ -364,7 +374,7 @@ def phrases(line):
 
 def subtitles(c, t):
     for l in L:
-        if l["scene"] in NO_SUBS: continue
+        if l["scene"] in NO_SUBS or t > SUBS_UNTIL.get(l["scene"], 1e9): continue
         ph = phrases(l)
         for j, (g, a, b) in enumerate(ph):
             nxt = ph[j + 1][1] if j + 1 < len(ph) else b + 0.12
