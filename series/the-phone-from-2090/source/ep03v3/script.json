@@ -1,0 +1,101 @@
+{
+ "title": "2090 Ep 3 v3",
+ "cast": {
+  "narrator": {
+   "voice": "am_puck",
+   "speed": 1.0,
+   "pitch_semitones": 3
+  },
+  "riya": {
+   "voice": "af_bella",
+   "speed": 1.0,
+   "pitch_semitones": 2
+  },
+  "phone": {
+   "voice": "af_nova",
+   "speed": 0.95,
+   "pitch_semitones": -1,
+   "fx": "phone"
+  },
+  "bolt": {
+   "voice": "am_echo",
+   "speed": 1.0,
+   "pitch_semitones": 4,
+   "fx": "robot"
+  },
+  "future": {
+   "voice": "af_bella",
+   "speed": 0.95,
+   "pitch_semitones": -1,
+   "fx": "holo"
+  },
+  "villain": {
+   "voice": "am_onyx",
+   "speed": 0.9,
+   "pitch_semitones": -3,
+   "fx": "villain"
+  }
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "speaker": "narrator",
+   "text": "Sixty seconds. That is all Riya had left... to decide who to trust.",
+   "gap": 0.5
+  },
+  {
+   "scene": "hutin",
+   "speaker": "narrator",
+   "text": "She hid inside the old lifeguard hut. Her heart was racing.",
+   "gap": 0.4
+  },
+  {
+   "scene": "count",
+   "speaker": "phone",
+   "text": "Warning. Time-key active. Sixty seconds until midnight.",
+   "gap": 0.4
+  },
+  {
+   "scene": "riyaq",
+   "speaker": "riya",
+   "text": "Time-key? What does that even mean?",
+   "gap": 0.4
+  },
+  {
+   "scene": "window",
+   "speaker": "bolt",
+   "text": "It means whoever holds that phone at midnight can change one day in history.",
+   "gap": 0.4
+  },
+  {
+   "scene": "riyaask",
+   "speaker": "riya",
+   "text": "Then why does my own message tell me to run from you?",
+   "gap": 0.5
+  },
+  {
+   "scene": "town",
+   "speaker": "phone",
+   "text": "Because if he takes the key, this whole town will disappear.",
+   "gap": 0.6
+  },
+  {
+   "scene": "glowup",
+   "speaker": "narrator",
+   "text": "Then the phone began to glow... brighter than ever before.",
+   "gap": 0.5
+  },
+  {
+   "scene": "end",
+   "speaker": "narrator",
+   "text": "And someone... was coming through it.",
+   "gap": 0.4
+  },
+  {
+   "scene": "end2",
+   "speaker": "narrator",
+   "text": "Episode four. Tomorrow.",
+   "gap": 0.3
+  }
+ ]
+}

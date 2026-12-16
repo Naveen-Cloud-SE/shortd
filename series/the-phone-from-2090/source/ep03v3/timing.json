@@ -1,0 +1,75 @@
+{
+ "total": 33.901666666666664,
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Sixty seconds. That is all Riya had left... to decide who to trust.",
+   "speaker": "narrator",
+   "start": 0.25,
+   "end": 4.0179583333333335
+  },
+  {
+   "scene": "hutin",
+   "text": "She hid inside the old lifeguard hut. Her heart was racing.",
+   "speaker": "narrator",
+   "start": 4.5179583333333335,
+   "end": 7.774416666666667
+  },
+  {
+   "scene": "count",
+   "text": "Warning. Time-key active. Sixty seconds until midnight.",
+   "speaker": "phone",
+   "start": 8.174416666666666,
+   "end": 11.646875
+  },
+  {
+   "scene": "riyaq",
+   "text": "Time-key? What does that even mean?",
+   "speaker": "riya",
+   "start": 12.046875,
+   "end": 14.017291666666667
+  },
+  {
+   "scene": "window",
+   "text": "It means whoever holds that phone at midnight can change one day in history.",
+   "speaker": "bolt",
+   "start": 14.417291666666667,
+   "end": 18.495458333333332
+  },
+  {
+   "scene": "riyaask",
+   "text": "Then why does my own message tell me to run from you?",
+   "speaker": "riya",
+   "start": 18.895458333333334,
+   "end": 21.761708333333335
+  },
+  {
+   "scene": "town",
+   "text": "Because if he takes the key, this whole town will disappear.",
+   "speaker": "phone",
+   "start": 22.261708333333335,
+   "end": 25.609916666666667
+  },
+  {
+   "scene": "glowup",
+   "text": "Then the phone began to glow... brighter than ever before.",
+   "speaker": "narrator",
+   "start": 26.20991666666667,
+   "end": 28.919208333333334
+  },
+  {
+   "scene": "end",
+   "text": "And someone... was coming through it.",
+   "speaker": "narrator",
+   "start": 29.419208333333334,
+   "end": 30.946291666666667
+  },
+  {
+   "scene": "end2",
+   "text": "Episode four. Tomorrow.",
+   "speaker": "narrator",
+   "start": 31.346291666666666,
+   "end": 32.80166666666666
+  }
+ ]
+}
