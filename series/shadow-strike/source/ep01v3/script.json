@@ -1,0 +1,73 @@
+{
+ "title": "Shadow Strike 1 v3",
+ "cast": {
+  "narrator": "sid",
+  "meera": "meera",
+  "stark": "stark",
+  "mayor": "mayor",
+  "stranger": "stranger",
+  "oldman": "oldman"
+ },
+ "lines": [
+  {
+   "scene": "nofollow",
+   "speaker": "narrator",
+   "text": "This morning, Meera's shadow didn't follow her.",
+   "gap": 0.35
+  },
+  {
+   "scene": "why",
+   "speaker": "meera",
+   "text": "Wait. Why isn't my shadow moving?",
+   "gap": 0.35
+  },
+  {
+   "scene": "stood",
+   "speaker": "narrator",
+   "text": "It stood up off the ground, and handed her a note.",
+   "gap": 0.35
+  },
+  {
+   "scene": "note",
+   "speaker": "meera",
+   "text": "We quit. Nobody listens to shadows.",
+   "gap": 0.4
+  },
+  {
+   "scene": "mine",
+   "speaker": "stark",
+   "text": "Meera! My shadow left me too! Everyone's shadow is gone!",
+   "gap": 0.35
+  },
+  {
+   "scene": "walking",
+   "speaker": "narrator",
+   "text": "All over town, shadows were walking away from their people.",
+   "gap": 0.35
+  },
+  {
+   "scene": "square",
+   "speaker": "narrator",
+   "text": "They gathered in the old square, like a silent crowd.",
+   "gap": 0.35
+  },
+  {
+   "scene": "strike",
+   "speaker": "stark",
+   "text": "Why would shadows go on strike?",
+   "gap": 0.35
+  },
+  {
+   "scene": "bank",
+   "speaker": "narrator",
+   "text": "Then one shadow pointed at the bank. Its door was wide open.",
+   "gap": 0.35
+  },
+  {
+   "scene": "end",
+   "speaker": "narrator",
+   "text": "What did the shadows see? Part two, tomorrow.",
+   "gap": 0.35
+  }
+ ]
+}
