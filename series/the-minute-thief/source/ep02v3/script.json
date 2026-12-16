@@ -1,0 +1,75 @@
+{
+ "title": "The Minute Thief - Part 2: Run!",
+ "cast": {
+  "narrator": "sid",
+  "meera": "meera",
+  "stark": "stark",
+  "kaal": "kaal",
+  "tara": "tara",
+  "teacher": "teacher"
+ },
+ "lines": [
+  {
+   "scene": "door",
+   "speaker": "kaal",
+   "text": "Children. You should not be here.",
+   "gap": 0.5
+  },
+  {
+   "scene": "run",
+   "speaker": "narrator",
+   "text": "They ran. Faster than they had ever run."
+  },
+  {
+   "scene": "run2",
+   "speaker": "meera",
+   "text": "Don't look back, Stark! Just run!"
+  },
+  {
+   "scene": "ticks",
+   "speaker": "narrator",
+   "text": "Behind them, every clock in the street began to tick louder."
+  },
+  {
+   "scene": "home",
+   "speaker": "narrator",
+   "text": "They didn't stop until they reached Stark's house."
+  },
+  {
+   "scene": "safe",
+   "speaker": "stark",
+   "text": "Okay. We're safe. He didn't follow us."
+  },
+  {
+   "scene": "gone",
+   "speaker": "narrator",
+   "text": "But the next morning, Stark's watch was gone."
+  },
+  {
+   "scene": "door2",
+   "speaker": "narrator",
+   "text": "And on his door, there was a note."
+  },
+  {
+   "scene": "note",
+   "speaker": "kaal",
+   "text": "Come back tonight. Alone.",
+   "gap": 0.5
+  },
+  {
+   "scene": "together",
+   "speaker": "meera",
+   "text": "We are not going alone. We are going together."
+  },
+  {
+   "scene": "tower",
+   "speaker": "narrator",
+   "text": "And the tower was now twelve minutes slow."
+  },
+  {
+   "scene": "end",
+   "speaker": "narrator",
+   "text": "Should they go back? Part three, tomorrow."
+  }
+ ]
+}

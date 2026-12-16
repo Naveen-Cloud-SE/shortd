@@ -1,0 +1,89 @@
+{
+ "total": 32.88104166666666,
+ "lines": [
+  {
+   "scene": "door",
+   "text": "Children. You should not be here.",
+   "speaker": "kaal",
+   "start": 0.25,
+   "end": 2.1961250000000003
+  },
+  {
+   "scene": "run",
+   "text": "They ran. Faster than they had ever run.",
+   "speaker": "narrator",
+   "start": 2.6961250000000003,
+   "end": 5.046666666666667
+  },
+  {
+   "scene": "run2",
+   "text": "Don't look back, Stark! Just run!",
+   "speaker": "meera",
+   "start": 5.3966666666666665,
+   "end": 7.348125
+  },
+  {
+   "scene": "ticks",
+   "text": "Behind them, every clock in the street began to tick louder.",
+   "speaker": "narrator",
+   "start": 7.698124999999999,
+   "end": 10.970291666666666
+  },
+  {
+   "scene": "home",
+   "text": "They didn't stop until they reached Stark's house.",
+   "speaker": "narrator",
+   "start": 11.320291666666666,
+   "end": 13.9025
+  },
+  {
+   "scene": "safe",
+   "text": "Okay. We're safe. He didn't follow us.",
+   "speaker": "stark",
+   "start": 14.2525,
+   "end": 16.137958333333334
+  },
+  {
+   "scene": "gone",
+   "text": "But the next morning, Stark's watch was gone.",
+   "speaker": "narrator",
+   "start": 16.48795833333333,
+   "end": 19.026791666666664
+  },
+  {
+   "scene": "door2",
+   "text": "And on his door, there was a note.",
+   "speaker": "narrator",
+   "start": 19.376791666666666,
+   "end": 21.445875
+  },
+  {
+   "scene": "note",
+   "text": "Come back tonight. Alone.",
+   "speaker": "kaal",
+   "start": 21.795875,
+   "end": 23.55033333333333
+  },
+  {
+   "scene": "together",
+   "text": "We are not going alone. We are going together.",
+   "speaker": "meera",
+   "start": 24.05033333333333,
+   "end": 26.443666666666665
+  },
+  {
+   "scene": "tower",
+   "text": "And the tower was now twelve minutes slow.",
+   "speaker": "narrator",
+   "start": 26.793666666666663,
+   "end": 29.141874999999995
+  },
+  {
+   "scene": "end",
+   "text": "Should they go back? Part three, tomorrow.",
+   "speaker": "narrator",
+   "start": 29.491874999999997,
+   "end": 31.731041666666663
+  }
+ ]
+}
