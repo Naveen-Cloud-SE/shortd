@@ -1,0 +1,75 @@
+{
+ "title": "The Blue Door - Part 2: The Keeper",
+ "cast": {
+  "narrator": "sid",
+  "meera": "meera",
+  "kabir": "kabir",
+  "lumo": "lumo",
+  "mom": "mom"
+ },
+ "lines": [
+  {
+   "scene": "dark",
+   "speaker": "narrator",
+   "text": "The voice in the dark belonged to something tiny."
+  },
+  {
+   "scene": "hello",
+   "speaker": "lumo",
+   "text": "Hello! Sorry, sorry! I didn't mean to scare you!"
+  },
+  {
+   "scene": "point",
+   "speaker": "kabir",
+   "text": "Whoa! A talking lamp!"
+  },
+  {
+   "scene": "intro",
+   "speaker": "lumo",
+   "text": "I'm Lumo. The keeper of lost things.",
+   "say": "I'm Loomo. The keeper of lost things."
+  },
+  {
+   "scene": "close",
+   "speaker": "narrator",
+   "text": "Lumo floated close to Meera, and his light turned soft.",
+   "say": "Loomo floated close to Meera, and his light turned soft."
+  },
+  {
+   "scene": "eyes",
+   "speaker": "lumo",
+   "text": "You have her eyes. Your mother's eyes."
+  },
+  {
+   "scene": "ask",
+   "speaker": "meera",
+   "text": "You knew my mom?",
+   "gap": 0.5
+  },
+  {
+   "scene": "memory",
+   "speaker": "lumo",
+   "text": "She found this door when she was your age. She was the keeper before me."
+  },
+  {
+   "scene": "smile",
+   "speaker": "meera",
+   "text": "So that's why she always smiled at blue doors."
+  },
+  {
+   "scene": "flicker",
+   "speaker": "narrator",
+   "text": "But then, every shelf began to flicker."
+  },
+  {
+   "scene": "panic",
+   "speaker": "lumo",
+   "text": "Oh no. The room is fading. And when it fades, the door never opens again."
+  },
+  {
+   "scene": "end",
+   "speaker": "narrator",
+   "text": "Can they save it? Part three, tomorrow."
+  }
+ ]
+}

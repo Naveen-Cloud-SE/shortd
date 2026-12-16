@@ -36,9 +36,9 @@ def room(c, t, dim=0.0, shelf=1.0, rays=1.0):
     glow(c, W / 2, 500, 900, (1, 0.85, 0.45), 0.25)
     for i in range(6):
         x = 120 + i * 180 + 40 * math.sin(t * 0.3 + i)
-        c.set_source_rgba(1, 0.92, 0.6, 0.10 * rays); c.move_to(x, -100); c.line_to(x + 90, -100); c.line_to(x + 300, H); c.line_to(x + 160, H); c.close_path(); c.fill()
+        c.set_source_rgba(1, 0.92, 0.6, 0.06 * rays); c.move_to(x, -100); c.line_to(x + 90, -100); c.line_to(x + 300, H); c.line_to(x + 160, H); c.close_path(); c.fill()
     dust(c, t, a=0.7 * (1 - dim))
-    if dim > 0: tint(c, (0.08, 0.05, 0.18), 0.6 * dim)
+    if dim > 0: tint(c, (0.08, 0.05, 0.18), 0.5 * dim)
 
 
 def dust(c, t, a=0.7, col=(1, 0.9, 0.6)):
