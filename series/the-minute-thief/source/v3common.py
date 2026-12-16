@@ -43,6 +43,8 @@ def shop_in(c, t, dim=0.0):
 
 
 def tara_room(c, t):
+    c.set_source_rgb(0.80, 0.84, 1.0); c.rectangle(-600, -600, W + 1200, 1950); c.fill()
+    c.set_source_rgb(0.90, 0.70, 0.52); c.rectangle(-600, 1340, W + 1200, 1200); c.fill()
     M.tara_room(c, t); grade(c, top=(0.80, 0.72, 1.0), mid=(1.0, 0.88, 0.95), low=(1.0, 0.85, 0.75))
 
 
