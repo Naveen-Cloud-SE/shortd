@@ -1,0 +1,93 @@
+{
+ "title": "The Blue Door - Part 1",
+ "cast": {
+  "narrator": "sid",
+  "meera": "meera",
+  "kabir": {
+   "voice": {
+    "am_puck": 1.0
+   },
+   "speed": 0.98,
+   "pitch_semitones": 4,
+   "formant": "preserved",
+   "fx": "bright"
+  }
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "speaker": "narrator",
+   "text": "Nobody in this town opens the blue door.",
+   "gap": 0.45
+  },
+  {
+   "scene": "intro",
+   "speaker": "narrator",
+   "text": "Nobody... except Meera."
+  },
+  {
+   "scene": "kabir",
+   "speaker": "kabir",
+   "text": "Meera, stop! People say that door eats kids!"
+  },
+  {
+   "scene": "doors",
+   "speaker": "meera",
+   "text": "Doors don't eat people, Kabir.",
+   "gap": 0.55,
+   "say": "Doors don't eat people, Kabeer."
+  },
+  {
+   "scene": "probably",
+   "speaker": "meera",
+   "text": "Probably."
+  },
+  {
+   "scene": "open",
+   "speaker": "narrator",
+   "text": "She turned the handle, and golden light poured out."
+  },
+  {
+   "scene": "room",
+   "speaker": "narrator",
+   "text": "Inside was everything this town had ever lost."
+  },
+  {
+   "scene": "ball",
+   "speaker": "kabir",
+   "text": "My cricket ball! I lost this in second grade!"
+  },
+  {
+   "scene": "musicbox",
+   "speaker": "narrator",
+   "text": "Then Meera saw it. Her mother's old music box."
+  },
+  {
+   "scene": "cry",
+   "speaker": "meera",
+   "text": "Mom... I thought this was gone forever.",
+   "gap": 0.5
+  },
+  {
+   "scene": "closing",
+   "speaker": "narrator",
+   "text": "But behind them, the blue door began to close."
+  },
+  {
+   "scene": "locked",
+   "speaker": "kabir",
+   "text": "Meera! We are locked in!",
+   "gap": 0.5
+  },
+  {
+   "scene": "twist",
+   "speaker": "narrator",
+   "text": "Then, from the dark, a soft voice whispered... welcome home."
+  },
+  {
+   "scene": "end",
+   "speaker": "narrator",
+   "text": "Who is it? Part two, tomorrow."
+  }
+ ]
+}
