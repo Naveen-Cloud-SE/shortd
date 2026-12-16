@@ -1,0 +1,73 @@
+{
+ "title": "Shadow Strike 2 v3",
+ "cast": {
+  "narrator": "sid",
+  "meera": "meera",
+  "stark": "stark",
+  "mayor": "mayor",
+  "stranger": "stranger",
+  "oldman": "oldman"
+ },
+ "lines": [
+  {
+   "scene": "vault",
+   "speaker": "narrator",
+   "text": "The bank's gold coins were gone. Every single one.",
+   "gap": 0.35
+  },
+  {
+   "scene": "mayor",
+   "speaker": "mayor",
+   "text": "Nobody saw anything! The cameras show nothing!",
+   "gap": 0.35
+  },
+  {
+   "scene": "did",
+   "speaker": "meera",
+   "text": "Nobody saw it. But the shadows did.",
+   "gap": 0.4
+  },
+  {
+   "scene": "always",
+   "speaker": "narrator",
+   "text": "Shadows are always there. Behind every wall. Under every lamp.",
+   "gap": 0.35
+  },
+  {
+   "scene": "asked",
+   "speaker": "stark",
+   "text": "So they saw the thief. And nobody asked them.",
+   "gap": 0.35
+  },
+  {
+   "scene": "kneel",
+   "speaker": "narrator",
+   "text": "Meera knelt down, and spoke to her own shadow.",
+   "gap": 0.35
+  },
+  {
+   "scene": "listening",
+   "speaker": "meera",
+   "text": "I'm listening now. Please, tell me what you saw.",
+   "gap": 0.35
+  },
+  {
+   "scene": "draws",
+   "speaker": "narrator",
+   "text": "Her shadow slowly began to draw on the wall.",
+   "gap": 0.35
+  },
+  {
+   "scene": "figure",
+   "speaker": "narrator",
+   "text": "A tall figure, in a long coat, with no shadow at all.",
+   "gap": 0.35
+  },
+  {
+   "scene": "end",
+   "speaker": "narrator",
+   "text": "Who has no shadow? Part three, tomorrow.",
+   "gap": 0.35
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "total": 31.841791666666666,
+ "lines": [
+  {
+   "scene": "vault",
+   "text": "The bank's gold coins were gone. Every single one.",
+   "speaker": "narrator",
+   "start": 0.25,
+   "end": 3.3041666666666667
+  },
+  {
+   "scene": "mayor",
+   "text": "Nobody saw anything! The cameras show nothing!",
+   "speaker": "mayor",
+   "start": 3.654166666666667,
+   "end": 6.640625
+  },
+  {
+   "scene": "did",
+   "text": "Nobody saw it. But the shadows did.",
+   "speaker": "meera",
+   "start": 6.990625,
+   "end": 9.137208333333334
+  },
+  {
+   "scene": "always",
+   "text": "Shadows are always there. Behind every wall. Under every lamp.",
+   "speaker": "narrator",
+   "start": 9.537208333333332,
+   "end": 12.983333333333333
+  },
+  {
+   "scene": "asked",
+   "text": "So they saw the thief. And nobody asked them.",
+   "speaker": "stark",
+   "start": 13.333333333333332,
+   "end": 15.579416666666665
+  },
+  {
+   "scene": "kneel",
+   "text": "Meera knelt down, and spoke to her own shadow.",
+   "speaker": "narrator",
+   "start": 15.929416666666665,
+   "end": 18.50395833333333
+  },
+  {
+   "scene": "listening",
+   "text": "I'm listening now. Please, tell me what you saw.",
+   "speaker": "meera",
+   "start": 18.85395833333333,
+   "end": 21.42445833333333
+  },
+  {
+   "scene": "draws",
+   "text": "Her shadow slowly began to draw on the wall.",
+   "speaker": "narrator",
+   "start": 21.77445833333333,
+   "end": 24.453958333333333
+  },
+  {
+   "scene": "figure",
+   "text": "A tall figure, in a long coat, with no shadow at all.",
+   "speaker": "narrator",
+   "start": 24.80395833333333,
+   "end": 27.904874999999997
+  },
+  {
+   "scene": "end",
+   "text": "Who has no shadow? Part three, tomorrow.",
+   "speaker": "narrator",
+   "start": 28.254875,
+   "end": 30.691791666666667
+  }
+ ]
+}
