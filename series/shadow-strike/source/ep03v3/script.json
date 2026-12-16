@@ -1,0 +1,73 @@
+{
+ "title": "Shadow Strike 3 v3",
+ "cast": {
+  "narrator": "sid",
+  "meera": "meera",
+  "stark": "stark",
+  "mayor": "mayor",
+  "stranger": "stranger",
+  "oldman": "oldman"
+ },
+ "lines": [
+  {
+   "scene": "agree",
+   "speaker": "narrator",
+   "text": "To catch the thief, the shadows agreed to come back. Just for one hour.",
+   "gap": 0.35
+  },
+  {
+   "scene": "sun",
+   "speaker": "stark",
+   "text": "Everyone in the square, step into the sunlight!",
+   "gap": 0.35
+  },
+  {
+   "scene": "found",
+   "speaker": "narrator",
+   "text": "One by one, every shadow found its person.",
+   "gap": 0.35
+  },
+  {
+   "scene": "baker",
+   "speaker": "narrator",
+   "text": "The baker. The teacher. Even the mayor.",
+   "gap": 0.35
+  },
+  {
+   "scene": "who",
+   "speaker": "meera",
+   "text": "Everyone has a shadow. So who is it?",
+   "gap": 0.35
+  },
+  {
+   "scene": "tall",
+   "speaker": "narrator",
+   "text": "Then a tall man in a long coat stepped out from the crowd.",
+   "gap": 0.35
+  },
+  {
+   "scene": "nothing",
+   "speaker": "narrator",
+   "text": "The sun shone straight on him. And on the ground... nothing.",
+   "gap": 0.35
+  },
+  {
+   "scene": "him",
+   "speaker": "stark",
+   "text": "It's him! He has no shadow!",
+   "gap": 0.35
+  },
+  {
+   "scene": "alley",
+   "speaker": "narrator",
+   "text": "The man smiled, and walked straight into a dark alley.",
+   "gap": 0.35
+  },
+  {
+   "scene": "end",
+   "speaker": "narrator",
+   "text": "Should they follow him? Part four, tomorrow.",
+   "gap": 0.35
+  }
+ ]
+}

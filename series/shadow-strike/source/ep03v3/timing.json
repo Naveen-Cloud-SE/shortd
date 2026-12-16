@@ -1,0 +1,75 @@
+{
+ "total": 31.02854166666667,
+ "lines": [
+  {
+   "scene": "agree",
+   "text": "To catch the thief, the shadows agreed to come back. Just for one hour.",
+   "speaker": "narrator",
+   "start": 0.25,
+   "end": 4.319875
+  },
+  {
+   "scene": "sun",
+   "text": "Everyone in the square, step into the sunlight!",
+   "speaker": "stark",
+   "start": 4.669874999999999,
+   "end": 6.762625
+  },
+  {
+   "scene": "found",
+   "text": "One by one, every shadow found its person.",
+   "speaker": "narrator",
+   "start": 7.1126249999999995,
+   "end": 9.756541666666667
+  },
+  {
+   "scene": "baker",
+   "text": "The baker. The teacher. Even the mayor.",
+   "speaker": "narrator",
+   "start": 10.106541666666667,
+   "end": 12.470875
+  },
+  {
+   "scene": "who",
+   "text": "Everyone has a shadow. So who is it?",
+   "speaker": "meera",
+   "start": 12.820875000000001,
+   "end": 14.91375
+  },
+  {
+   "scene": "tall",
+   "text": "Then a tall man in a long coat stepped out from the crowd.",
+   "speaker": "narrator",
+   "start": 15.263750000000002,
+   "end": 18.480875
+  },
+  {
+   "scene": "nothing",
+   "text": "The sun shone straight on him. And on the ground... nothing.",
+   "speaker": "narrator",
+   "start": 18.830875000000002,
+   "end": 22.011833333333335
+  },
+  {
+   "scene": "him",
+   "text": "It's him! He has no shadow!",
+   "speaker": "stark",
+   "start": 22.361833333333337,
+   "end": 23.715500000000002
+  },
+  {
+   "scene": "alley",
+   "text": "The man smiled, and walked straight into a dark alley.",
+   "speaker": "narrator",
+   "start": 24.065500000000004,
+   "end": 27.086416666666672
+  },
+  {
+   "scene": "end",
+   "text": "Should they follow him? Part four, tomorrow.",
+   "speaker": "narrator",
+   "start": 27.43641666666667,
+   "end": 29.87854166666667
+  }
+ ]
+}
