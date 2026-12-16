@@ -53,8 +53,9 @@ def talk(who, t):
 
 
 # ---------------- camera / grading
-def cam(c, z, fx, fy, slack=300):
+def cam(c, z, fx, fy, slack=300, clamp_y=False):
     half = W / (2 * z); fx = min(max(fx, half - slack), W - half + slack)
+    if clamp_y: hv = H / (2 * z); fy = min(max(fy, hv), H - hv)
     c.translate(W / 2, H / 2); c.scale(z, z); c.translate(-fx, -fy)
 
 
