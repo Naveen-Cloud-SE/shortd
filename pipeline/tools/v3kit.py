@@ -293,13 +293,16 @@ def riya(c, x, y, s, t, **kw): char(c, x, y, s, t, kind="riya2090", who="riya", 
 def hologram(c, x, y, s, t, kind="riya2090", who="future", k=1.0, **kw):
     """A glowing cyan light-version of a character (e.g. Future Riya)."""
     c.push_group(); char(c, x, y, s, t, kind=kind, who=who, **kw); pat = c.pop_group()
-    glow(c, x, y - 450 * s, 700 * s, CYAN, 0.35 * k)
+    glow(c, x, y - 450 * s, 420 * s, CYAN, 0.30 * k)
     c.push_group()
     c.set_source(pat); c.paint()
-    c.set_operator(cairo.OPERATOR_ATOP); c.set_source_rgba(0.45, 0.95, 1.0, 0.55); c.paint()
+    c.set_operator(cairo.OPERATOR_ATOP); c.set_source_rgba(0.10, 0.75, 1.0, 0.55); c.paint()
+    c.set_operator(cairo.OPERATOR_ADD); c.set_source_rgba(0.05, 0.25, 0.35, 1.0); c.mask(pat); c.set_operator(cairo.OPERATOR_ATOP)
     for yy in range(int(y - 950 * s), int(y), 9):  # scanlines
         c.set_source_rgba(1, 1, 1, 0.12 + 0.08 * math.sin(yy * 0.3 + t * 8)); c.rectangle(x - 400 * s, yy, 800 * s, 3); c.fill()
-    hp = c.pop_group(); c.set_source(hp); c.paint_with_alpha(0.85 * k * (0.92 + 0.08 * math.sin(t * 13)))
+    c.set_operator(cairo.OPERATOR_OVER)
+    hp = c.pop_group(); c.set_source(hp); c.paint_with_alpha(0.9 * k * (0.92 + 0.08 * math.sin(t * 13)))
+    c.save(); c.set_source_rgba(0.6, 1, 1, 0.9 * k); c.set_line_width(5); c.restore()
 
 
 def hand_r(x, y, s, out=1.0): return (x + lerp(118, 172, out) * s, y + lerp(-357, -534, out) * s)
