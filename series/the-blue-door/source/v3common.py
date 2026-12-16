@@ -71,7 +71,9 @@ def gold_wash(c, k):
 def end_q(c, t, p, question, big, small, follow="Follow so you don't miss it", art=None, split=0.5):
     """Cliffhanger question over the current shot, then the end card."""
     if p < split:
-        ftext(c, question, W / 2, 330, 96, font="Luckiest Guy", fill=(1, 0.86, 0.15), stroke=(0.15, 0.15, 0.45), sw=16, a=sm(p * 6))
+        c.select_font_face("Luckiest Guy"); c.set_font_size(96); wq = c.text_extents(question)[4]
+        size = 96 * min(1.0, 960 / max(1, wq))
+        ftext(c, question, W / 2, 330, size, font="Luckiest Guy", fill=(1, 0.86, 0.15), stroke=(0.15, 0.15, 0.45), sw=16 * size / 96, a=sm(p * 6))
     else:
         c.push_group(); K.end_card(c, t, (p - split) / (1 - split), big, small, follow=follow, art=art); pat = c.pop_group()
         c.set_source(pat); c.paint_with_alpha(sm((p - split) / 0.12))
