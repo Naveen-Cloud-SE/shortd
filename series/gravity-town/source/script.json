@@ -1,0 +1,58 @@
+{
+ "title": "Gravity Turns OFF in My Town Every Day at Noon",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In my town, gravity switches OFF every day at 12... for 10 seconds!",
+   "say": "In my town, gravity switches OFF every day at twelve... for ten seconds!",
+   "gap": 0.3
+  },
+  {
+   "scene": "intro",
+   "text": "I'm Max. Welcome to Gravity Town!",
+   "gap": 0.25
+  },
+  {
+   "scene": "siren",
+   "text": "At 11:59, the siren rings, and everyone runs to the rails.",
+   "say": "At eleven fifty nine, the siren rings, and everyone runs to the rails.",
+   "gap": 0.25
+  },
+  {
+   "scene": "chains",
+   "text": "Cars are chained down. Even our cows wear seat belts.",
+   "gap": 0.3
+  },
+  {
+   "scene": "lift",
+   "text": "Then... it happens!",
+   "gap": 0.25
+  },
+  {
+   "scene": "float",
+   "text": "The lake jumps into the sky. Hats, bread, even my homework floats away!",
+   "gap": 0.25
+  },
+  {
+   "scene": "fall",
+   "text": "10 seconds later... everything comes crashing down.",
+   "say": "Ten seconds later... everything comes crashing down.",
+   "gap": 0.3
+  },
+  {
+   "scene": "science",
+   "text": "Scientists came to study it. Their machine flew away too.",
+   "gap": 0.35
+  },
+  {
+   "scene": "twist",
+   "text": "But yesterday, the siren didn't ring... and I was in the middle of the street.",
+   "gap": 0.6
+  },
+  {
+   "scene": "end",
+   "text": "Follow for Part 2!",
+   "gap": 0.2
+  }
+ ]
+}

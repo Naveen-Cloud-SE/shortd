@@ -1,1 +1,8 @@
 pipeline/voice/ref.wav
+__pycache__/
+_shots/
+_video.mp4
+_still_*.jpg
+stills.jpg
+_check.jpg
+_*.wav

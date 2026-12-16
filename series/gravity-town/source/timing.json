@@ -1,0 +1,75 @@
+{
+ "total": 33.79691666666667,
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In my town, gravity switches OFF every day at 12... for 10 seconds!",
+   "speaker": "narrator",
+   "start": 0.25,
+   "end": 4.928916666666667
+  },
+  {
+   "scene": "intro",
+   "text": "I'm Max. Welcome to Gravity Town!",
+   "speaker": "narrator",
+   "start": 5.228916666666667,
+   "end": 7.11175
+  },
+  {
+   "scene": "siren",
+   "text": "At 11:59, the siren rings, and everyone runs to the rails.",
+   "speaker": "narrator",
+   "start": 7.36175,
+   "end": 11.362
+  },
+  {
+   "scene": "chains",
+   "text": "Cars are chained down. Even our cows wear seat belts.",
+   "speaker": "narrator",
+   "start": 11.612,
+   "end": 14.635583333333333
+  },
+  {
+   "scene": "lift",
+   "text": "Then... it happens!",
+   "speaker": "narrator",
+   "start": 14.935583333333334,
+   "end": 16.017500000000002
+  },
+  {
+   "scene": "float",
+   "text": "The lake jumps into the sky. Hats, bread, even my homework floats away!",
+   "speaker": "narrator",
+   "start": 16.267500000000002,
+   "end": 20.437083333333334
+  },
+  {
+   "scene": "fall",
+   "text": "10 seconds later... everything comes crashing down.",
+   "speaker": "narrator",
+   "start": 20.687083333333334,
+   "end": 23.486416666666667
+  },
+  {
+   "scene": "science",
+   "text": "Scientists came to study it. Their machine flew away too.",
+   "speaker": "narrator",
+   "start": 23.786416666666668,
+   "end": 26.798333333333336
+  },
+  {
+   "scene": "twist",
+   "text": "But yesterday, the siren didn't ring... and I was in the middle of the street.",
+   "speaker": "narrator",
+   "start": 27.148333333333333,
+   "end": 30.990166666666667
+  },
+  {
+   "scene": "end",
+   "text": "Follow for Part 2!",
+   "speaker": "narrator",
+   "start": 31.59016666666667,
+   "end": 32.79691666666667
+  }
+ ]
+}

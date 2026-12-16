@@ -1,0 +1,15 @@
+{
+ "title": "Gravity Turns OFF in This Town Every Day at Noon",
+ "lines": [
+  {"scene": "hook",    "text": "Every day at 12 noon, gravity in this town switches OFF... for 10 seconds.", "say": "Every day at twelve noon, gravity in this town switches OFF... for ten seconds.", "gap": 0.3},
+  {"scene": "town",    "text": "500 people live here, and they all follow one rule.", "say": "Five hundred people live here, and they all follow one rule.", "gap": 0.25},
+  {"scene": "siren",   "text": "At 11:59, a siren rings. Everyone grabs a rail and holds on.", "say": "At eleven fifty nine, a siren rings. Everyone grabs a rail and holds on.", "gap": 0.25},
+  {"scene": "chains",  "text": "Cars are chained to the road. Even the cows wear seat belts.", "gap": 0.3},
+  {"scene": "lift",    "text": "Then... it happens.", "gap": 0.15},
+  {"scene": "float",   "text": "Water jumps out of the lake. Hats, crates and fresh bread float into the sky.", "gap": 0.25},
+  {"scene": "fall",    "text": "10 seconds later, gravity comes back... and everything falls.", "say": "Ten seconds later, gravity comes back... and everything falls.", "gap": 0.3},
+  {"scene": "science", "text": "Scientists came to study it. Their machine floated away too.", "gap": 0.35},
+  {"scene": "twist",   "text": "But yesterday... the siren didn't ring.", "gap": 0.4},
+  {"scene": "end",     "text": "Would you live here? Follow for Part 2!", "gap": 0.2}
+ ]
+}
