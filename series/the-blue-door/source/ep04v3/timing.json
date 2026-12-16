@@ -1,0 +1,89 @@
+{
+ "total": 34.13345833333333,
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Meera held the key, and the song began to slow.",
+   "speaker": "narrator",
+   "start": 0.25,
+   "end": 2.9699583333333335
+  },
+  {
+   "scene": "plead",
+   "text": "Meera, we can find another way. Don't do it.",
+   "speaker": "kabir",
+   "start": 3.3199583333333336,
+   "end": 5.65
+  },
+  {
+   "scene": "brave",
+   "text": "No, Kabir. Mom always said, love means letting go.",
+   "speaker": "meera",
+   "start": 6.0,
+   "end": 9.388708333333334
+  },
+  {
+   "scene": "pull",
+   "text": "She pulled the key free. And for one last moment...",
+   "speaker": "narrator",
+   "start": 9.738708333333333,
+   "end": 12.558083333333332
+  },
+  {
+   "scene": "mom",
+   "text": "Meera. My brave girl. I'm so proud of you.",
+   "speaker": "mom",
+   "start": 13.058083333333332,
+   "end": 15.779541666666667
+  },
+  {
+   "scene": "love",
+   "text": "Mom... I love you.",
+   "speaker": "meera",
+   "start": 16.279541666666667,
+   "end": 17.523291666666665
+  },
+  {
+   "scene": "sunrise",
+   "text": "The song ended, and the whole room lit up like sunrise.",
+   "speaker": "narrator",
+   "start": 17.873291666666667,
+   "end": 21.042875
+  },
+  {
+   "scene": "saved",
+   "text": "You did it! The room is saved!",
+   "speaker": "lumo",
+   "start": 21.392875,
+   "end": 22.816416666666665
+  },
+  {
+   "scene": "door",
+   "text": "The blue door swung open.",
+   "speaker": "narrator",
+   "start": 23.166416666666667,
+   "end": 24.987333333333332
+  },
+  {
+   "scene": "come",
+   "text": "Lumo, please come with us!",
+   "speaker": "kabir",
+   "start": 25.337333333333333,
+   "end": 26.672041666666665
+  },
+  {
+   "scene": "cant",
+   "text": "I can't. Keepers never leave this room.",
+   "speaker": "lumo",
+   "start": 27.022041666666667,
+   "end": 29.025833333333335
+  },
+  {
+   "scene": "end",
+   "text": "Unless someone takes his place. The final part, tomorrow.",
+   "speaker": "narrator",
+   "start": 29.525833333333335,
+   "end": 32.98345833333333
+  }
+ ]
+}

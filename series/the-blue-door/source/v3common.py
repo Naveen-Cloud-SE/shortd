@@ -52,7 +52,7 @@ def kabir(c, x, y, s, t, **kw): K.char(c, x, y, s, t, kind="kabir", who="kabir",
 
 
 def mom_light(c, x, y, s, t, a=1.0, **kw):
-    B.light_person(c, x, y, s, "mom", a, t, talk=K.talk("mom", t), **kw)
+    K.light_figure(c, x, y, s, t, "mom", "mom", k=a, **kw)
 
 
 def lumo(c, x, y, s, t, emotion="happy", a=1.0):

@@ -1,0 +1,77 @@
+{
+ "title": "The Blue Door - Part 4: Mom's Song",
+ "cast": {
+  "narrator": "sid",
+  "meera": "meera",
+  "kabir": "kabir",
+  "lumo": "lumo",
+  "mom": "mom"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "speaker": "narrator",
+   "text": "Meera held the key, and the song began to slow."
+  },
+  {
+   "scene": "plead",
+   "speaker": "kabir",
+   "text": "Meera, we can find another way. Don't do it."
+  },
+  {
+   "scene": "brave",
+   "speaker": "meera",
+   "text": "No, Kabir. Mom always said, love means letting go.",
+   "say": "No, Kabeer. Mom always said, love means letting go."
+  },
+  {
+   "scene": "pull",
+   "speaker": "narrator",
+   "text": "She pulled the key free. And for one last moment...",
+   "gap": 0.5
+  },
+  {
+   "scene": "mom",
+   "speaker": "mom",
+   "text": "Meera. My brave girl. I'm so proud of you.",
+   "gap": 0.5
+  },
+  {
+   "scene": "love",
+   "speaker": "meera",
+   "text": "Mom... I love you."
+  },
+  {
+   "scene": "sunrise",
+   "speaker": "narrator",
+   "text": "The song ended, and the whole room lit up like sunrise."
+  },
+  {
+   "scene": "saved",
+   "speaker": "lumo",
+   "text": "You did it! The room is saved!"
+  },
+  {
+   "scene": "door",
+   "speaker": "narrator",
+   "text": "The blue door swung open."
+  },
+  {
+   "scene": "come",
+   "speaker": "kabir",
+   "text": "Lumo, please come with us!",
+   "say": "Loomo, please come with us!"
+  },
+  {
+   "scene": "cant",
+   "speaker": "lumo",
+   "text": "I can't. Keepers never leave this room.",
+   "gap": 0.5
+  },
+  {
+   "scene": "end",
+   "speaker": "narrator",
+   "text": "Unless someone takes his place. The final part, tomorrow."
+  }
+ ]
+}
