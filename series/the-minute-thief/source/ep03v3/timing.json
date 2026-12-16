@@ -1,0 +1,89 @@
+{
+ "total": 40.470166666666664,
+ "lines": [
+  {
+   "scene": "open",
+   "text": "At midnight, the shop door was already open.",
+   "speaker": "narrator",
+   "start": 0.25,
+   "end": 2.7851666666666666
+  },
+  {
+   "scene": "tea",
+   "text": "I knew you would come together. Sit. Have some tea.",
+   "speaker": "kaal",
+   "start": 3.1351666666666667,
+   "end": 6.097708333333333
+  },
+  {
+   "scene": "angry",
+   "text": "Where is my watch? And why are you stealing time?",
+   "speaker": "stark",
+   "start": 6.447708333333333,
+   "end": 8.7925
+  },
+  {
+   "scene": "photo",
+   "text": "Mister Kaal slowly turned a photo toward them.",
+   "speaker": "narrator",
+   "start": 9.1425,
+   "end": 11.895166666666666
+  },
+  {
+   "scene": "tara",
+   "text": "This is my daughter, Tara. The doctors gave her only a few days.",
+   "speaker": "kaal",
+   "start": 12.245166666666666,
+   "end": 16.692124999999997
+  },
+  {
+   "scene": "jars",
+   "text": "So every night, he took three minutes from every clock in town.",
+   "speaker": "narrator",
+   "start": 17.042125,
+   "end": 20.450416666666666
+  },
+  {
+   "scene": "math",
+   "text": "Three minutes from everyone is one more day for her.",
+   "speaker": "kaal",
+   "start": 20.800416666666663,
+   "end": 23.82545833333333
+  },
+  {
+   "scene": "dying",
+   "text": "But the flowers are dying. The whole town is getting tired.",
+   "speaker": "meera",
+   "start": 24.17545833333333,
+   "end": 27.350666666666665
+  },
+  {
+   "scene": "cannot",
+   "text": "I know. And I cannot stop.",
+   "speaker": "kaal",
+   "start": 27.700666666666663,
+   "end": 29.667041666666663
+  },
+  {
+   "scene": "bell",
+   "text": "Then, the tower bell rang thirteen times.",
+   "speaker": "narrator",
+   "start": 30.267041666666664,
+   "end": 32.947916666666664
+  },
+  {
+   "scene": "crack",
+   "text": "And one by one, the jars began to crack.",
+   "speaker": "narrator",
+   "start": 33.297916666666666,
+   "end": 35.88816666666666
+  },
+  {
+   "scene": "end",
+   "text": "Is he a villain, or a father? Part four, tomorrow.",
+   "speaker": "narrator",
+   "start": 36.238166666666665,
+   "end": 39.320166666666665
+  }
+ ]
+}
