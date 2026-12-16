@@ -1,0 +1,82 @@
+{
+ "total": 39.89283333333332,
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "A robot just came down from the sky... and it wants Riya's phone.",
+   "speaker": "narrator",
+   "start": 0.25,
+   "end": 3.8208333333333333
+  },
+  {
+   "scene": "recap",
+   "text": "Yesterday, Riya found a phone with messages from herself, sent from the year twenty ninety.",
+   "speaker": "narrator",
+   "start": 4.320833333333333,
+   "end": 9.246125
+  },
+  {
+   "scene": "beamdown",
+   "text": "Now the ship was right above her... and something was coming down the light.",
+   "speaker": "narrator",
+   "start": 9.646125,
+   "end": 13.447125
+  },
+  {
+   "scene": "hello",
+   "text": "Beep! Hello, Riya. I am Bolt. I have been looking for that phone for a very long time.",
+   "speaker": "bolt",
+   "start": 13.947125,
+   "end": 18.699416666666664
+  },
+  {
+   "scene": "hide",
+   "text": "What phone? I... I do not have a phone.",
+   "speaker": "riya",
+   "start": 19.099416666666666,
+   "end": 21.441625
+  },
+  {
+   "scene": "buzz",
+   "text": "Then, behind her back... the phone buzzed.",
+   "speaker": "narrator",
+   "start": 21.941625,
+   "end": 23.927541666666666
+  },
+  {
+   "scene": "msg",
+   "text": "New message. Do not trust the robot. Run!",
+   "speaker": "phone",
+   "start": 24.527541666666664,
+   "end": 27.19170833333333
+  },
+  {
+   "scene": "run",
+   "text": "So Riya did the only thing she could. She ran.",
+   "speaker": "narrator",
+   "start": 27.59170833333333,
+   "end": 30.09991666666666
+  },
+  {
+   "scene": "chase",
+   "text": "Wait! Riya, please! That message is not telling you everything!",
+   "speaker": "bolt",
+   "start": 30.499916666666664,
+   "end": 34.004749999999994
+  },
+  {
+   "scene": "end",
+   "text": "So... who is lying? The robot... or the phone?",
+   "speaker": "narrator",
+   "start": 34.604749999999996,
+   "end": 36.95658333333333
+  },
+  {
+   "scene": "end2",
+   "text": "Episode three. Tomorrow.",
+   "speaker": "narrator",
+   "start": 37.356583333333326,
+   "end": 38.79283333333333
+  }
+ ]
+}
