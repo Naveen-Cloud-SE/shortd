@@ -24,8 +24,8 @@
  {
   "date": "2026-12-16",
   "episode": 2,
-  "file": "series/the-phone-from-2090/ep02-bolt.mp4",
-  "video_url": "https://raw.githubusercontent.com/Naveen-Cloud-SE/shortd/main/series/the-phone-from-2090/ep02-bolt.mp4",
+  "file": "series/the-phone-from-2090/ep02-bolt-v3.mp4",
+  "video_url": "https://raw.githubusercontent.com/Naveen-Cloud-SE/shortd/main/series/the-phone-from-2090/ep02-bolt-v3.mp4",
   "title": "The Robot From the Sky Wants Her Phone (Ep 2) #shorts",
   "description": "A little robot named Bolt floats down from the ship. But the phone has a warning: don't trust the robot. Run.\n\nThe Phone from 2090, Episode 2 of 5.\n\nPrevious episode: {PREV_URL}\n\nAn original 2D animated sci-fi series by Beyond Fiction TV, narrated with AI voices. New episode every day at 6 PM IST.\n\n#shorts #scifi #animation #story #cartoon #beyondfiction",
   "tags": [
@@ -40,8 +40,10 @@
   ],
   "category_id": "24",
   "made_for_kids": false,
-  "privacy_status": "private",
-  "publish_at": "2026-12-16T18:00:00+05:30"
+  "privacy_status": "public",
+  "publish_at": null,
+  "video_id": "XP4ph8_YUf4",
+  "replaced_video_id": "mFHsf3KJWJs"
  },
  {
   "date": "2026-12-17",
