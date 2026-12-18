@@ -30,3 +30,20 @@ Every new Short and every rebuilt video uses it.
 
 ## AI disclosure (Naveen, 16 Dec 2026)
 Every upload must be marked as made with AI. After uploading, open YouTube Studio → the video → Details → Show more → AI use → "Yes, AI was used" → Save. Windsor cannot set this flag.
+
+## RETENTION RULES (18 Dec 2026, from channel data) — these override anything above
+Data (last 14 days): 95% of views come from the Shorts feed. Only 25–45% of viewers stay past the first seconds
+(engaged views / views: Housefly P1 45%, 2090 Ep1 39%, Airplane 37%, Housefly P2 25%). Shares = 0 on every video.
+People who DO stay watch 46–92%, so the stories work — the first second is losing them. YouTube stops pushing a Short when most people swipe.
+
+1. COLD OPEN: frame 1 shows the most shocking/impossible image of the story, already moving (flash-forward of the climax is fine).
+   No establishing shot, no title card first, no fade-in. Big 3–6 word on-screen text in frame 1 (a question or "this shouldn't be possible").
+2. Voice starts at 0.0 s. Line 1 ≤ 8 words and creates a question the viewer needs answered.
+3. Length 20–30 s (not 30–45). Cut every line that doesn't raise the stakes.
+4. Something changes on screen every 1.5–2 s (cut, zoom punch, new prop, text pop).
+5. Series parts must work STANDALONE for a stranger: no "previously", no slow recap. Treat Part 2+ as a brand-new hook.
+6. Loop ending: the last line flows straight back into the first line, so viewers rewatch.
+7. End with a one-line choice question on screen ("Would you answer the phone? YES / NO") to drive comments.
+8. Feel teen/adult, not baby cartoon: dramatic lighting, faster cuts, punchier music (the AURA I look is the reference).
+9. Titles: curiosity first, details later; never start with "(Ep N)" or "Part N" (put that at the end).
+10. Pinned comment on every upload (a short choice question), AI-use label = Yes.

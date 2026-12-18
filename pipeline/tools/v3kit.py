@@ -428,7 +428,7 @@ def frame(t, out):
         c.set_source_rgba(1, 1, 1, 0.8); c.paint()
     subtitles(c, t)
     if HOOK: title(c, t, *HOOK)
-    f = min(1.0, t / 0.12, (TOTAL - t) / 0.6)
+    f = min(1.0, (TOTAL - t) / 0.6)  # no fade-in: frame 1 must hit instantly (swipe-away fix, 18 Dec)
     if f < 1: c.set_source_rgba(0, 0, 0, 1 - max(0, f)); c.paint()
 
 
