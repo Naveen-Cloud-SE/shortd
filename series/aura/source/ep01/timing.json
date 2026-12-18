@@ -1,0 +1,89 @@
+{
+ "total": 40.33258333333333,
+ "lines": [
+  {
+   "scene": "town",
+   "text": "In this town, everyone is born with one power.",
+   "speaker": "narrator",
+   "start": 1.95,
+   "end": 5.109791666666666
+  },
+  {
+   "scene": "useless",
+   "text": "Most of them... are useless.",
+   "speaker": "narrator",
+   "start": 5.459791666666667,
+   "end": 7.3345
+  },
+  {
+   "scene": "ravi",
+   "text": "Old Ravi's power? He can stop time. For one second.",
+   "speaker": "narrator",
+   "start": 7.6345,
+   "end": 11.095791666666667
+  },
+  {
+   "scene": "laugh",
+   "text": "One second? Ha! What can you do with one second?",
+   "speaker": "crowd",
+   "start": 11.395791666666666,
+   "end": 14.300374999999999
+  },
+  {
+   "scene": "dam",
+   "text": "Then, one night... the dam broke.",
+   "speaker": "narrator",
+   "start": 14.700375,
+   "end": 16.785458333333334
+  },
+  {
+   "scene": "kid",
+   "text": "Grandpa! The water is coming!",
+   "speaker": "kid",
+   "start": 17.08545833333333,
+   "end": 18.566416666666665
+  },
+  {
+   "scene": "aura",
+   "text": "One second... is all I need.",
+   "speaker": "ravi",
+   "start": 20.016416666666665,
+   "end": 22.093541666666663
+  },
+  {
+   "scene": "frozen",
+   "text": "Nobody ever asked how many times he could use it.",
+   "speaker": "narrator",
+   "start": 22.993541666666665,
+   "end": 26.042916666666667
+  },
+  {
+   "scene": "stack",
+   "text": "Again. And again. Three thousand times.",
+   "speaker": "narrator",
+   "start": 26.342916666666664,
+   "end": 29.103041666666662
+  },
+  {
+   "scene": "hill",
+   "text": "When time moved again, the whole town was standing on the hill.",
+   "speaker": "narrator",
+   "start": 29.453041666666664,
+   "end": 33.08691666666666
+  },
+  {
+   "scene": "who",
+   "text": "Grandpa... who are you?",
+   "speaker": "kid",
+   "start": 33.43691666666666,
+   "end": 34.648875
+  },
+  {
+   "scene": "end",
+   "text": "Just an old man. With one second.",
+   "speaker": "ravi",
+   "start": 35.098875,
+   "end": 37.73258333333333
+  }
+ ]
+}

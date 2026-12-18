@@ -1,0 +1,23 @@
+{
+ "title": "AURA I - The One-Second Man",
+ "cast": {
+  "narrator": {"voice": {"am_onyx": 0.7, "bm_george": 0.3}, "speed": 0.9, "pitch_semitones": -2, "formant": "preserved", "fx": "epic"},
+  "ravi": "oldman",
+  "kid": "kabir",
+  "crowd": {"voice": "am_michael", "speed": 1.05, "pitch_semitones": 0, "fx": "bright"}
+ },
+ "lines": [
+  {"scene": "town", "speaker": "narrator", "text": "In this town, everyone is born with one power.", "gap": 0.35},
+  {"scene": "useless", "speaker": "narrator", "text": "Most of them... are useless.", "gap": 0.3},
+  {"scene": "ravi", "speaker": "narrator", "text": "Old Ravi's power? He can stop time. For one second.", "gap": 0.3},
+  {"scene": "laugh", "speaker": "crowd", "text": "One second? Ha! What can you do with one second?", "gap": 0.4},
+  {"scene": "dam", "speaker": "narrator", "text": "Then, one night... the dam broke.", "gap": 0.3},
+  {"scene": "kid", "speaker": "kid", "text": "Grandpa! The water is coming!", "gap": 0.45},
+  {"scene": "aura", "speaker": "ravi", "text": "One second... is all I need.", "gap": 0.5},
+  {"scene": "frozen", "speaker": "narrator", "text": "Nobody ever asked how many times he could use it.", "gap": 0.3},
+  {"scene": "stack", "speaker": "narrator", "text": "Again. And again. Three thousand times.", "gap": 0.35},
+  {"scene": "hill", "speaker": "narrator", "text": "When time moved again, the whole town was standing on the hill.", "gap": 0.35},
+  {"scene": "who", "speaker": "kid", "text": "Grandpa... who are you?", "gap": 0.45},
+  {"scene": "end", "speaker": "ravi", "text": "Just an old man. With one second.", "gap": 2.6}
+ ]
+}
