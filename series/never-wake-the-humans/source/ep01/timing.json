@@ -1,0 +1,68 @@
+{
+ "total": 28.783541666666665,
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Never wake the humans.",
+   "speaker": "narrator",
+   "start": 0.25,
+   "end": 1.9421666666666666
+  },
+  {
+   "scene": "vault",
+   "text": "For eleven thousand years, no ship came near Earth's vault.",
+   "speaker": "narrator",
+   "start": 2.2921666666666667,
+   "end": 5.669416666666667
+  },
+  {
+   "scene": "crew",
+   "text": "Then a salvage crew cut their way inside.",
+   "speaker": "narrator",
+   "start": 5.969416666666667,
+   "end": 8.701
+  },
+  {
+   "scene": "captain",
+   "text": "They're just primates in ice. Open it.",
+   "speaker": "captain",
+   "start": 9.001,
+   "end": 11.248208333333332
+  },
+  {
+   "scene": "open",
+   "text": "Pod zero zero one hissed open.",
+   "speaker": "narrator",
+   "start": 11.598208333333332,
+   "end": 14.266874999999999
+  },
+  {
+   "scene": "grave",
+   "text": "You're standing on my planet's grave.",
+   "speaker": "kade",
+   "start": 14.716874999999998,
+   "end": 16.800083333333333
+  },
+  {
+   "scene": "kneel",
+   "text": "Kneel... or leave my planet.",
+   "speaker": "kade",
+   "start": 17.200083333333332,
+   "end": 19.125625
+  },
+  {
+   "scene": "dark",
+   "text": "Every rifle in the room went dark.",
+   "speaker": "narrator",
+   "start": 19.475624999999997,
+   "end": 21.88045833333333
+  },
+  {
+   "scene": "run",
+   "text": "The captain ran. Because every child in the galaxy learns one rule.",
+   "speaker": "narrator",
+   "start": 22.18045833333333,
+   "end": 26.383541666666666
+  }
+ ]
+}

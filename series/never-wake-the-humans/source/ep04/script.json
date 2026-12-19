@@ -1,0 +1,92 @@
+{
+ "title": "Never Wake the Humans - The Warden",
+ "cast": {
+  "narrator": {
+   "voice": {
+    "am_onyx": 0.7,
+    "bm_george": 0.3
+   },
+   "speed": 0.9,
+   "pitch_semitones": -2,
+   "formant": "preserved",
+   "fx": "epic"
+  },
+  "kade": {
+   "voice": {
+    "bm_lewis": 0.6,
+    "am_onyx": 0.4
+   },
+   "speed": 0.9,
+   "pitch_semitones": -3,
+   "formant": "preserved",
+   "fx": "villain"
+  },
+  "warden": {
+   "voice": {
+    "am_onyx": 0.8,
+    "am_fenrir": 0.2
+   },
+   "speed": 0.88,
+   "pitch_semitones": -5,
+   "formant": "preserved",
+   "fx": "villain"
+  }
+ },
+ "lines": [
+  {
+   "scene": "enter",
+   "speaker": "narrator",
+   "text": "The alien who jailed humanity just walked in.",
+   "gap": 0.3
+  },
+  {
+   "scene": "locked",
+   "speaker": "warden",
+   "text": "I locked your kind away. Eleven thousand years ago.",
+   "gap": 0.35
+  },
+  {
+   "scene": "walk",
+   "speaker": "narrator",
+   "text": "With every step Kade took, its guards stepped back.",
+   "gap": 0.3,
+   "say": "With every step Kade took, its guards stepped backward."
+  },
+  {
+   "scene": "didnt",
+   "speaker": "kade",
+   "text": "You didn't lock us away.",
+   "gap": 0.3
+  },
+  {
+   "scene": "key",
+   "speaker": "kade",
+   "text": "We let you hold the key. So you could sleep.",
+   "gap": 0.45
+  },
+  {
+   "scene": "why",
+   "speaker": "warden",
+   "text": "Then why... did you go in?",
+   "gap": 0.4
+  },
+  {
+   "scene": "star",
+   "speaker": "narrator",
+   "text": "Kade looked at the edge of the galaxy. A star went out.",
+   "gap": 0.3
+  },
+  {
+   "scene": "waiting",
+   "speaker": "kade",
+   "text": "We weren't hiding. We were waiting.",
+   "gap": 0.4
+  },
+  {
+   "scene": "door",
+   "speaker": "narrator",
+   "text": "And something out there... just saw the door open.",
+   "gap": 1.6
+  }
+ ]
+}

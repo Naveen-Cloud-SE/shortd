@@ -1,0 +1,87 @@
+{
+ "title": "Never Wake the Humans - Four Hundred Ships",
+ "cast": {
+  "narrator": {
+   "voice": {
+    "am_onyx": 0.7,
+    "bm_george": 0.3
+   },
+   "speed": 0.9,
+   "pitch_semitones": -2,
+   "formant": "preserved",
+   "fx": "epic"
+  },
+  "kade": {
+   "voice": {
+    "bm_lewis": 0.6,
+    "am_onyx": 0.4
+   },
+   "speed": 0.9,
+   "pitch_semitones": -3,
+   "formant": "preserved",
+   "fx": "villain"
+  },
+  "admiral": {
+   "voice": "am_adam",
+   "speed": 0.95,
+   "pitch_semitones": -3,
+   "fx": "robot"
+  }
+ },
+ "lines": [
+  {
+   "scene": "standoff",
+   "speaker": "narrator",
+   "text": "Four hundred warships. One man. No weapon.",
+   "gap": 0.3
+  },
+  {
+   "scene": "hull",
+   "speaker": "narrator",
+   "text": "No helmet. In open space. Breathing nothing.",
+   "gap": 0.3
+  },
+  {
+   "scene": "admiral",
+   "speaker": "admiral",
+   "text": "Surrender, primate. Every gun is aimed at you.",
+   "gap": 0.35
+  },
+  {
+   "scene": "engines",
+   "speaker": "kade",
+   "text": "Your engines. Your shields. Your guns.",
+   "gap": 0.3
+  },
+  {
+   "scene": "designed",
+   "speaker": "kade",
+   "text": "Who do you think designed them?",
+   "gap": 0.45
+  },
+  {
+   "scene": "wave",
+   "speaker": "narrator",
+   "text": "Four hundred ships went dark. At once.",
+   "gap": 0.3
+  },
+  {
+   "scene": "garbage",
+   "speaker": "kade",
+   "text": "You built your empire from our garbage.",
+   "gap": 0.4
+  },
+  {
+   "scene": "black",
+   "speaker": "narrator",
+   "text": "Except one ship. Black. Older than all of them.",
+   "gap": 0.3
+  },
+  {
+   "scene": "aim",
+   "speaker": "narrator",
+   "text": "Its guns were still on. Aimed at one man. With no weapon.",
+   "gap": 1.6
+  }
+ ]
+}

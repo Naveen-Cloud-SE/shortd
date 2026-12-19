@@ -1,0 +1,98 @@
+{
+ "title": "Never Wake the Humans - It Remembered Us",
+ "cast": {
+  "narrator": {
+   "voice": {
+    "am_onyx": 0.7,
+    "bm_george": 0.3
+   },
+   "speed": 0.9,
+   "pitch_semitones": -2,
+   "formant": "preserved",
+   "fx": "epic"
+  },
+  "kade": {
+   "voice": {
+    "bm_lewis": 0.6,
+    "am_onyx": 0.4
+   },
+   "speed": 0.9,
+   "pitch_semitones": -3,
+   "formant": "preserved",
+   "fx": "villain"
+  },
+  "quiet": {
+   "voice": {
+    "bm_george": 0.7,
+    "am_onyx": 0.3
+   },
+   "speed": 0.8,
+   "pitch_semitones": -3,
+   "formant": "preserved",
+   "fx": "well"
+  }
+ },
+ "lines": [
+  {
+   "scene": "dark",
+   "speaker": "narrator",
+   "text": "The thing eating stars had met us before.",
+   "gap": 0.3
+  },
+  {
+   "scene": "edge",
+   "speaker": "narrator",
+   "text": "It stopped at the edge of our solar system.",
+   "gap": 0.3
+  },
+  {
+   "scene": "again",
+   "speaker": "quiet",
+   "text": "You... again.",
+   "gap": 0.4,
+   "say": "You. Again."
+  },
+  {
+   "scene": "fleet",
+   "speaker": "narrator",
+   "text": "Behind Kade, eight billion humans waited. Silent.",
+   "gap": 0.3
+  },
+  {
+   "scene": "lost",
+   "speaker": "kade",
+   "text": "Eleven thousand years ago, you lost.",
+   "gap": 0.35
+  },
+  {
+   "scene": "sleeping",
+   "speaker": "quiet",
+   "text": "You were asleep.",
+   "gap": 0.45
+  },
+  {
+   "scene": "resting",
+   "speaker": "kade",
+   "text": "We were resting.",
+   "gap": 0.45
+  },
+  {
+   "scene": "ignite",
+   "speaker": "narrator",
+   "text": "Eight billion eyes turned white. And the darkness... ran.",
+   "gap": 0.3
+  },
+  {
+   "scene": "stars",
+   "speaker": "narrator",
+   "text": "One star came back. Then all of them.",
+   "gap": 0.3
+  },
+  {
+   "scene": "law",
+   "speaker": "narrator",
+   "text": "That day, the galaxy wrote one law. Never wake the humans.",
+   "gap": 1.8
+  }
+ ]
+}

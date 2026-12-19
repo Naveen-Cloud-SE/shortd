@@ -1,0 +1,87 @@
+{
+ "title": "Never Wake the Humans - One Question",
+ "cast": {
+  "narrator": {
+   "voice": {
+    "am_onyx": 0.7,
+    "bm_george": 0.3
+   },
+   "speed": 0.9,
+   "pitch_semitones": -2,
+   "formant": "preserved",
+   "fx": "epic"
+  },
+  "kade": {
+   "voice": {
+    "bm_lewis": 0.6,
+    "am_onyx": 0.4
+   },
+   "speed": 0.9,
+   "pitch_semitones": -3,
+   "formant": "preserved",
+   "fx": "villain"
+  },
+  "captain": {
+   "voice": "am_michael",
+   "speed": 1.05,
+   "pitch_semitones": -1,
+   "fx": "robot"
+  }
+ },
+ "lines": [
+  {
+   "scene": "eye",
+   "speaker": "narrator",
+   "text": "He didn't ask where he was.",
+   "gap": 0.3
+  },
+  {
+   "scene": "chair",
+   "speaker": "narrator",
+   "text": "He sat in the captain's chair like it was his.",
+   "gap": 0.3
+  },
+  {
+   "scene": "ask",
+   "speaker": "kade",
+   "text": "How long was I asleep?",
+   "gap": 0.4
+  },
+  {
+   "scene": "answer",
+   "speaker": "captain",
+   "text": "Eleven... thousand years.",
+   "gap": 0.4
+  },
+  {
+   "scene": "forgot",
+   "speaker": "kade",
+   "text": "Then they've forgotten.",
+   "gap": 0.3
+  },
+  {
+   "scene": "what",
+   "speaker": "captain",
+   "text": "Forgotten what?",
+   "gap": 0.45
+  },
+  {
+   "scene": "locks",
+   "speaker": "kade",
+   "text": "Why the vault was locked... from the inside.",
+   "gap": 0.4
+  },
+  {
+   "scene": "reveal",
+   "speaker": "narrator",
+   "text": "Nobody jailed humanity. We locked ourselves in.",
+   "gap": 0.3
+  },
+  {
+   "scene": "fleet",
+   "speaker": "narrator",
+   "text": "Then four hundred warships arrived. For one man... who didn't ask where he was.",
+   "gap": 1.6
+  }
+ ]
+}

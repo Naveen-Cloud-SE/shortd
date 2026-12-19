@@ -1,0 +1,91 @@
+{
+ "title": "Never Wake the Humans - The Quiet",
+ "cast": {
+  "narrator": {
+   "voice": {
+    "am_onyx": 0.7,
+    "bm_george": 0.3
+   },
+   "speed": 0.9,
+   "pitch_semitones": -2,
+   "formant": "preserved",
+   "fx": "epic"
+  },
+  "kade": {
+   "voice": {
+    "bm_lewis": 0.6,
+    "am_onyx": 0.4
+   },
+   "speed": 0.9,
+   "pitch_semitones": -3,
+   "formant": "preserved",
+   "fx": "villain"
+  },
+  "warden": {
+   "voice": {
+    "am_onyx": 0.8,
+    "am_fenrir": 0.2
+   },
+   "speed": 0.88,
+   "pitch_semitones": -5,
+   "formant": "preserved",
+   "fx": "villain"
+  }
+ },
+ "lines": [
+  {
+   "scene": "erase",
+   "speaker": "narrator",
+   "text": "Something is erasing the stars.",
+   "gap": 0.3
+  },
+  {
+   "scene": "line",
+   "speaker": "narrator",
+   "text": "In a straight line. No explosion. No light. Just gone.",
+   "gap": 0.3
+  },
+  {
+   "scene": "flee",
+   "speaker": "narrator",
+   "text": "Every fleet in the galaxy turned and ran.",
+   "gap": 0.3
+  },
+  {
+   "scene": "back",
+   "speaker": "narrator",
+   "text": "One ship flew the other way. Back to the vault.",
+   "gap": 0.3
+  },
+  {
+   "scene": "warn",
+   "speaker": "warden",
+   "text": "Wake them, and this galaxy will never sleep again.",
+   "gap": 0.35
+  },
+  {
+   "scene": "babysat",
+   "speaker": "kade",
+   "text": "Your galaxy was never safe. It was babysat.",
+   "gap": 0.45
+  },
+  {
+   "scene": "palm",
+   "speaker": "narrator",
+   "text": "He pressed his hand to the vault's heart.",
+   "gap": 0.4
+  },
+  {
+   "scene": "eyes",
+   "speaker": "narrator",
+   "text": "Eight billion pods opened. Eight billion eyes, glowing white.",
+   "gap": 0.3
+  },
+  {
+   "scene": "faster",
+   "speaker": "narrator",
+   "text": "And the thing erasing the stars... started moving faster.",
+   "gap": 1.6
+  }
+ ]
+}
