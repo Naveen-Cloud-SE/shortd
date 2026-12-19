@@ -8,4 +8,4 @@
 | 2026-12-16 | The Phone from 2090, Ep 2 | The Robot From the Sky Wants Her Phone (Ep 2) #shorts | public 18:02 IST, XP4ph8_YUf4 |
 | 2026-12-17 | The Phone from 2090, Ep 3 | 60 Seconds Until Midnight (Ep 3) #shorts | scheduled 18:00 IST, 3ytTTp03zfs |
 | 2026-12-18 | The Phone from 2090, Ep 4 | She Met Herself From the Future (Ep 4) #shorts | scheduled 18:00 IST, i8rRhKEmyYI |
-| 2026-12-19 | The Phone from 2090, Ep 5 | The Phone From 2090: The Finale (Ep 5) #shorts | scheduled 18:00 IST (uploads 13:40 IST from series/the-phone-from-2090/ep05-v3.mp4) |
+| 2026-12-19 | The Phone from 2090, Ep 5 | The Phone From 2090: The Finale (Ep 5) #shorts | scheduled 18:00 IST, Q4LUs_ZABes |
