@@ -1,0 +1,94 @@
+{
+ "title": "Never Wake the Humans - Pod 001 (v2)",
+ "cast": {
+  "narrator": {
+   "voice": {
+    "am_onyx": 0.7,
+    "bm_george": 0.3
+   },
+   "speed": 0.9,
+   "pitch_semitones": -2,
+   "formant": "preserved",
+   "fx": "epic"
+  },
+  "kade": {
+   "voice": {
+    "bm_lewis": 0.6,
+    "am_onyx": 0.4
+   },
+   "speed": 0.9,
+   "pitch_semitones": -3,
+   "formant": "preserved",
+   "fx": "villain"
+  },
+  "captain": {
+   "voice": "am_michael",
+   "speed": 1.05,
+   "pitch_semitones": -1,
+   "fx": "robot"
+  }
+ },
+ "lines": [
+  {
+   "scene": "eye",
+   "speaker": "narrator",
+   "text": "Every child in the galaxy learns one rule.",
+   "gap": 0.25
+  },
+  {
+   "scene": "title",
+   "speaker": "narrator",
+   "text": "Never wake the humans.",
+   "gap": 0.45
+  },
+  {
+   "scene": "vault",
+   "speaker": "narrator",
+   "text": "For eleven thousand years, no one came near their vault.",
+   "gap": 0.25
+  },
+  {
+   "scene": "crew",
+   "speaker": "narrator",
+   "text": "Until a salvage crew broke in.",
+   "gap": 0.25
+  },
+  {
+   "scene": "captain",
+   "speaker": "captain",
+   "text": "They're just primates in ice. Open it.",
+   "gap": 0.35
+  },
+  {
+   "scene": "open",
+   "speaker": "narrator",
+   "text": "Pod zero zero one hissed open.",
+   "gap": 0.6
+  },
+  {
+   "scene": "wake",
+   "speaker": "narrator",
+   "text": "Something stepped out.",
+   "gap": 0.35
+  },
+  {
+   "scene": "dark",
+   "speaker": "narrator",
+   "text": "Every rifle in the room died at once.",
+   "gap": 0.35
+  },
+  {
+   "scene": "grave",
+   "speaker": "kade",
+   "text": "You're standing on my planet's grave.",
+   "gap": 0.85
+  },
+  {
+   "scene": "kneel",
+   "speaker": "kade",
+   "text": "Kneel... or leave my planet.",
+   "gap": 3.0,
+   "say": "Kneel. Or leave my planet."
+  }
+ ]
+}

@@ -97,7 +97,7 @@ class Inst:
         if self.n: self.ibo.write(np.asarray(rows[: self.n], np.float32).tobytes())
 
 
-BOX = Inst(box_mesh()); CYL = Inst(cyl_mesh(16))
+BOX = Inst(box_mesh()); CYL = Inst(cyl_mesh(32))
 sm_tex = ctx.depth_texture((SM, SM)); sm_tex.compare_func = "<="; sm_tex.repeat_x = False; sm_tex.repeat_y = False
 sm_fbo = ctx.framebuffer(depth_attachment=sm_tex)
 ms_fbo = ctx.framebuffer(color_attachments=[ctx.renderbuffer((W, H), samples=4)], depth_attachment=ctx.depth_renderbuffer((W, H), samples=4))
@@ -148,15 +148,19 @@ class Scene:
     def glow(self, pos, r, col, a=1.0): self.lights.append((np.asarray(pos, float), r, col, a))
 
 
-def fig(S, root, yaw=0.0, look=None, legL=0.0, legR=0.0, armL=0.0, armR=0.0, headY=0.0, scale=1.0, eye=0.0, emotion="stern", talk=0.0):
-    """Minifig-style toy figure (original): hinged legs, swinging arms, C-hands, cylinder head with a stud. ~4.6 units."""
+def fig(S, root, yaw=0.0, look=None, legL=0.0, legR=0.0, armL=0.0, armR=0.0, headY=0.0, scale=1.0, eye=0.0, emotion="stern", talk=0.0,
+        blink=0.0, gaze=(0.0, 0.0), headX=0.0, tilt=0.0, mouth=None, handR=0.0):
+    """Minifig-style toy figure (original): hinged legs, swinging arms, C-hands, cylinder head with a stud. ~4.6 units.
+    Expressive printed face: round glossy eyes with catch-lights, blinking lids, gaze, brows by emotion
+    (stern, fear, curious, determined, neutral, sleep), mouth (flat, smirk, open, grit) and head turn/nod/tilt."""
     L = dict(skin=(0.93, 0.76, 0.58), torso=(0.16, 0.17, 0.20), legs=(0.08, 0.08, 0.10), hair=None, collar=(0.10, 0.10, 0.12),
              print_=(0.65, 0.70, 0.75), scar=True, frost=True)
     if look: L.update(look)
     s = scale; root = np.asarray(root, float); Rb = Ry(yaw)
     def P(local): return root + Rb @ (np.asarray(local, float) * s)
-    def B(joint, Rj, off, size, col, emit=0.0, cyl=False):
-        c = P(np.asarray(joint) + Rj @ np.asarray(off)); (S.cylp if cyl else S.boxp)(c, np.asarray(size) * s, col, Rb @ Rj, emit)
+    def B(joint, Rj, off, size, col, emit=0.0, cyl=False, Rl=None):
+        c = P(np.asarray(joint) + Rj @ np.asarray(off)); Ro = Rb @ Rj if Rl is None else Rb @ Rj @ Rl
+        (S.cylp if cyl else S.boxp)(c, np.asarray(size) * s, col, Ro, emit)
     for side, a in ((-1, legL), (1, legR)):  # legs hinge at the hip
         j = (side * 0.5, 1.75, 0); R = Rx(a)
         B(j, R, (0, -0.72, 0.02), (0.95, 1.45, 1.05), L["legs"]); B(j, R, (0, -1.6, 0.12), (0.95, 0.3, 1.3), L["legs"])
@@ -168,49 +172,81 @@ def fig(S, root, yaw=0.0, look=None, legL=0.0, legR=0.0, armL=0.0, armR=0.0, hea
     for side, a in ((-1, armL), (1, armR)):  # arms swing at the shoulder, C-hands
         j = (side * 1.12, 3.35, 0); R = Rx(a) @ Rz(side * 0.12)
         B(j, R, (0, -0.6, 0), (0.6, 1.3, 0.68), L["torso"])
-        B(j, R, (0, -1.38, 0.08), (0.5, 0.42, 0.5), L["skin"], cyl=True)
-        B(j, R, (0, -1.45, 0.25), (0.22, 0.3, 0.3), (0.05, 0.05, 0.05))                 # opening of the C
+        Rhand = R @ Ry(handR if side > 0 else 0)
+        B(j, Rhand, (0, -1.38, 0.08), (0.5, 0.42, 0.5), L["skin"], cyl=True)
+        B(j, Rhand, (0, -1.45, 0.25), (0.22, 0.3, 0.3), (0.05, 0.05, 0.05))             # opening of the C
     B((0, 3.6, 0), I3, (0, 0.1, 0), (0.7, 0.22, 0.7), L["skin"], cyl=True)                # neck
-    hj = (0, 3.72, 0); Rh = Ry(headY)
+    hj = (0, 3.72, 0); Rh = Ry(headY) @ Rx(headX) @ Rz(tilt)
     B(hj, Rh, (0, 0.55, 0), (1.25, 1.1, 1.25), L["skin"], cyl=True)                       # head
     B(hj, Rh, (0, 1.22, 0), (0.85, 0.3, 0.85), L["skin"], cyl=True)                       # stud
     if L["hair"] is not None: B(hj, Rh, (0, 1.07, -0.05), (1.32, 0.35, 1.32), L["hair"], cyl=True)
-    dark = (0.04, 0.04, 0.05)
-    for side in (-1, 1):  # printed face
-        B(hj, Rh, (side * 0.24, 0.66, 0.62), (0.13, {"shock": 0.22, "sleep": 0.03}.get(emotion, 0.17), 0.02), dark)
-        tilt = Rz(-side * 0.35) if emotion == "stern" else I3
-        B(hj, Rh @ tilt, (side * 0.26, 0.86, 0.615), (0.30, 0.07, 0.02), dark)
-    if eye > 0: B(hj, Rh, (0.24, 0.66, 0.63), (0.14, 0.18 if emotion != "sleep" else 0.05, 0.02), (0.85, 0.97, 1.0), 1.5 * eye); S.glow(P((0.24 * math.cos(headY), 4.38, 0.65)), 0.9 * s, (0.8, 0.97, 1.0), eye)
-    B(hj, Rh, (0, 0.33, 0.62), (0.36 + 0.06 * talk, 0.05 + 0.10 * talk, 0.02), dark)       # mouth
-    if L["scar"]: B(hj, Rh @ Rz(0.5), (0.3, 0.82, 0.625), (0.05, 0.36, 0.02), (0.55, 0.28, 0.25))
+    dark = (0.03, 0.03, 0.04); white = (1, 1, 1); Rf = Rh @ Rx(1.5708)
+    if emotion == "sleep": blink = 1.0
+    gx, gy = gaze
+    for side in (-1, 1):  # printed eyes
+        ex, ey = side * 0.24, 0.66
+        if blink >= 0.9:
+            B(hj, Rh, (ex, ey - 0.02, 0.626), (0.19, 0.035, 0.02), dark)
+        else:
+            glow_eye = side > 0 and eye > 0
+            col = (0.85, 0.97, 1.0) if glow_eye else dark
+            B(hj, Rf, (ex + gx * 0.035, 0.622, -(ey + gy * 0.03)), (0.17, 0.02, 0.21), col, 2.2 * eye if glow_eye else 0.0, cyl=True)
+            if not glow_eye: B(hj, Rf, (ex + 0.035 + gx * 0.035, 0.632, -(ey + 0.05 + gy * 0.03)), (0.05, 0.01, 0.05), white, 0.6, cyl=True)
+            if blink > 0.05:
+                h = 0.23 * blink
+                B(hj, Rh, (ex, ey + 0.115 - h / 2, 0.634), (0.21, h, 0.01), L["skin"])
+                B(hj, Rh, (ex, ey + 0.115 - h, 0.636), (0.21, 0.03, 0.01), dark)
+    brow = {"stern": (0.35, 0.0, 0.0), "determined": (0.45, -0.03, 0.0), "fear": (-0.4, 0.06, 0.0), "curious": (0.0, 0.02, 0.09),
+            "neutral": (0.0, 0.0, 0.0), "sleep": (0.0, -0.01, 0.0), "shock": (-0.15, 0.09, 0.0)}.get(emotion, (0.35, 0, 0))
+    for side in (-1, 1):
+        lift = brow[1] + (brow[2] if side > 0 else 0)
+        B(hj, Rh, (side * 0.26, 0.88 + lift, 0.625), (0.30, 0.07, 0.02), dark, Rl=Rz(side * brow[0]))
+    m = mouth or {"fear": "open", "shock": "open"}.get(emotion, "flat")
+    if talk > 0.15 and m == "flat": m = "open"
+    if m == "flat": B(hj, Rh, (0, 0.33, 0.625), (0.36, 0.05, 0.02), dark)
+    elif m == "smirk": B(hj, Rh, (0.06, 0.35, 0.625), (0.34, 0.05, 0.02), dark, Rl=Rz(0.2))
+    elif m == "open":
+        o = 0.08 + 0.08 * max(talk, 0.5); B(hj, Rh, (0, 0.33, 0.624), (0.30, o, 0.02), dark); B(hj, Rh, (0, 0.33 + o / 2 - 0.02, 0.637), (0.24, 0.03, 0.01), white)
+    elif m == "grit":
+        B(hj, Rh, (0, 0.33, 0.624), (0.40, 0.12, 0.02), dark); B(hj, Rh, (0, 0.33, 0.637), (0.34, 0.07, 0.01), white)
+        B(hj, Rh, (0, 0.33, 0.640), (0.01, 0.07, 0.01), dark)
+    if L["scar"]: B(hj, Rh, (0.27, 0.80, 0.628), (0.05, 0.34, 0.02), (0.55, 0.28, 0.25), Rl=Rz(0.45))
+    if eye > 0 and blink < 0.9:
+        S.glow(P(np.asarray(hj) + Rh @ np.array([0.24, 0.66, 0.66])), 0.9 * s, (0.8, 0.97, 1.0), eye)
     if L["frost"]:
         for i, (x, z) in enumerate(((-0.8, 0.2), (-0.55, -0.2), (0.75, 0.1), (0.95, -0.25), (0.4, 0.3))):
             B((0, 3.6, 0), I3, (x, 0.03, z), (0.25, 0.1, 0.25), (0.9, 0.97, 1.0), 0.2, cyl=True)
     return P((0, 4.3, 0))
 
 
-def alien(S, root, yaw=0.0, scale=1.45, legL=0.0, legR=0.0, armR=-1.2, armL=-1.2, rifle=True, light=1.0, seam=(0.3, 0.65, 1.0)):
-    """Faceless alien trooper built from black bricks with translucent blue light strips."""
-    s = scale; root = np.asarray(root, float); Rb = Ry(yaw); blk = (0.05, 0.055, 0.07)
+def alien(S, root, yaw=0.0, scale=1.45, legL=0.0, legR=0.0, armR=-1.2, armL=-1.2, rifle=True, light=1.0, seam=(0.3, 0.65, 1.0),
+          visor=1.0, visor_h=1.0, headX=0.0, tilt=0.0, shoulder=(0.0, 0.0, 0.0), plate=None):
+    """Faceless alien trooper built from black bricks with translucent light strips. Expression lives in the visor
+    (brightness, narrowing, flicker) and in posture (head nod/tilt, shoulder bob). plate = coloured shoulder plate (captain)."""
+    s = scale; root = np.asarray(root, float); Rb = Ry(yaw); blk = (0.06, 0.065, 0.08)
     def P(local): return root + Rb @ (np.asarray(local, float) * s)
     def B(joint, Rj, off, size, col, emit=0.0, cyl=False):
         c = P(np.asarray(joint) + Rj @ np.asarray(off)); (S.cylp if cyl else S.boxp)(c, np.asarray(size) * s, col, Rb @ Rj, emit)
     for side, a in ((-1, legL), (1, legR)):
         j = (side * 0.5, 1.75, 0); R = Rx(a)
         B(j, R, (0, -0.8, 0), (0.85, 1.6, 0.95), blk); B(j, R, (0, -0.8, 0.48), (0.12, 1.2, 0.02), seam, 1.2)
-    B((0, 2.0, 0), I3, (0, 0.9, 0), (2.1, 1.8, 1.05), blk)
-    B((0, 2.0, 0), I3, (0, 0.9, 0.53), (0.12, 1.5, 0.02), seam, 1.3); B((0, 2.0, 0), I3, (0, 1.4, 0.53), (1.6, 0.1, 0.02), seam, 1.3)
-    hj = (0, 3.8, 0)
-    B(hj, I3, (0, 0.7, 0), (1.0, 1.4, 1.0), blk)                    # tall faceless head
-    B(hj, I3, (0, 0.85, 0.51), (0.85, 0.12, 0.02), seam, 1.6)       # visor strip, no face
-    B(hj, I3, (0, 1.5, 0), (0.6, 0.2, 0.6), blk, cyl=True)          # stud
+    sh = np.array(shoulder)
+    B((0, 2.0, 0), I3, (0, 0.9, 0) + sh, (2.1, 1.8, 1.05), blk)
+    B((0, 2.0, 0), I3, (0, 0.9, 0.53) + sh, (0.12, 1.5, 0.02), seam, 1.3); B((0, 2.0, 0), I3, (0, 1.4, 0.53) + sh, (1.6, 0.1, 0.02), seam, 1.3)
+    if plate is not None:
+        for side in (-1, 1): B((0, 2.0, 0), Rz(side * -0.25), (side * 0.95, 1.75, 0) + sh, (0.9, 0.25, 1.15), plate)
+    hj = np.array((0, 3.8, 0)) + sh; Rh = Rx(headX) @ Rz(tilt)
+    B(hj, Rh, (0, 0.7, 0), (1.0, 1.4, 1.0), blk)                    # tall faceless head
+    B(hj, Rh, (0, 0.85, 0.51), (0.85, 0.12 * visor_h, 0.02), seam, 1.6 * visor)   # visor strip, no face
+    B(hj, Rh, (0, 1.5, 0), (0.6, 0.2, 0.6), blk, cyl=True)          # stud
+    if visor > 0.05: S.glow(P(hj + Rh @ np.array([0, 0.85, 0.6])), 0.7 * s, seam, 0.35 * visor)
     for side, a in ((-1, armL), (1, armR)):
-        j = (side * 1.2, 3.55, 0); R = Rx(a)
+        j = np.array((side * 1.2, 3.55, 0)) + sh; R = Rx(a)
         B(j, R, (0, -0.7, 0), (0.6, 1.5, 0.7), blk); B(j, R, (0, -1.55, 0.05), (0.5, 0.4, 0.5), blk, cyl=True)
     if rifle:
-        R = Rx(armR + 1.57); c = P((0.3, 2.65, 1.1))
-        S.boxp(c, np.array([0.35, 0.45, 2.6]) * s, (0.09, 0.09, 0.11), Rb)
-        tip = P((0.3, 2.7, 2.45))
+        c = P((0.3, 2.65, 1.1) + sh)
+        S.boxp(c, np.array([0.35, 0.45, 2.6]) * s, (0.10, 0.10, 0.12), Rb)
+        tip = P((0.3, 2.7, 2.45) + sh)
         if light > 0.02: S.boxp(tip, np.array([0.3, 0.3, 0.1]) * s, (0.85, 0.95, 1.0), Rb, 2.0 * light); S.glow(tip, 0.6 * s, (0.85, 0.95, 1.0), 0.7 * light)
     return P((0, 5.8, 0))
 
@@ -254,13 +290,20 @@ def render(S, eye, tgt, fov=40, key=(-0.4, 0.8, 0.45), keyc=(0.95, 0.98, 1.05), 
     return img, glows, VP
 
 
-def post(img, focus_y=0.5, tilt=0.6, bloom=0.9):
+def post(img, focus_y=0.5, tilt=0.6, bloom=0.9, grade=None):
     """RGB uint8 -> bloom on bright bricks + tilt-shift blur away from focus_y (0..1 of height)."""
     small = cv2.resize(img, (W // 4, H // 4), interpolation=cv2.INTER_AREA)
     br = cv2.subtract(small, (150, 150, 150, 0))
     b1 = cv2.GaussianBlur(br, (0, 0), 6); b2 = cv2.GaussianBlur(br, (0, 0), 18)
     bl = cv2.resize(cv2.addWeighted(b1, 1.2, b2, 1.4, 0), (W, H), interpolation=cv2.INTER_LINEAR)
     out = cv2.addWeighted(img, 1.0, bl, bloom, 0)
+    if grade is not None:
+        lift, gamma, gain, sat = grade
+        x = np.arange(256) / 255.0
+        lut = np.clip((np.array(lift)[:, None] + (np.array(gain)[:, None] - np.array(lift)[:, None]) * x[None] ** (1 / np.array(gamma)[:, None])) * 255, 0, 255).astype(np.uint8)
+        out = np.dstack([cv2.LUT(out[..., i], lut[i]) for i in range(3)])
+        if sat != 1.0:
+            hsv = cv2.cvtColor(out, cv2.COLOR_RGB2HSV); hsv[..., 1] = cv2.convertScaleAbs(hsv[..., 1], alpha=sat); out = cv2.cvtColor(hsv, cv2.COLOR_HSV2RGB)
     if tilt > 0:
         blur = cv2.resize(cv2.GaussianBlur(cv2.resize(out, (W // 3, H // 3)), (0, 0), 3.5), (W, H))
         y = np.abs(np.arange(H) / H - focus_y); m = np.clip((y - 0.16) / 0.25, 0, 1) * tilt
