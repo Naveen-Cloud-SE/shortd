@@ -10,3 +10,5 @@ Status (20 Dec 2026): Ep 1 made in two styles for Naveen to compare. NOT approve
 
 Voices (Kokoro, no cloning): narrator = AURA I narrator (am_onyx 0.7 + bm_george 0.3, -2 st, epic); Kade = bm_lewis 0.6 + am_onyx 0.4, -3 st, villain fx.
 Build: tts_cast.py <ep> -> checkvoice.py -> render.py stills/video -> render.py audio.
+- ep01-lego-v3.mp4 (20 Dec, ~14:00 IST): final polish + audio revision. Per-line expressive delivery (tts_expr.py), character idle life, mechanical pod opening, rifle short-out with shockwave, continuous close-up camera, captions placed away from faces, fleet pull-back teaser.
+  Score uses Naveen's own tracks (not stored in this repo; licensed by him): Futuristic Mystery (intro), Corporate Power (primary, two sections), Void Protocol (bass layer, retuned to D, tempo-matched), Sci-Fi Tension (card + warship hits). Cyberwave Underscore not used (key clash).

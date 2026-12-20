@@ -220,7 +220,7 @@ def fig(S, root, yaw=0.0, look=None, legL=0.0, legR=0.0, armL=0.0, armR=0.0, hea
 
 
 def alien(S, root, yaw=0.0, scale=1.45, legL=0.0, legR=0.0, armR=-1.2, armL=-1.2, rifle=True, light=1.0, seam=(0.3, 0.65, 1.0),
-          visor=1.0, visor_h=1.0, headX=0.0, tilt=0.0, shoulder=(0.0, 0.0, 0.0), plate=None):
+          visor=1.0, visor_h=1.0, headX=0.0, tilt=0.0, shoulder=(0.0, 0.0, 0.0), plate=None, headY=0.0):
     """Faceless alien trooper built from black bricks with translucent light strips. Expression lives in the visor
     (brightness, narrowing, flicker) and in posture (head nod/tilt, shoulder bob). plate = coloured shoulder plate (captain)."""
     s = scale; root = np.asarray(root, float); Rb = Ry(yaw); blk = (0.06, 0.065, 0.08)
@@ -235,7 +235,7 @@ def alien(S, root, yaw=0.0, scale=1.45, legL=0.0, legR=0.0, armR=-1.2, armL=-1.2
     B((0, 2.0, 0), I3, (0, 0.9, 0.53) + sh, (0.12, 1.5, 0.02), seam, 1.3); B((0, 2.0, 0), I3, (0, 1.4, 0.53) + sh, (1.6, 0.1, 0.02), seam, 1.3)
     if plate is not None:
         for side in (-1, 1): B((0, 2.0, 0), Rz(side * -0.25), (side * 0.95, 1.75, 0) + sh, (0.9, 0.25, 1.15), plate)
-    hj = np.array((0, 3.8, 0)) + sh; Rh = Rx(headX) @ Rz(tilt)
+    hj = np.array((0, 3.8, 0)) + sh; Rh = Ry(headY) @ Rx(headX) @ Rz(tilt)
     B(hj, Rh, (0, 0.7, 0), (1.0, 1.4, 1.0), blk)                    # tall faceless head
     B(hj, Rh, (0, 0.85, 0.51), (0.85, 0.12 * visor_h, 0.02), seam, 1.6 * visor)   # visor strip, no face
     B(hj, Rh, (0, 1.5, 0), (0.6, 0.2, 0.6), blk, cyl=True)          # stud
