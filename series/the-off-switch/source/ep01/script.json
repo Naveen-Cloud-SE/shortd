@@ -1,0 +1,88 @@
+{
+ "title": "The Off Switch Ep 1",
+ "cast": {
+  "narrator": {
+   "voice": "am_puck",
+   "speed": 1.0,
+   "pitch_semitones": 3
+  },
+  "meera": {
+   "voice": "af_sarah",
+   "speed": 1.0,
+   "pitch_semitones": 2
+  },
+  "arjun": {
+   "voice": "am_echo",
+   "speed": 1.05,
+   "pitch_semitones": 4
+  },
+  "hunter": {
+   "voice": "am_onyx",
+   "speed": 0.92,
+   "pitch_semitones": -2,
+   "fx": "villain"
+  }
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "speaker": "narrator",
+   "text": "At midnight, everyone on Earth got a superpower.",
+   "gap": 0.25
+  },
+  {
+   "scene": "powers",
+   "speaker": "narrator",
+   "text": "Some got fire. Some could fly. Some read minds.",
+   "gap": 0.3
+  },
+  {
+   "scene": "why",
+   "speaker": "meera",
+   "text": "Why didn't I get one?",
+   "gap": 0.3
+  },
+  {
+   "scene": "touch",
+   "speaker": "narrator",
+   "text": "Then she grabbed her brother's hand.",
+   "gap": 0.2
+  },
+  {
+   "scene": "gone",
+   "speaker": "arjun",
+   "text": "Meera! My fire's gone!",
+   "gap": 0.3
+  },
+  {
+   "scene": "lights",
+   "speaker": "narrator",
+   "text": "Every power she touches... switches off.",
+   "gap": 0.35
+  },
+  {
+   "scene": "dark",
+   "speaker": "narrator",
+   "text": "The whole street went dark.",
+   "gap": 0.3
+  },
+  {
+   "scene": "hunter",
+   "speaker": "hunter",
+   "text": "There she is. The off switch.",
+   "gap": 0.35
+  },
+  {
+   "scene": "question",
+   "speaker": "narrator",
+   "text": "Would you run... or fight back?",
+   "gap": 0.2
+  },
+  {
+   "scene": "end",
+   "speaker": "narrator",
+   "text": "Part two, tomorrow.",
+   "gap": 0.6
+  }
+ ]
+}

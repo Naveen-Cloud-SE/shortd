@@ -1,0 +1,75 @@
+{
+ "total": 21.055875,
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "At midnight, everyone on Earth got a superpower.",
+   "speaker": "narrator",
+   "start": 0.25,
+   "end": 2.68
+  },
+  {
+   "scene": "powers",
+   "text": "Some got fire. Some could fly. Some read minds.",
+   "speaker": "narrator",
+   "start": 2.93,
+   "end": 5.381916666666667
+  },
+  {
+   "scene": "why",
+   "text": "Why didn't I get one?",
+   "speaker": "meera",
+   "start": 5.681916666666666,
+   "end": 6.972208333333333
+  },
+  {
+   "scene": "touch",
+   "text": "Then she grabbed her brother's hand.",
+   "speaker": "narrator",
+   "start": 7.2722083333333325,
+   "end": 8.801749999999998
+  },
+  {
+   "scene": "gone",
+   "text": "Meera! My fire's gone!",
+   "speaker": "arjun",
+   "start": 9.00175,
+   "end": 10.683958333333333
+  },
+  {
+   "scene": "lights",
+   "text": "Every power she touches... switches off.",
+   "speaker": "narrator",
+   "start": 10.983958333333334,
+   "end": 13.064875
+  },
+  {
+   "scene": "dark",
+   "text": "The whole street went dark.",
+   "speaker": "narrator",
+   "start": 13.414875,
+   "end": 14.700541666666666
+  },
+  {
+   "scene": "hunter",
+   "text": "There she is. The off switch.",
+   "speaker": "hunter",
+   "start": 15.000541666666667,
+   "end": 16.63254166666667
+  },
+  {
+   "scene": "question",
+   "text": "Would you run... or fight back?",
+   "speaker": "narrator",
+   "start": 16.982541666666666,
+   "end": 18.384125
+  },
+  {
+   "scene": "end",
+   "text": "Part two, tomorrow.",
+   "speaker": "narrator",
+   "start": 18.584125,
+   "end": 19.655875
+  }
+ ]
+}
