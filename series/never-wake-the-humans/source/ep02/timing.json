@@ -1,0 +1,68 @@
+{
+ "lines": [
+  {
+   "scene": "hook",
+   "speaker": "narrator",
+   "text": "The man from Pod 001... didn't ask where he was.",
+   "start": 0.35,
+   "end": 5.2
+  },
+  {
+   "scene": "chair",
+   "speaker": "narrator",
+   "text": "He sat down in the captain's chair... like it was his.",
+   "start": 5.55,
+   "end": 8.52
+  },
+  {
+   "scene": "ask",
+   "speaker": "kade",
+   "text": "How long... was I asleep?",
+   "start": 8.97,
+   "end": 11.32
+  },
+  {
+   "scene": "answer",
+   "speaker": "captain",
+   "text": "Eleven... thousand years.",
+   "start": 11.72,
+   "end": 14.39
+  },
+  {
+   "scene": "forgot",
+   "speaker": "kade",
+   "text": "Then they've... forgotten.",
+   "start": 14.84,
+   "end": 16.94
+  },
+  {
+   "scene": "what",
+   "speaker": "captain",
+   "text": "Forgotten... what?",
+   "start": 17.29,
+   "end": 19.02
+  },
+  {
+   "scene": "locks",
+   "speaker": "kade",
+   "text": "Why the vault was locked... from the inside.",
+   "start": 19.52,
+   "end": 23.49
+  },
+  {
+   "scene": "reveal",
+   "speaker": "narrator",
+   "text": "Nobody jailed humanity. We locked ourselves in.",
+   "start": 24.04,
+   "end": 28.43
+  },
+  {
+   "scene": "fleet",
+   "speaker": "narrator",
+   "text": "Then... 400 warships arrived. For one man... who didn't ask where he was.",
+   "start": 28.88,
+   "end": 35.42
+  }
+ ],
+ "total": 38.82
+}
