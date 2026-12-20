@@ -1,0 +1,108 @@
+{
+ "title": "Never Wake the Humans - Pod 001 (v5, ElevenLabs voices by Naveen)",
+ "cast": {
+  "narrator": {
+   "voice": {
+    "am_onyx": 0.7,
+    "bm_george": 0.3
+   },
+   "speed": 0.97,
+   "pitch_semitones": -2,
+   "formant": "preserved",
+   "fx": "epic"
+  },
+  "kade": {
+   "voice": {
+    "bm_lewis": 0.6,
+    "am_onyx": 0.4
+   },
+   "speed": 0.9,
+   "pitch_semitones": -3,
+   "formant": "preserved",
+   "fx": "villain"
+  },
+  "captain": {
+   "voice": {
+    "am_michael": 0.5,
+    "am_fenrir": 0.5
+   },
+   "speed": 1.0,
+   "pitch_semitones": -4,
+   "formant": "preserved",
+   "fx": "alien"
+  }
+ },
+ "lines": [
+  {
+   "scene": "eye",
+   "speaker": "narrator",
+   "text": "Every child in the galaxy learns one rule.",
+   "gap": 0.25,
+   "delivery": "mystery"
+  },
+  {
+   "scene": "title",
+   "speaker": "narrator",
+   "text": "Never wake the humans.",
+   "gap": 0.4,
+   "delivery": "command"
+  },
+  {
+   "scene": "vault",
+   "speaker": "narrator",
+   "text": "For eleven thousand years, no one came near their vault.",
+   "gap": 0.25,
+   "delivery": "mystery"
+  },
+  {
+   "scene": "crew",
+   "speaker": "narrator",
+   "text": "Until a salvage crew broke in.",
+   "gap": 0.25,
+   "delivery": "discovery"
+  },
+  {
+   "scene": "captain",
+   "speaker": "captain",
+   "text": "They're just primates in ice. Open it.",
+   "gap": 0.35,
+   "delivery": "threat"
+  },
+  {
+   "scene": "open",
+   "speaker": "narrator",
+   "text": "Pod zero zero one hissed open.",
+   "gap": 0.45,
+   "delivery": "discovery"
+  },
+  {
+   "scene": "wake",
+   "speaker": "narrator",
+   "text": "Something stepped out.",
+   "gap": 0.3,
+   "delivery": "mystery"
+  },
+  {
+   "scene": "dark",
+   "speaker": "narrator",
+   "text": "Every rifle in the room died at once.",
+   "gap": 0.35,
+   "delivery": "command"
+  },
+  {
+   "scene": "grave",
+   "speaker": "kade",
+   "text": "You're standing on my planet's grave.",
+   "gap": 0.75,
+   "delivery": "cold"
+  },
+  {
+   "scene": "kneel",
+   "speaker": "kade",
+   "text": "Kneel... or leave my planet.",
+   "gap": 4.7,
+   "say": "Kneel. Or leave my planet.",
+   "delivery": "confront"
+  }
+ ]
+}
