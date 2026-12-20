@@ -247,7 +247,9 @@ def alien(S, root, yaw=0.0, scale=1.45, legL=0.0, legR=0.0, armR=-1.2, armL=-1.2
         c = P((0.3, 2.65, 1.1) + sh)
         S.boxp(c, np.array([0.35, 0.45, 2.6]) * s, (0.10, 0.10, 0.12), Rb)
         tip = P((0.3, 2.7, 2.45) + sh)
-        if light > 0.02: S.boxp(tip, np.array([0.3, 0.3, 0.1]) * s, (0.85, 0.95, 1.0), Rb, 2.0 * light); S.glow(tip, 0.6 * s, (0.85, 0.95, 1.0), 0.7 * light)
+        if light > 0.02:
+            S.boxp(tip, np.array([0.3, 0.3, 0.1]) * s, (0.85, 0.95, 1.0), Rb, 2.0 * light); S.glow(tip, 0.6 * s, (0.85, 0.95, 1.0), 0.7 * light)
+            S.__dict__.setdefault('beams', []).append((tip, tip + Rb @ np.array([0, -0.12, 1.0]) * 16, 0.25, 4.5, (0.85, 0.95, 1.0), 0.16 * light))
     return P((0, 5.8, 0))
 
 

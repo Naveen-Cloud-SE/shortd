@@ -1,0 +1,75 @@
+{
+ "total": 32.404875,
+ "lines": [
+  {
+   "scene": "eye",
+   "text": "Every child in the galaxy learns one rule.",
+   "speaker": "narrator",
+   "start": 0.25,
+   "end": 3.207625
+  },
+  {
+   "scene": "title",
+   "text": "Never wake the humans.",
+   "speaker": "narrator",
+   "start": 3.457625,
+   "end": 5.081875
+  },
+  {
+   "scene": "vault",
+   "text": "For eleven thousand years, no one came near their vault.",
+   "speaker": "narrator",
+   "start": 5.531875,
+   "end": 8.848666666666666
+  },
+  {
+   "scene": "crew",
+   "text": "Until a salvage crew broke in.",
+   "speaker": "narrator",
+   "start": 9.098666666666666,
+   "end": 11.117375
+  },
+  {
+   "scene": "captain",
+   "text": "They're just primates in ice. Open it.",
+   "speaker": "captain",
+   "start": 11.367375,
+   "end": 13.544958333333332
+  },
+  {
+   "scene": "open",
+   "text": "Pod zero zero one hissed open.",
+   "speaker": "narrator",
+   "start": 13.894958333333332,
+   "end": 16.38
+  },
+  {
+   "scene": "wake",
+   "text": "Something stepped out.",
+   "speaker": "narrator",
+   "start": 16.979999999999997,
+   "end": 18.350249999999996
+  },
+  {
+   "scene": "dark",
+   "text": "Every rifle in the room died at once.",
+   "speaker": "narrator",
+   "start": 18.80025,
+   "end": 21.34633333333333
+  },
+  {
+   "scene": "grave",
+   "text": "You're standing on my planet's grave.",
+   "speaker": "kade",
+   "start": 21.69633333333333,
+   "end": 23.885041666666666
+  },
+  {
+   "scene": "kneel",
+   "text": "Kneel... or leave my planet.",
+   "speaker": "kade",
+   "start": 24.735041666666664,
+   "end": 26.704874999999998
+  }
+ ]
+}
