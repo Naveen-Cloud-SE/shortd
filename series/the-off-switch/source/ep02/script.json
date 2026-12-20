@@ -1,0 +1,88 @@
+{
+ "title": "The Off Switch Ep 2",
+ "cast": {
+  "narrator": {
+   "voice": "am_puck",
+   "speed": 1.0,
+   "pitch_semitones": 3
+  },
+  "meera": {
+   "voice": "af_sarah",
+   "speed": 1.0,
+   "pitch_semitones": 2
+  },
+  "arjun": {
+   "voice": "am_echo",
+   "speed": 1.05,
+   "pitch_semitones": 4
+  },
+  "hunter": {
+   "voice": "am_onyx",
+   "speed": 0.92,
+   "pitch_semitones": -2,
+   "fx": "villain"
+  }
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "speaker": "narrator",
+   "text": "She can switch off any power on Earth.",
+   "gap": 0.25
+  },
+  {
+   "scene": "run",
+   "speaker": "narrator",
+   "text": "So she ran straight at the hunter.",
+   "gap": 0.3
+  },
+  {
+   "scene": "letsee",
+   "speaker": "meera",
+   "text": "Let's see you fly now!",
+   "gap": 0.3
+  },
+  {
+   "scene": "grab",
+   "speaker": "narrator",
+   "text": "She grabbed his arm. Nothing happened.",
+   "gap": 0.35
+  },
+  {
+   "scene": "notouch",
+   "speaker": "hunter",
+   "text": "Your touch doesn't work on me, Meera.",
+   "gap": 0.3
+  },
+  {
+   "scene": "whynot",
+   "speaker": "meera",
+   "text": "Why not?",
+   "gap": 0.25
+  },
+  {
+   "scene": "gave",
+   "speaker": "hunter",
+   "text": "Because I'm the one who gave the world its powers.",
+   "gap": 0.35
+  },
+  {
+   "scene": "wants",
+   "speaker": "narrator",
+   "text": "And now he wants the off switch... for himself.",
+   "gap": 0.35
+  },
+  {
+   "scene": "question",
+   "speaker": "narrator",
+   "text": "Would you trust him?",
+   "gap": 1.3
+  },
+  {
+   "scene": "end",
+   "speaker": "narrator",
+   "text": "Part three, tomorrow.",
+   "gap": 0.6
+  }
+ ]
+}

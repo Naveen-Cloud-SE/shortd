@@ -1,0 +1,75 @@
+{
+ "total": 21.775208333333335,
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "She can switch off any power on Earth.",
+   "speaker": "narrator",
+   "start": 0.25,
+   "end": 1.9517916666666666
+  },
+  {
+   "scene": "run",
+   "text": "So she ran straight at the hunter.",
+   "speaker": "narrator",
+   "start": 2.201791666666667,
+   "end": 3.7195
+  },
+  {
+   "scene": "letsee",
+   "text": "Let's see you fly now!",
+   "speaker": "meera",
+   "start": 4.019500000000001,
+   "end": 5.278166666666667
+  },
+  {
+   "scene": "grab",
+   "text": "She grabbed his arm. Nothing happened.",
+   "speaker": "narrator",
+   "start": 5.578166666666667,
+   "end": 7.484833333333334
+  },
+  {
+   "scene": "notouch",
+   "text": "Your touch doesn't work on me, Meera.",
+   "speaker": "hunter",
+   "start": 7.834833333333334,
+   "end": 9.954166666666667
+  },
+  {
+   "scene": "whynot",
+   "text": "Why not?",
+   "speaker": "meera",
+   "start": 10.254166666666666,
+   "end": 11.076083333333333
+  },
+  {
+   "scene": "gave",
+   "text": "Because I'm the one who gave the world its powers.",
+   "speaker": "hunter",
+   "start": 11.326083333333333,
+   "end": 14.036249999999999
+  },
+  {
+   "scene": "wants",
+   "text": "And now he wants the off switch... for himself.",
+   "speaker": "narrator",
+   "start": 14.38625,
+   "end": 16.703958333333333
+  },
+  {
+   "scene": "question",
+   "text": "Would you trust him?",
+   "speaker": "narrator",
+   "start": 17.053958333333334,
+   "end": 17.99116666666667
+  },
+  {
+   "scene": "end",
+   "text": "Part three, tomorrow.",
+   "speaker": "narrator",
+   "start": 19.29116666666667,
+   "end": 20.375208333333337
+  }
+ ]
+}

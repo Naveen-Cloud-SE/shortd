@@ -1,0 +1,75 @@
+{
+ "total": 23.52583333333333,
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "One touch could shut off every power on Earth.",
+   "speaker": "narrator",
+   "start": 0.25,
+   "end": 2.4527916666666667
+  },
+  {
+   "scene": "offer",
+   "text": "Take my hand, and we rule them all.",
+   "speaker": "hunter",
+   "start": 2.7027916666666667,
+   "end": 4.857208333333333
+  },
+  {
+   "scene": "crystal",
+   "text": "Then Meera saw the crystal in his chest.",
+   "speaker": "narrator",
+   "start": 5.157208333333333,
+   "end": 7.064333333333333
+  },
+  {
+   "scene": "source",
+   "text": "That's where the powers come from.",
+   "speaker": "meera",
+   "start": 7.314333333333333,
+   "end": 8.783458333333332
+  },
+  {
+   "scene": "grab",
+   "text": "She didn't take his hand. She grabbed the crystal.",
+   "speaker": "narrator",
+   "start": 9.083458333333333,
+   "end": 11.431708333333333
+  },
+  {
+   "scene": "out",
+   "text": "Every power on Earth went out at once.",
+   "speaker": "narrator",
+   "start": 11.731708333333334,
+   "end": 13.609
+  },
+  {
+   "scene": "saved",
+   "text": "Meera! You saved everyone!",
+   "speaker": "arjun",
+   "start": 13.959,
+   "end": 15.782874999999999
+  },
+  {
+   "scene": "glow",
+   "text": "But at midnight... her hand began to glow.",
+   "speaker": "narrator",
+   "start": 16.132875,
+   "end": 18.156333333333333
+  },
+  {
+   "scene": "question",
+   "text": "Should she keep this power?",
+   "speaker": "narrator",
+   "start": 18.50633333333333,
+   "end": 19.688041666666663
+  },
+  {
+   "scene": "end",
+   "text": "New story, tomorrow.",
+   "speaker": "narrator",
+   "start": 20.988041666666664,
+   "end": 22.125833333333333
+  }
+ ]
+}

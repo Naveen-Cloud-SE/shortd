@@ -1,0 +1,88 @@
+{
+ "title": "The Off Switch Ep 3",
+ "cast": {
+  "narrator": {
+   "voice": "am_puck",
+   "speed": 1.0,
+   "pitch_semitones": 3
+  },
+  "meera": {
+   "voice": "af_sarah",
+   "speed": 1.0,
+   "pitch_semitones": 2
+  },
+  "arjun": {
+   "voice": "am_echo",
+   "speed": 1.05,
+   "pitch_semitones": 4
+  },
+  "hunter": {
+   "voice": "am_onyx",
+   "speed": 0.92,
+   "pitch_semitones": -2,
+   "fx": "villain"
+  }
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "speaker": "narrator",
+   "text": "One touch could shut off every power on Earth.",
+   "gap": 0.25
+  },
+  {
+   "scene": "offer",
+   "speaker": "hunter",
+   "text": "Take my hand, and we rule them all.",
+   "gap": 0.3
+  },
+  {
+   "scene": "crystal",
+   "speaker": "narrator",
+   "text": "Then Meera saw the crystal in his chest.",
+   "gap": 0.25
+  },
+  {
+   "scene": "source",
+   "speaker": "meera",
+   "text": "That's where the powers come from.",
+   "gap": 0.3
+  },
+  {
+   "scene": "grab",
+   "speaker": "narrator",
+   "text": "She didn't take his hand. She grabbed the crystal.",
+   "gap": 0.3
+  },
+  {
+   "scene": "out",
+   "speaker": "narrator",
+   "text": "Every power on Earth went out at once.",
+   "gap": 0.35
+  },
+  {
+   "scene": "saved",
+   "speaker": "arjun",
+   "text": "Meera! You saved everyone!",
+   "gap": 0.35
+  },
+  {
+   "scene": "glow",
+   "speaker": "narrator",
+   "text": "But at midnight... her hand began to glow.",
+   "gap": 0.35
+  },
+  {
+   "scene": "question",
+   "speaker": "narrator",
+   "text": "Should she keep this power?",
+   "gap": 1.3
+  },
+  {
+   "scene": "end",
+   "speaker": "narrator",
+   "text": "New story, tomorrow.",
+   "gap": 0.6
+  }
+ ]
+}
