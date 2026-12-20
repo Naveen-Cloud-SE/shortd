@@ -1,0 +1,68 @@
+{
+ "lines": [
+  {
+   "scene": "hook",
+   "speaker": "narrator",
+   "text": "400 warships... One man. No weapon.",
+   "start": 0.3,
+   "end": 4.87
+  },
+  {
+   "scene": "space",
+   "speaker": "narrator",
+   "text": "No helmet. In open space... breathing nothing.",
+   "start": 5.32,
+   "end": 9.61
+  },
+  {
+   "scene": "surrender",
+   "speaker": "admiral",
+   "text": "Surrender, primate. Every gun is aimed at you.",
+   "start": 10.06,
+   "end": 13.89
+  },
+  {
+   "scene": "engines",
+   "speaker": "kade",
+   "text": "Your engines... your shields... your guns.",
+   "start": 14.44,
+   "end": 18.44
+  },
+  {
+   "scene": "designed",
+   "speaker": "kade",
+   "text": "Who do you think... designed them?",
+   "start": 18.94,
+   "end": 21.69
+  },
+  {
+   "scene": "dark",
+   "speaker": "narrator",
+   "text": "400 ships went dark... at once.",
+   "start": 22.24,
+   "end": 25.53
+  },
+  {
+   "scene": "garbage",
+   "speaker": "kade",
+   "text": "You built your empire... from our garbage.",
+   "start": 26.18,
+   "end": 30.01
+  },
+  {
+   "scene": "black",
+   "speaker": "narrator",
+   "text": "Except one ship. Black... older than all of them.",
+   "start": 30.61,
+   "end": 34.91
+  },
+  {
+   "scene": "guns",
+   "speaker": "narrator",
+   "text": "Its guns were still on. Aimed at one man... with no weapon.",
+   "start": 35.41,
+   "end": 40.37
+  }
+ ],
+ "total": 43.77
+}

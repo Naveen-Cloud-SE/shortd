@@ -1,13 +1,57 @@
 {
  "series": "Never Wake the Humans",
  "episodes": [
-  {"ep": 1, "file": "series/never-wake-the-humans/ep01-master.mp4", "youtube_id": "iekM3AW6ZOM", "public": "2026-12-20T18:00:00+05:30",
-   "title": "They Opened Pod 001. Big Mistake. (Never Wake the Humans, Ep 1) #shorts"},
-  {"ep": 2, "file": "series/never-wake-the-humans/ep02-final.mp4", "thumbnail": "series/never-wake-the-humans/ep02-thumbnail.jpg",
-   "public": "2026-12-21T18:00:00+05:30", "category_id": "24",
+  {
+   "ep": 1,
+   "file": "series/never-wake-the-humans/ep01-master.mp4",
+   "youtube_id": "iekM3AW6ZOM",
+   "public": "2026-12-20T18:00:00+05:30",
+   "title": "They Opened Pod 001. Big Mistake. (Never Wake the Humans, Ep 1) #shorts"
+  },
+  {
+   "ep": 2,
+   "file": "series/never-wake-the-humans/ep02-final.mp4",
+   "thumbnail": "series/never-wake-the-humans/ep02-thumbnail.jpg",
+   "public": "2026-12-21T18:00:00+05:30",
+   "category_id": "24",
    "title": "The Vault Was Locked From the INSIDE (Never Wake the Humans, Ep 2) #shorts",
    "description": "The human from Pod 001 didn't ask where he was. He sat in the captain's chair like it was his, and asked one question: how long was I asleep? The answer reveals why the humans' vault was really locked.\n\nWhy would humanity lock itself in? Tell us in the comments 👇\n\nMissed Episode 1? https://youtube.com/shorts/iekM3AW6ZOM\nNext: 400 warships. One man. No weapon. Subscribe so you don't miss Part 3.\n\nNever Wake the Humans is an original brick-style sci-fi series by Beyond Fiction TV, made with AI voices, music and sound.\n\n#neverwakethehumans #scifi #brickfilm #scifistory #animation #shorts",
-   "tags": ["never wake the humans", "sci-fi shorts", "sci-fi story", "lego animation", "brick film", "brickfilm", "animated sci-fi", "alien fleet", "cryo pod", "space story", "beyond fiction tv"],
-   "pinned_comment": "Why did humanity lock itself in? 🔒 Comment your theory 👇"}
+   "tags": [
+    "never wake the humans",
+    "sci-fi shorts",
+    "sci-fi story",
+    "lego animation",
+    "brick film",
+    "brickfilm",
+    "animated sci-fi",
+    "alien fleet",
+    "cryo pod",
+    "space story",
+    "beyond fiction tv"
+   ],
+   "pinned_comment": "Why did humanity lock itself in? 🔒 Comment your theory 👇"
+  },
+  {
+   "ep": 3,
+   "file": "series/never-wake-the-humans/ep03-final.mp4",
+   "public": "2026-12-22T18:00:00+05:30",
+   "category_id": "24",
+   "title": "400 Warships Aimed at One Man… With No Weapon (Never Wake the Humans, Ep 3) #shorts",
+   "description": "Four hundred warships. One human. No helmet, no weapon, breathing nothing in open space. The admiral orders him to surrender, and Kade asks one question: who do you think designed your guns?\n\nWho is on the last ship still armed? Comment below 👇\n\nPrevious episode: {EP2_LINK}\nStart from Episode 1: https://youtube.com/shorts/iekM3AW6ZOM\nSubscribe so you don't miss Part 4: The Warden.\n\nNever Wake the Humans is an original brick-style sci-fi series by Beyond Fiction TV, made with AI voices, music and sound.\n\n#neverwakethehumans #scifi #brickfilm #scifistory #animation #shorts",
+   "tags": [
+    "never wake the humans",
+    "sci-fi shorts",
+    "sci-fi story",
+    "lego animation",
+    "brick film",
+    "brickfilm",
+    "animated sci-fi",
+    "alien fleet",
+    "space battle",
+    "warships",
+    "beyond fiction tv"
+   ],
+   "pinned_comment": "Who's on the black ship? 🚀 Comment your guess 👇"
+  }
  ]
 }
