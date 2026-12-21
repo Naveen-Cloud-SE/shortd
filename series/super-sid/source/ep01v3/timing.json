@@ -1,0 +1,89 @@
+{
+ "total": 30.067249999999998,
+ "lines": [
+  {
+   "scene": "float",
+   "text": "I woke up... floating.",
+   "speaker": "narrator",
+   "start": 0.25,
+   "end": 1.8729583333333333
+  },
+  {
+   "scene": "ceiling",
+   "text": "Whoa! Whoa! Why am I touching the ceiling?",
+   "speaker": "sid",
+   "start": 2.1729583333333333,
+   "end": 4.496
+  },
+  {
+   "scene": "laser",
+   "text": "Then I sneezed. Lasers shot out of my eyes.",
+   "speaker": "narrator",
+   "start": 4.795999999999999,
+   "end": 7.659583333333332
+  },
+  {
+   "scene": "poster",
+   "text": "Oops. Sorry, poster.",
+   "speaker": "sid",
+   "start": 7.959583333333333,
+   "end": 9.555375
+  },
+  {
+   "scene": "mom",
+   "text": "Sid! Why is your room smoking?",
+   "speaker": "mom",
+   "start": 9.855374999999999,
+   "end": 11.595416666666665
+  },
+  {
+   "scene": "toast",
+   "text": "Nothing, Mom! Just making toast!",
+   "speaker": "sid",
+   "start": 11.895416666666666,
+   "end": 14.105416666666667
+  },
+  {
+   "scene": "bus",
+   "text": "I ran faster than the school bus.",
+   "speaker": "narrator",
+   "start": 14.405416666666666,
+   "end": 16.519291666666668
+  },
+  {
+   "scene": "car",
+   "text": "I lifted a car. One hand.",
+   "speaker": "narrator",
+   "start": 16.819291666666665,
+   "end": 18.76625
+  },
+  {
+   "scene": "hero",
+   "text": "Okay. I'm basically a superhero now.",
+   "speaker": "sid",
+   "start": 19.066249999999997,
+   "end": 21.66308333333333
+  },
+  {
+   "scene": "scream",
+   "text": "Then, near the clock tower, someone screamed.",
+   "speaker": "narrator",
+   "start": 21.96308333333333,
+   "end": 24.52608333333333
+  },
+  {
+   "scene": "help",
+   "text": "Help! Somebody please help!",
+   "speaker": "tara",
+   "start": 24.82608333333333,
+   "end": 26.38116666666666
+  },
+  {
+   "scene": "end",
+   "text": "A job for me. Part two, tomorrow.",
+   "speaker": "narrator",
+   "start": 26.681166666666662,
+   "end": 28.967249999999996
+  }
+ ]
+}

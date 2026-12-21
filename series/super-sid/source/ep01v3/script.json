@@ -1,0 +1,182 @@
+{
+ "title": "Super Sid 1 v3",
+ "cast": {
+  "narrator": "sid",
+  "sid": "sid",
+  "mom": "mom_home",
+  "tara": "tara"
+ },
+ "scenes": "/home/claude/shortd/series/super-sid/source/ep01/scenes.py",
+ "hook": [
+  "SUPER SID",
+  "PART 1"
+ ],
+ "end": {
+  "big": "PART 2",
+  "small": "TOMORROW!",
+  "follow": "Follow so you don't miss it"
+ },
+ "music": [
+  [
+   "bouncy",
+   3,
+   null,
+   "scream",
+   0.9
+  ],
+  [
+   "suspense",
+   13,
+   "scream",
+   null,
+   1.0
+  ]
+ ],
+ "amb": "town",
+ "out": "super-sid-p1-v3.mp4",
+ "sfx": [
+  [
+   "float",
+   0.0,
+   "chime",
+   0.18,
+   {
+    "base": 1568
+   }
+  ],
+  [
+   "ceiling",
+   0.0,
+   "boing",
+   0.2,
+   {}
+  ],
+  [
+   "laser",
+   0.7,
+   "rise",
+   0.2,
+   {
+    "dur": 0.8
+   }
+  ],
+  [
+   "laser",
+   1.0,
+   "thud",
+   0.3,
+   {}
+  ],
+  [
+   "bus",
+   0.0,
+   "whoosh",
+   0.18,
+   {}
+  ],
+  [
+   "car",
+   0.4,
+   "boing",
+   0.2,
+   {}
+  ],
+  [
+   "car",
+   0.9,
+   "chime",
+   0.2,
+   {}
+  ],
+  [
+   "scream",
+   0.0,
+   "drone",
+   0.15,
+   {
+    "dur": 3.0
+   }
+  ]
+ ],
+ "key": [
+  "sid",
+  "super",
+  "kite",
+  "lasers",
+  "floating"
+ ],
+ "lines": [
+  {
+   "scene": "float",
+   "speaker": "narrator",
+   "text": "I woke up... floating.",
+   "gap": 0.3
+  },
+  {
+   "scene": "ceiling",
+   "speaker": "sid",
+   "text": "Whoa! Whoa! Why am I touching the ceiling?",
+   "gap": 0.3
+  },
+  {
+   "scene": "laser",
+   "speaker": "narrator",
+   "text": "Then I sneezed. Lasers shot out of my eyes.",
+   "gap": 0.3
+  },
+  {
+   "scene": "poster",
+   "speaker": "sid",
+   "text": "Oops. Sorry, poster.",
+   "gap": 0.3
+  },
+  {
+   "scene": "mom",
+   "speaker": "mom",
+   "text": "Sid! Why is your room smoking?",
+   "gap": 0.3
+  },
+  {
+   "scene": "toast",
+   "speaker": "sid",
+   "text": "Nothing, Mom! Just making toast!",
+   "gap": 0.3
+  },
+  {
+   "scene": "bus",
+   "speaker": "narrator",
+   "text": "I ran faster than the school bus.",
+   "gap": 0.3
+  },
+  {
+   "scene": "car",
+   "speaker": "narrator",
+   "text": "I lifted a car. One hand.",
+   "gap": 0.3
+  },
+  {
+   "scene": "hero",
+   "speaker": "sid",
+   "text": "Okay. I'm basically a superhero now.",
+   "gap": 0.3
+  },
+  {
+   "scene": "scream",
+   "speaker": "narrator",
+   "text": "Then, near the clock tower, someone screamed.",
+   "gap": 0.3
+  },
+  {
+   "scene": "help",
+   "speaker": "tara",
+   "text": "Help! Somebody please help!",
+   "gap": 0.3
+  },
+  {
+   "scene": "end",
+   "speaker": "narrator",
+   "text": "A job for me. Part two, tomorrow.",
+   "gap": 0.3
+  }
+ ]
+}
