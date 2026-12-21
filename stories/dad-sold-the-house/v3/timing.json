@@ -1,0 +1,82 @@
+{
+ "total": 32.655874999999995,
+ "lines": [
+  {
+   "scene": "confront",
+   "text": "Dad, you sold our house? Without asking me?",
+   "speaker": "arjun",
+   "start": 0.25,
+   "end": 2.6606666666666667
+  },
+  {
+   "scene": "gate",
+   "text": "He came home from college to a SOLD sign.",
+   "speaker": "narrator",
+   "start": 2.9606666666666666,
+   "end": 5.080333333333334
+  },
+  {
+   "scene": "dadcold",
+   "text": "It was my house to sell. Go back to college.",
+   "speaker": "dad",
+   "start": 5.380333333333333,
+   "end": 8.326083333333333
+  },
+  {
+   "scene": "months",
+   "text": "Arjun was furious. Three months, not one call.",
+   "speaker": "narrator",
+   "start": 8.626083333333332,
+   "end": 11.109583333333331
+  },
+  {
+   "scene": "letter",
+   "text": "Then one night, a letter came from college.",
+   "speaker": "narrator",
+   "start": 11.409583333333332,
+   "end": 13.379083333333332
+  },
+  {
+   "scene": "paid",
+   "text": "Your fees for all four years are fully paid.",
+   "speaker": "narrator",
+   "start": 13.679083333333331,
+   "end": 15.944166666666664
+  },
+  {
+   "scene": "run",
+   "text": "He ran to his father's little shop. The light was on at midnight.",
+   "speaker": "narrator",
+   "start": 16.244166666666665,
+   "end": 19.695791666666665
+  },
+  {
+   "scene": "floor",
+   "text": "His father was asleep on the cold floor, under an old blanket.",
+   "speaker": "narrator",
+   "start": 19.995791666666666,
+   "end": 23.4
+  },
+  {
+   "scene": "tears",
+   "text": "Dad... you sold our home, for me?",
+   "speaker": "arjun",
+   "start": 23.7,
+   "end": 25.368666666666666
+  },
+  {
+   "scene": "smile",
+   "text": "A house is just walls, son. You are my home.",
+   "speaker": "dad",
+   "start": 25.668666666666667,
+   "end": 28.950083333333332
+  },
+  {
+   "scene": "end",
+   "text": "Was he wrong to hide it? Tell us in the comments.",
+   "speaker": "narrator",
+   "start": 29.250083333333333,
+   "end": 31.555875
+  }
+ ]
+}

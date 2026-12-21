@@ -1,0 +1,142 @@
+{
+ "title": "Dad Sold the House v3",
+ "cast": {
+  "narrator": {
+   "voice": "am_puck",
+   "speed": 1.0,
+   "pitch_semitones": 3
+  },
+  "arjun": {
+   "voice": "am_adam",
+   "speed": 1.02,
+   "pitch_semitones": 1
+  },
+  "dad": {
+   "voice": "am_michael",
+   "speed": 0.9,
+   "pitch_semitones": -2
+  }
+ },
+ "scenes": "/home/claude/shortd/stories/dad-sold-the-house/scenes.py",
+ "patch": [
+  "hd2d",
+  "shortkit"
+ ],
+ "hook": [
+  "HE SOLD",
+  "OUR HOUSE?!"
+ ],
+ "end": {
+  "big": "WAS HE WRONG?",
+  "small": "COMMENT BELOW!"
+ },
+ "music": [
+  [
+   "sad",
+   5,
+   null,
+   null,
+   0.85
+  ]
+ ],
+ "amb": "room",
+ "out": "dad-sold-the-house-v3.mp4",
+ "sfx": [
+  [
+   "paid",
+   0.0,
+   "chime",
+   0.15,
+   {}
+  ],
+  [
+   "floor",
+   0.2,
+   "drone",
+   0.1,
+   {
+    "dur": 3.0
+   }
+  ]
+ ],
+ "xf": [
+  "months",
+  "floor"
+ ],
+ "key": [
+  "sold",
+  "house",
+  "home",
+  "fees",
+  "paid",
+  "dad"
+ ],
+ "lines": [
+  {
+   "scene": "confront",
+   "speaker": "arjun",
+   "text": "Dad, you sold our house? Without asking me?",
+   "gap": 0.3
+  },
+  {
+   "scene": "gate",
+   "speaker": "narrator",
+   "text": "He came home from college to a SOLD sign.",
+   "gap": 0.3
+  },
+  {
+   "scene": "dadcold",
+   "speaker": "dad",
+   "text": "It was my house to sell. Go back to college.",
+   "gap": 0.3
+  },
+  {
+   "scene": "months",
+   "speaker": "narrator",
+   "text": "Arjun was furious. Three months, not one call.",
+   "gap": 0.3
+  },
+  {
+   "scene": "letter",
+   "speaker": "narrator",
+   "text": "Then one night, a letter came from college.",
+   "gap": 0.3
+  },
+  {
+   "scene": "paid",
+   "speaker": "narrator",
+   "text": "Your fees for all four years are fully paid.",
+   "gap": 0.3
+  },
+  {
+   "scene": "run",
+   "speaker": "narrator",
+   "text": "He ran to his father's little shop. The light was on at midnight.",
+   "gap": 0.3
+  },
+  {
+   "scene": "floor",
+   "speaker": "narrator",
+   "text": "His father was asleep on the cold floor, under an old blanket.",
+   "gap": 0.3
+  },
+  {
+   "scene": "tears",
+   "speaker": "arjun",
+   "text": "Dad... you sold our home, for me?",
+   "gap": 0.3
+  },
+  {
+   "scene": "smile",
+   "speaker": "dad",
+   "text": "A house is just walls, son. You are my home.",
+   "gap": 0.3
+  },
+  {
+   "scene": "end",
+   "speaker": "narrator",
+   "text": "Was he wrong to hide it? Tell us in the comments.",
+   "gap": 0.3
+  }
+ ]
+}
