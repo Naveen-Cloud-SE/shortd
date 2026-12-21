@@ -1,0 +1,75 @@
+{
+ "total": 25.845583333333334,
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "This well answers any question. Only once.",
+   "speaker": "narrator",
+   "start": 0.25,
+   "end": 3.014666666666667
+  },
+  {
+   "scene": "once",
+   "text": "One question. Your whole life.",
+   "speaker": "narrator",
+   "start": 3.3146666666666667,
+   "end": 5.119625
+  },
+  {
+   "scene": "ask",
+   "text": "Riya, what are you going to ask?",
+   "speaker": "arjun",
+   "start": 5.419625,
+   "end": 6.963666666666667
+  },
+  {
+   "scene": "important",
+   "text": "Something important. What about you?",
+   "speaker": "riya",
+   "start": 7.2636666666666665,
+   "end": 9.333
+  },
+  {
+   "scene": "shout",
+   "text": "Will I pass my maths test?",
+   "speaker": "arjun",
+   "start": 9.633,
+   "end": 11.298124999999999
+  },
+  {
+   "scene": "answer",
+   "text": "Only if you study, Arjun.",
+   "speaker": "well",
+   "start": 11.598125,
+   "end": 13.909166666666666
+  },
+  {
+   "scene": "wasted",
+   "text": "You wasted your only question on that?",
+   "speaker": "riya",
+   "start": 14.209166666666667,
+   "end": 16.128958333333333
+  },
+  {
+   "scene": "again",
+   "text": "Then the well spoke again. Nobody had asked.",
+   "speaker": "narrator",
+   "start": 16.428958333333334,
+   "end": 19.04525
+  },
+  {
+   "scene": "notheh",
+   "text": "The headmaster is not the headmaster.",
+   "speaker": "well",
+   "start": 19.34525,
+   "end": 22.29083333333333
+  },
+  {
+   "scene": "end",
+   "text": "What does it mean? Part two, tomorrow.",
+   "speaker": "narrator",
+   "start": 22.590833333333332,
+   "end": 24.745583333333332
+  }
+ ]
+}

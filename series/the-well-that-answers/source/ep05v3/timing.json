@@ -1,0 +1,89 @@
+{
+ "total": 35.68183333333333,
+ "lines": [
+  {
+   "scene": "undo",
+   "text": "Nobody can undo the swap. Unless someone gives up a question.",
+   "speaker": "fake",
+   "start": 0.25,
+   "end": 4.432375
+  },
+  {
+   "scene": "used",
+   "text": "I already used mine. On a maths test.",
+   "speaker": "arjun",
+   "start": 4.732375,
+   "end": 6.9087916666666676
+  },
+  {
+   "scene": "still",
+   "text": "But the whole village still had theirs.",
+   "speaker": "narrator",
+   "start": 7.2087916666666665,
+   "end": 9.494458333333334
+  },
+  {
+   "scene": "truth",
+   "text": "Riya ran through the village, telling everyone.",
+   "speaker": "narrator",
+   "start": 9.794458333333333,
+   "end": 12.418708333333333
+  },
+  {
+   "scene": "gift",
+   "text": "One by one, they gave their question as a gift.",
+   "speaker": "narrator",
+   "start": 12.718708333333332,
+   "end": 15.526083333333332
+  },
+  {
+   "scene": "back",
+   "text": "We don't need answers. We need our headmaster back!",
+   "speaker": "riya",
+   "start": 15.826083333333331,
+   "end": 18.52658333333333
+  },
+  {
+   "scene": "undid",
+   "text": "The well glowed brighter, and the swap undid itself.",
+   "speaker": "narrator",
+   "start": 18.826583333333332,
+   "end": 21.690125
+  },
+  {
+   "scene": "home",
+   "text": "Riya. Arjun. Thank you. It's good to be home.",
+   "speaker": "headmaster",
+   "start": 21.990125,
+   "end": 25.238875
+  },
+  {
+   "scene": "quiet",
+   "text": "And the well? Just a well now.",
+   "speaker": "narrator",
+   "start": 25.538874999999997,
+   "end": 27.358499999999996
+  },
+  {
+   "scene": "maths",
+   "text": "So... will I pass my maths test?",
+   "speaker": "arjun",
+   "start": 27.658499999999997,
+   "end": 29.48483333333333
+  },
+  {
+   "scene": "study",
+   "text": "Only if you study, Arjun.",
+   "speaker": "headmaster",
+   "start": 29.78483333333333,
+   "end": 31.973999999999997
+  },
+  {
+   "scene": "end",
+   "text": "What would you ask the well? Comment below!",
+   "speaker": "narrator",
+   "start": 32.274,
+   "end": 34.581833333333336
+  }
+ ]
+}

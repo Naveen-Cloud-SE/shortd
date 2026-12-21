@@ -1,0 +1,313 @@
+{
+ "title": "The Well That Answers 2 v3",
+ "kit": "wellkit",
+ "cast": {
+  "narrator": "sid",
+  "riya": "riya",
+  "arjun": "arjun",
+  "headmaster": "headmaster",
+  "fake": "headmaster",
+  "well": "well"
+ },
+ "kinds": {
+  "fake": "headmaster"
+ },
+ "hook": [
+  "THE WELL THAT ANSWERS",
+  "PART 2"
+ ],
+ "music": [
+  [
+   "suspense",
+   13,
+   null,
+   null,
+   1.0
+  ]
+ ],
+ "amb": "town",
+ "end_art": [
+  "riya",
+  "arjun"
+ ],
+ "out": "the-well-p2-v3.mp4",
+ "key": [
+  "well",
+  "question",
+  "headmaster",
+  "left",
+  "riya"
+ ],
+ "lines": [
+  {
+   "scene": "left",
+   "speaker": "narrator",
+   "text": "But he wrote with his LEFT hand. The real headmaster was right-handed.",
+   "shot": {
+    "set": "school",
+    "set_args": {
+     "board": "HONESTY"
+    },
+    "cam": [
+     1.15,
+     1.25,
+     540,
+     1100
+    ],
+    "actors": [
+     [
+      "headmaster",
+      540,
+      1550,
+      0.75,
+      {
+       "emotion": "neutral",
+       "arm_l": 1.2
+      }
+     ]
+    ],
+    "fx": [
+     [
+      "leftq",
+      {
+       "x": 380,
+       "y": 860
+      }
+     ]
+    ]
+   },
+   "gap": 0.3
+  },
+  {
+   "scene": "watch",
+   "speaker": "narrator",
+   "text": "He looks the same. But he isn't.",
+   "shot": {
+    "set": "school",
+    "cam": [
+     1.05,
+     1.05,
+     540,
+     1150
+    ],
+    "actors": [
+     [
+      "headmaster",
+      540,
+      1500,
+      0.62,
+      {
+       "emotion": "smile"
+      }
+     ],
+     [
+      "riya",
+      260,
+      1880,
+      0.7,
+      {
+       "emotion": "neutral",
+       "look": 1
+      }
+     ],
+     [
+      "arjun",
+      820,
+      1885,
+      0.7,
+      {
+       "emotion": "neutral",
+       "look": -1
+      }
+     ]
+    ]
+   },
+   "gap": 0.3
+  },
+  {
+   "scene": "same",
+   "speaker": "narrator",
+   "text": "Same glasses. Same grey coat.",
+   "shot": {
+    "set": "school",
+    "cam": [
+     1.4,
+     1.6,
+     540,
+     900
+    ],
+    "actors": [
+     [
+      "headmaster",
+      540,
+      1500,
+      0.62,
+      {
+       "emotion": "smile"
+      }
+     ]
+    ]
+   },
+   "gap": 0.3
+  },
+  {
+   "scene": "honesty",
+   "speaker": "headmaster",
+   "text": "Good morning, children. Today, we learn about honesty.",
+   "shot": {
+    "set": "school",
+    "cam": [
+     1.0,
+     1.0,
+     540,
+     1100
+    ],
+    "actors": [
+     [
+      "headmaster",
+      540,
+      1550,
+      0.75,
+      {
+       "emotion": "smile",
+       "arm_l": 1.2
+      }
+     ]
+    ],
+    "fx": [
+     [
+      "chalk",
+      {
+       "s": "HONESTY",
+       "x": 540,
+       "y": 640
+      }
+     ]
+    ]
+   },
+   "gap": 0.3
+  },
+  {
+   "scene": "talks",
+   "speaker": "arjun",
+   "text": "He even talks the same.",
+   "shot": {
+    "set": "school",
+    "cam": [
+     1.25,
+     1.25,
+     540,
+     1000
+    ],
+    "cu": [
+     "arjun",
+     {
+      "emotion": "neutral",
+      "look": 0.4
+     }
+    ]
+   },
+   "gap": 0.3
+  },
+  {
+   "scene": "photos",
+   "speaker": "riya",
+   "text": "Arjun, look! In every old photo, he writes with his right hand!",
+   "shot": {
+    "set": "photos",
+    "cam": [
+     1.0,
+     1.08,
+     540,
+     900
+    ],
+    "sfx": [
+     [
+      0.3,
+      "chime",
+      0.12,
+      {
+       "base": 1318.5
+      }
+     ]
+    ]
+   },
+   "gap": 0.3
+  },
+  {
+   "scene": "smile",
+   "speaker": "narrator",
+   "text": "Then he looked straight at Riya, and smiled a little too wide.",
+   "shot": {
+    "set": "school",
+    "set_args": {
+     "board": "HONESTY"
+    },
+    "cam": [
+     1.25,
+     1.25,
+     540,
+     1000
+    ],
+    "cu": [
+     "headmaster",
+     {
+      "emotion": "smile",
+      "look": 0
+     }
+    ],
+    "sfx": [
+     [
+      0.3,
+      "drone",
+      0.18,
+      {
+       "dur": 3.5
+      }
+     ]
+    ]
+   },
+   "gap": 0.3
+  },
+  {
+   "scene": "see",
+   "speaker": "fake",
+   "text": "Riya. Please see me after class.",
+   "shot": {
+    "set": "school",
+    "cam": [
+     1.25,
+     1.25,
+     540,
+     1000
+    ],
+    "cu": [
+     "headmaster",
+     {
+      "emotion": "neutral",
+      "look": -0.3
+     }
+    ]
+   },
+   "gap": 0.3
+  },
+  {
+   "scene": "end",
+   "speaker": "narrator",
+   "text": "Should she meet him alone? Comment below.",
+   "shot": {
+    "set": "school",
+    "set_args": {
+     "board": "HONESTY"
+    },
+    "end": {
+     "q": "SHOULD RIYA GO?",
+     "big": "PART 3",
+     "small": "TOMORROW!",
+     "follow": "Follow so you don't miss it"
+    }
+   },
+   "gap": 0.3
+  }
+ ]
+}
