@@ -1,0 +1,75 @@
+{
+ "total": 29.767666666666667,
+ "lines": [
+  {
+   "scene": "no",
+   "text": "No! Anything but the light!",
+   "speaker": "stranger",
+   "start": 0.25,
+   "end": 2.2320833333333336
+  },
+  {
+   "scene": "light",
+   "text": "Stark! A shadow can't live without darkness!",
+   "speaker": "meera",
+   "start": 2.5320833333333335,
+   "end": 4.88025
+  },
+  {
+   "scene": "lot",
+   "text": "Then we need light. A lot of it!",
+   "speaker": "stark",
+   "start": 5.18025,
+   "end": 6.728208333333333
+  },
+  {
+   "scene": "torches",
+   "text": "So the whole town brought torches, lamps and phone lights.",
+   "speaker": "narrator",
+   "start": 7.028208333333334,
+   "end": 10.378041666666666
+  },
+  {
+   "scene": "lit",
+   "text": "There was nowhere left to hide.",
+   "speaker": "narrator",
+   "start": 10.678041666666667,
+   "end": 12.4725
+  },
+  {
+   "scene": "shrink",
+   "text": "He shrank, and shrank, until he was just a shadow again.",
+   "speaker": "narrator",
+   "start": 12.7725,
+   "end": 15.864625
+  },
+  {
+   "scene": "home",
+   "text": "And he slid home, to the old man who lost him fifty years ago.",
+   "speaker": "narrator",
+   "start": 16.164625,
+   "end": 19.830333333333336
+  },
+  {
+   "scene": "friend",
+   "text": "Welcome home, old friend.",
+   "speaker": "oldman",
+   "start": 20.130333333333333,
+   "end": 22.169666666666664
+  },
+  {
+   "scene": "gold",
+   "text": "The gold went back. And now, everyone says good morning to their shadow.",
+   "speaker": "narrator",
+   "start": 22.519666666666666,
+   "end": 26.310333333333332
+  },
+  {
+   "scene": "end",
+   "text": "Will you say hi to yours today?",
+   "speaker": "narrator",
+   "start": 26.610333333333333,
+   "end": 28.617666666666665
+  }
+ ]
+}

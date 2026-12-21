@@ -1,0 +1,16 @@
+{
+ "title": "Shadow Strike 5 v3",
+ "cast": {"narrator": "sid", "meera": "meera", "stark": "stark", "mayor": "mayor", "stranger": "stranger", "oldman": "oldman"},
+ "lines": [
+  {"scene": "no", "speaker": "stranger", "text": "No! Anything but the light!", "gap": 0.3},
+  {"scene": "light", "speaker": "meera", "text": "Stark! A shadow can't live without darkness!", "gap": 0.3},
+  {"scene": "lot", "speaker": "stark", "text": "Then we need light. A lot of it!", "gap": 0.3},
+  {"scene": "torches", "speaker": "narrator", "text": "So the whole town brought torches, lamps and phone lights.", "gap": 0.3},
+  {"scene": "lit", "speaker": "narrator", "text": "There was nowhere left to hide.", "gap": 0.3},
+  {"scene": "shrink", "speaker": "narrator", "text": "He shrank, and shrank, until he was just a shadow again.", "gap": 0.3},
+  {"scene": "home", "speaker": "narrator", "text": "And he slid home, to the old man who lost him fifty years ago.", "gap": 0.3},
+  {"scene": "friend", "speaker": "oldman", "text": "Welcome home, old friend.", "gap": 0.35},
+  {"scene": "gold", "speaker": "narrator", "text": "The gold went back. And now, everyone says good morning to their shadow.", "gap": 0.3},
+  {"scene": "end", "speaker": "narrator", "text": "Will you say hi to yours today?", "gap": 0.35}
+ ]
+}
