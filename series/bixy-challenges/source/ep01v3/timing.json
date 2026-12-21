@@ -1,0 +1,89 @@
+{
+ "total": 27.478458333333336,
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Only one in a hundred people can find the odd one out. Five seconds!",
+   "speaker": "bixy",
+   "start": 0.25,
+   "end": 4.243416666666667
+  },
+  {
+   "scene": "c1",
+   "text": "Five. Four. Three. Two. One.",
+   "speaker": "bixy",
+   "start": 4.343416666666666,
+   "end": 5.8425416666666665
+  },
+  {
+   "scene": "r1",
+   "text": "There it is! Its antenna light is blue.",
+   "speaker": "bixy",
+   "start": 6.042541666666667,
+   "end": 8.119416666666666
+  },
+  {
+   "scene": "easy",
+   "text": "Too easy! Give me a harder one!",
+   "speaker": "sid",
+   "start": 8.419416666666667,
+   "end": 10.351416666666667
+  },
+  {
+   "scene": "l2",
+   "text": "Level two. Three seconds!",
+   "speaker": "bixy",
+   "start": 10.651416666666666,
+   "end": 12.183833333333332
+  },
+  {
+   "scene": "c2",
+   "text": "Three. Two. One.",
+   "speaker": "bixy",
+   "start": 12.283833333333334,
+   "end": 13.251833333333334
+  },
+  {
+   "scene": "r2",
+   "text": "Got it? Its smile is upside down!",
+   "speaker": "bixy",
+   "start": 13.451833333333333,
+   "end": 15.395541666666666
+  },
+  {
+   "scene": "tough",
+   "text": "Okay, that one was tough.",
+   "speaker": "sid",
+   "start": 15.695541666666667,
+   "end": 17.298625
+  },
+  {
+   "scene": "l3",
+   "text": "Final level. Only a genius can find this one.",
+   "speaker": "bixy",
+   "start": 17.598625000000002,
+   "end": 20.2845
+  },
+  {
+   "scene": "c3",
+   "text": "Three. Two. One.",
+   "speaker": "bixy",
+   "start": 20.384500000000003,
+   "end": 21.352500000000003
+  },
+  {
+   "scene": "comment",
+   "text": "Found it? Comment the row and the column!",
+   "speaker": "bixy",
+   "start": 21.652500000000003,
+   "end": 23.661958333333338
+  },
+  {
+   "scene": "sub",
+   "text": "And subscribe, so you never miss a challenge!",
+   "speaker": "sid",
+   "start": 23.961958333333335,
+   "end": 26.378458333333334
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "title": "Only 1% can find the odd one out 👀 #shorts",
+ "cast": {
+  "sid": "sid",
+  "bixy": "bixy"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "speaker": "bixy",
+   "text": "Only one in a hundred people can find the odd one out. Five seconds!",
+   "gap": 0.1
+  },
+  {
+   "scene": "c1",
+   "speaker": "bixy",
+   "text": "Five. Four. Three. Two. One.",
+   "gap": 0.2
+  },
+  {
+   "scene": "r1",
+   "speaker": "bixy",
+   "text": "There it is! Its antenna light is blue.",
+   "gap": 0.3
+  },
+  {
+   "scene": "easy",
+   "speaker": "sid",
+   "text": "Too easy! Give me a harder one!",
+   "gap": 0.3
+  },
+  {
+   "scene": "l2",
+   "speaker": "bixy",
+   "text": "Level two. Three seconds!",
+   "gap": 0.1
+  },
+  {
+   "scene": "c2",
+   "speaker": "bixy",
+   "text": "Three. Two. One.",
+   "gap": 0.2
+  },
+  {
+   "scene": "r2",
+   "speaker": "bixy",
+   "text": "Got it? Its smile is upside down!",
+   "gap": 0.3
+  },
+  {
+   "scene": "tough",
+   "speaker": "sid",
+   "text": "Okay, that one was tough.",
+   "gap": 0.3
+  },
+  {
+   "scene": "l3",
+   "speaker": "bixy",
+   "text": "Final level. Only a genius can find this one.",
+   "gap": 0.1
+  },
+  {
+   "scene": "c3",
+   "speaker": "bixy",
+   "text": "Three. Two. One.",
+   "gap": 0.3
+  },
+  {
+   "scene": "comment",
+   "speaker": "bixy",
+   "text": "Found it? Comment the row and the column!",
+   "gap": 0.3
+  },
+  {
+   "scene": "sub",
+   "speaker": "sid",
+   "text": "And subscribe, so you never miss a challenge!",
+   "gap": 0.3
+  }
+ ],
+ "scenes": "/home/claude/shortd/series/bixy-challenges/source/ep01/scenes.py",
+ "hook": [
+  "ODD ONE OUT",
+  "CHALLENGE #1"
+ ],
+ "end": {
+  "big": "WHAT NEXT?",
+  "small": "COMMENT BELOW!"
+ },
+ "music": [
+  [
+   "bouncy",
+   3,
+   null,
+   null,
+   0.85
+  ]
+ ],
+ "amb": "room",
+ "out": "bixy-p1-v3.mp4",
+ "sfx": [
+  [
+   "hook",
+   0.0,
+   "boing",
+   0.15,
+   {}
+  ],
+  [
+   "r1",
+   0.1,
+   "chime",
+   0.22,
+   {
+    "base": 1568
+   }
+  ],
+  [
+   "r2",
+   0.1,
+   "chime",
+   0.22,
+   {
+    "base": 1568
+   }
+  ],
+  [
+   "l3",
+   0.0,
+   "drone",
+   0.15,
+   {
+    "dur": 3.0
+   }
+  ],
+  [
+   "sub",
+   0.9,
+   "boing",
+   0.2,
+   {}
+  ],
+  [
+   "sub",
+   1.3,
+   "chime",
+   0.2,
+   {}
+  ]
+ ],
+ "xf": [],
+ "key": [
+  "bixy",
+  "sid"
+ ]
+}
