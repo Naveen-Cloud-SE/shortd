@@ -1,0 +1,187 @@
+{
+ "title": "Super Sid 2 v3",
+ "cast": {
+  "narrator": "sid",
+  "sid": "sid",
+  "mom": "mom_home",
+  "tara": "tara"
+ },
+ "scenes": "/home/claude/shortd/series/super-sid/source/ep02/scenes.py",
+ "hook": [
+  "SUPER SID",
+  "PART 2"
+ ],
+ "end": {
+  "big": "THE END",
+  "small": "COMMENT BELOW!"
+ },
+ "music": [
+  [
+   "magic",
+   7,
+   null,
+   "wake",
+   0.9
+  ],
+  [
+   "bouncy",
+   3,
+   "wake",
+   null,
+   0.9
+  ]
+ ],
+ "amb": "town",
+ "out": "super-sid-p2-v3.mp4",
+ "sfx": [
+  [
+   "pose",
+   0.1,
+   "chime",
+   0.18,
+   {
+    "base": 1568
+   }
+  ],
+  [
+   "fly",
+   0.0,
+   "whoosh",
+   0.22,
+   {
+    "dur": 2.0
+   }
+  ],
+  [
+   "fly",
+   0.3,
+   "rise",
+   0.15,
+   {}
+  ],
+  [
+   "flip",
+   0.4,
+   "boing",
+   0.2,
+   {}
+  ],
+  [
+   "flip",
+   1.2,
+   "chime",
+   0.22,
+   {}
+  ],
+  [
+   "cheer",
+   0.0,
+   "chime",
+   0.2,
+   {
+    "base": 1046.5
+   }
+  ],
+  [
+   "wake",
+   0.3,
+   "thud",
+   0.5,
+   {}
+  ],
+  [
+   "sleep",
+   1.0,
+   "boing",
+   0.08,
+   {}
+  ]
+ ],
+ "key": [
+  "sid",
+  "super",
+  "kite",
+  "lasers",
+  "floating"
+ ],
+ "lines": [
+  {
+   "scene": "kite",
+   "speaker": "narrator",
+   "text": "Her kite was stuck on the clock tower!",
+   "gap": 0.3
+  },
+  {
+   "scene": "cry",
+   "speaker": "tara",
+   "text": "My kite! It's gone forever!",
+   "gap": 0.3
+  },
+  {
+   "scene": "pose",
+   "speaker": "sid",
+   "text": "Don't worry. I've got this.",
+   "gap": 0.3
+  },
+  {
+   "scene": "fly",
+   "speaker": "narrator",
+   "text": "I flew past the birds, past the clouds...",
+   "gap": 0.3
+  },
+  {
+   "scene": "flip",
+   "speaker": "narrator",
+   "text": "grabbed the kite, and did a super flip.",
+   "gap": 0.3
+  },
+  {
+   "scene": "who",
+   "speaker": "tara",
+   "text": "Wow! Mister, who are you?",
+   "gap": 0.3
+  },
+  {
+   "scene": "super",
+   "speaker": "sid",
+   "text": "Just call me... Super Sid.",
+   "gap": 0.3
+  },
+  {
+   "scene": "cheer",
+   "speaker": "narrator",
+   "text": "The whole town cheered. I was famous!",
+   "gap": 0.3
+  },
+  {
+   "scene": "wake",
+   "speaker": "mom",
+   "text": "Sid! Wake up! It's ten o'clock!",
+   "gap": 0.3
+  },
+  {
+   "scene": "what",
+   "speaker": "sid",
+   "text": "Wait... what?",
+   "gap": 0.3
+  },
+  {
+   "scene": "nopower",
+   "speaker": "narrator",
+   "text": "No powers. No cape. Just my blanket.",
+   "gap": 0.3
+  },
+  {
+   "scene": "sleep",
+   "speaker": "sid",
+   "text": "Five more minutes. I have a city to save.",
+   "gap": 0.3
+  },
+  {
+   "scene": "end",
+   "speaker": "narrator",
+   "text": "Ever had a dream like this? Comment below!",
+   "gap": 0.3
+  }
+ ]
+}

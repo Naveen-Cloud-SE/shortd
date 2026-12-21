@@ -1,0 +1,96 @@
+{
+ "total": 31.107791666666667,
+ "lines": [
+  {
+   "scene": "kite",
+   "text": "Her kite was stuck on the clock tower!",
+   "speaker": "narrator",
+   "start": 0.25,
+   "end": 2.5610833333333334
+  },
+  {
+   "scene": "cry",
+   "text": "My kite! It's gone forever!",
+   "speaker": "tara",
+   "start": 2.861083333333333,
+   "end": 4.515916666666667
+  },
+  {
+   "scene": "pose",
+   "text": "Don't worry. I've got this.",
+   "speaker": "sid",
+   "start": 4.815916666666666,
+   "end": 6.540375
+  },
+  {
+   "scene": "fly",
+   "text": "I flew past the birds, past the clouds...",
+   "speaker": "narrator",
+   "start": 6.840375,
+   "end": 9.257541666666667
+  },
+  {
+   "scene": "flip",
+   "text": "grabbed the kite, and did a super flip.",
+   "speaker": "narrator",
+   "start": 9.557541666666665,
+   "end": 11.784624999999998
+  },
+  {
+   "scene": "who",
+   "text": "Wow! Mister, who are you?",
+   "speaker": "tara",
+   "start": 12.084624999999999,
+   "end": 13.62225
+  },
+  {
+   "scene": "super",
+   "text": "Just call me... Super Sid.",
+   "speaker": "sid",
+   "start": 13.922249999999998,
+   "end": 15.739041666666665
+  },
+  {
+   "scene": "cheer",
+   "text": "The whole town cheered. I was famous!",
+   "speaker": "narrator",
+   "start": 16.039041666666666,
+   "end": 18.303208333333334
+  },
+  {
+   "scene": "wake",
+   "text": "Sid! Wake up! It's ten o'clock!",
+   "speaker": "mom",
+   "start": 18.60320833333333,
+   "end": 20.385416666666664
+  },
+  {
+   "scene": "what",
+   "text": "Wait... what?",
+   "speaker": "sid",
+   "start": 20.685416666666665,
+   "end": 21.734125
+  },
+  {
+   "scene": "nopower",
+   "text": "No powers. No cape. Just my blanket.",
+   "speaker": "narrator",
+   "start": 22.034125,
+   "end": 24.536375
+  },
+  {
+   "scene": "sleep",
+   "text": "Five more minutes. I have a city to save.",
+   "speaker": "sid",
+   "start": 24.836375,
+   "end": 27.111875
+  },
+  {
+   "scene": "end",
+   "text": "Ever had a dream like this? Comment below!",
+   "speaker": "narrator",
+   "start": 27.411875000000002,
+   "end": 30.00779166666667
+  }
+ ]
+}
