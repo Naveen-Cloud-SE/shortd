@@ -22,7 +22,7 @@ def sid_cu(c, p, t, emo="neutral", talk=True, look=0.3, **kw):
 
 def thought(c, x, y, r, t, k, draw):
     """Thought bubble with a mini version of the prop inside."""
-    if k <= 0: return
+    if k <= 0.02: return
     c.save(); c.translate(x, y); c.scale(k, k)
     for i, (dx, dy, rr) in enumerate(((-r * 0.9, r * 1.25, 18), (-r * 0.65, r * 1.0, 28))):
         c.set_source_rgba(1, 1, 1, 0.95); c.arc(dx, dy, rr, 0, 7); c.fill()
