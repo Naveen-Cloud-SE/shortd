@@ -1,0 +1,61 @@
+{
+ "total": 26.574875000000002,
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "What is this tiny pocket in my jeans even for?",
+   "speaker": "sid",
+   "start": 0.25,
+   "end": 3.2515833333333335
+  },
+  {
+   "scene": "popin",
+   "text": "Sid, that pocket is about one hundred and fifty years old!",
+   "speaker": "bixy",
+   "start": 3.5515833333333333,
+   "end": 6.7214583333333335
+  },
+  {
+   "scene": "what",
+   "text": "What? Seriously?",
+   "speaker": "sid",
+   "start": 7.021458333333333,
+   "end": 8.371
+  },
+  {
+   "scene": "old",
+   "text": "Jeans had this pocket way back in the eighteen hundreds.",
+   "speaker": "bixy",
+   "start": 8.671,
+   "end": 11.434625
+  },
+  {
+   "scene": "watch",
+   "text": "Back then, people didn't wear wristwatches. They carried pocket watches.",
+   "speaker": "bixy",
+   "start": 11.734625,
+   "end": 15.5095
+  },
+  {
+   "scene": "inside",
+   "text": "So this little pocket kept the watch safe. It's called the watch pocket!",
+   "speaker": "bixy",
+   "start": 15.8095,
+   "end": 19.401875
+  },
+  {
+   "scene": "wow",
+   "text": "So my coin pocket is actually a watch pocket!",
+   "speaker": "sid",
+   "start": 19.701875,
+   "end": 22.466083333333334
+  },
+  {
+   "scene": "end",
+   "text": "What do you keep in your tiny pocket? Comment below!",
+   "speaker": "bixy",
+   "start": 22.766083333333334,
+   "end": 25.474875
+  }
+ ]
+}

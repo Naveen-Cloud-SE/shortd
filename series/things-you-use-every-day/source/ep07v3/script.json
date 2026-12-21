@@ -1,0 +1,100 @@
+{
+ "title": "This tiny jeans pocket isn't for coins 👖 #shorts",
+ "prop": "jeans",
+ "cast": {
+  "sid": "sid",
+  "bixy": "bixy"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "speaker": "sid",
+   "text": "What is this tiny pocket in my jeans even for?",
+   "shot": "hook",
+   "variant": "icon",
+   "gap": 0.3
+  },
+  {
+   "scene": "popin",
+   "speaker": "bixy",
+   "text": "Sid, that pocket is about one hundred and fifty years old!",
+   "shot": "popin",
+   "gap": 0.3
+  },
+  {
+   "scene": "what",
+   "speaker": "sid",
+   "text": "What? Seriously?",
+   "shot": "sid",
+   "emo": "shock",
+   "gap": 0.3
+  },
+  {
+   "scene": "old",
+   "speaker": "bixy",
+   "text": "Jeans had this pocket way back in the eighteen hundreds.",
+   "shot": "holo",
+   "variant": "pocket",
+   "gap": 0.3
+  },
+  {
+   "scene": "watch",
+   "speaker": "bixy",
+   "text": "Back then, people didn't wear wristwatches. They carried pocket watches.",
+   "shot": "holo",
+   "variant": "watch",
+   "gap": 0.3
+  },
+  {
+   "scene": "inside",
+   "speaker": "bixy",
+   "text": "So this little pocket kept the watch safe. It's called the watch pocket!",
+   "shot": "holo",
+   "variant": "inside",
+   "thumb": true,
+   "gap": 0.3
+  },
+  {
+   "scene": "wow",
+   "speaker": "sid",
+   "text": "So my coin pocket is actually a watch pocket!",
+   "shot": "sid",
+   "emo": "smile",
+   "gap": 0.3
+  },
+  {
+   "scene": "end",
+   "speaker": "bixy",
+   "text": "What do you keep in your tiny pocket? Comment below!",
+   "shot": "end",
+   "q": "WHAT'S IN YOUR TINY POCKET?",
+   "gap": 0.3
+  }
+ ],
+ "scenes": "/home/claude/tools/everyday_ep.py",
+ "hook": [
+  "THINGS YOU USE",
+  "EVERY DAY #7"
+ ],
+ "end": {
+  "big": "WHAT NEXT?",
+  "small": "COMMENT BELOW!"
+ },
+ "music": [
+  [
+   "bouncy",
+   3,
+   null,
+   null,
+   0.85
+  ]
+ ],
+ "amb": "room",
+ "out": "everyday-p7-v3.mp4",
+ "sfx": [],
+ "xf": [],
+ "key": [
+  "bixy",
+  "sid"
+ ]
+}
