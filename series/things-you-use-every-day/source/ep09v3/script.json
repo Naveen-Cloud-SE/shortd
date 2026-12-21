@@ -1,0 +1,100 @@
+{
+ "title": "Why does your charger cable have a lump? 🔌 #shorts",
+ "prop": "ferrite",
+ "cast": {
+  "sid": "sid",
+  "bixy": "bixy"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "speaker": "sid",
+   "text": "Why does my laptop charger have this weird lump on the cable?",
+   "shot": "hook",
+   "variant": "icon",
+   "gap": 0.3
+  },
+  {
+   "scene": "popin",
+   "speaker": "bixy",
+   "text": "That lump is a noise blocker, Sid!",
+   "shot": "popin",
+   "gap": 0.3
+  },
+  {
+   "scene": "noise",
+   "speaker": "sid",
+   "text": "Noise? But I don't hear anything.",
+   "shot": "sid",
+   "emo": "neutral",
+   "gap": 0.3
+  },
+  {
+   "scene": "antenna",
+   "speaker": "bixy",
+   "text": "Not sound. Electrical noise! Cables can act like tiny antennas.",
+   "shot": "holo",
+   "variant": "noise",
+   "gap": 0.3
+  },
+  {
+   "scene": "send",
+   "speaker": "bixy",
+   "text": "They can send out or pick up interference.",
+   "shot": "holo",
+   "variant": "noise",
+   "gap": 0.3
+  },
+  {
+   "scene": "bead",
+   "speaker": "bixy",
+   "text": "Inside the lump is ferrite, a magnetic material that blocks that noise.",
+   "shot": "holo",
+   "variant": "bead",
+   "thumb": true,
+   "gap": 0.3
+  },
+  {
+   "scene": "wow",
+   "speaker": "sid",
+   "text": "So the lump keeps my gadgets from messing with each other!",
+   "shot": "sid",
+   "emo": "smile",
+   "gap": 0.3
+  },
+  {
+   "scene": "end",
+   "speaker": "bixy",
+   "text": "Which everyday thing confuses you? Comment below!",
+   "shot": "end",
+   "q": "WHAT CONFUSES YOU?",
+   "gap": 0.3
+  }
+ ],
+ "scenes": "/home/claude/tools/everyday_ep.py",
+ "hook": [
+  "THINGS YOU USE",
+  "EVERY DAY #9"
+ ],
+ "end": {
+  "big": "WHAT NEXT?",
+  "small": "COMMENT BELOW!"
+ },
+ "music": [
+  [
+   "bouncy",
+   3,
+   null,
+   null,
+   0.85
+  ]
+ ],
+ "amb": "room",
+ "out": "everyday-p9-v3.mp4",
+ "sfx": [],
+ "xf": [],
+ "key": [
+  "bixy",
+  "sid"
+ ]
+}
