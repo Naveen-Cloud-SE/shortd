@@ -1,0 +1,73 @@
+{
+ "title": "Shadow Strike 4 v3",
+ "cast": {
+  "narrator": "sid",
+  "meera": "meera",
+  "stark": "stark",
+  "mayor": "mayor",
+  "stranger": "stranger",
+  "oldman": "oldman"
+ },
+ "lines": [
+  {
+   "scene": "dark",
+   "speaker": "narrator",
+   "text": "The alley was so dark, it seemed to swallow the light.",
+   "gap": 0.35
+  },
+  {
+   "scene": "close",
+   "speaker": "meera",
+   "text": "Stark, stay close. Something's not right.",
+   "gap": 0.35
+  },
+  {
+   "scene": "waiting",
+   "speaker": "narrator",
+   "text": "At the end, the man was waiting, sitting on the stolen gold.",
+   "gap": 0.35
+  },
+  {
+   "scene": "found",
+   "speaker": "stranger",
+   "text": "You found me. Clever children.",
+   "gap": 0.35
+  },
+  {
+   "scene": "why",
+   "speaker": "stark",
+   "text": "Why don't you have a shadow?",
+   "gap": 0.35
+  },
+  {
+   "scene": "one",
+   "speaker": "stranger",
+   "text": "Because I am one. I left my person fifty years ago.",
+   "gap": 0.4
+  },
+  {
+   "scene": "learned",
+   "speaker": "narrator",
+   "text": "He was a shadow who had learned to look like a man.",
+   "gap": 0.35
+  },
+  {
+   "scene": "never",
+   "speaker": "stranger",
+   "text": "With this gold, I'll never be anyone's shadow again!",
+   "gap": 0.35
+  },
+  {
+   "scene": "out",
+   "speaker": "narrator",
+   "text": "Then every street lamp went out. And he vanished.",
+   "gap": 0.35
+  },
+  {
+   "scene": "end",
+   "speaker": "narrator",
+   "text": "Can a shadow be stopped? The final part, tomorrow.",
+   "gap": 0.35
+  }
+ ]
+}
