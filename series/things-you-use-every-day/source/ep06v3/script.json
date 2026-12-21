@@ -1,0 +1,100 @@
+{
+ "title": "Why do padlocks have this tiny hole? 🔒 #shorts",
+ "prop": "lock",
+ "cast": {
+  "sid": "sid",
+  "bixy": "bixy"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "speaker": "sid",
+   "text": "Why does my padlock have a tiny hole at the bottom?",
+   "shot": "hook",
+   "variant": "icon",
+   "gap": 0.3
+  },
+  {
+   "scene": "popin",
+   "speaker": "bixy",
+   "text": "That little hole keeps your lock working, Sid!",
+   "shot": "popin",
+   "gap": 0.3
+  },
+  {
+   "scene": "how",
+   "speaker": "sid",
+   "text": "Really? How does it do that?",
+   "shot": "sid",
+   "emo": "shock",
+   "gap": 0.3
+  },
+  {
+   "scene": "rain",
+   "speaker": "bixy",
+   "text": "When it rains, water can get inside the lock.",
+   "shot": "holo",
+   "variant": "lock",
+   "gap": 0.3
+  },
+  {
+   "scene": "drain",
+   "speaker": "bixy",
+   "text": "The tiny hole lets that water drain out.",
+   "shot": "holo",
+   "variant": "water",
+   "gap": 0.3
+  },
+  {
+   "scene": "rust",
+   "speaker": "bixy",
+   "text": "So the inside doesn't rust, and water can't freeze in there in winter.",
+   "shot": "holo",
+   "variant": "rust",
+   "thumb": true,
+   "gap": 0.3
+  },
+  {
+   "scene": "wow",
+   "speaker": "sid",
+   "text": "A tiny hole doing a big job!",
+   "shot": "sid",
+   "emo": "smile",
+   "gap": 0.3
+  },
+  {
+   "scene": "end",
+   "speaker": "bixy",
+   "text": "What should we explain next? Comment below!",
+   "shot": "end",
+   "q": "WHAT SHOULD BIXY EXPLAIN NEXT?",
+   "gap": 0.3
+  }
+ ],
+ "scenes": "/home/claude/tools/everyday_ep.py",
+ "hook": [
+  "THINGS YOU USE",
+  "EVERY DAY #6"
+ ],
+ "end": {
+  "big": "WHAT NEXT?",
+  "small": "COMMENT BELOW!"
+ },
+ "music": [
+  [
+   "bouncy",
+   3,
+   null,
+   null,
+   0.85
+  ]
+ ],
+ "amb": "room",
+ "out": "everyday-p6-v3.mp4",
+ "sfx": [],
+ "xf": [],
+ "key": [
+  "bixy",
+  "sid"
+ ]
+}
