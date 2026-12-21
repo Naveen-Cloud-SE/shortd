@@ -1,0 +1,68 @@
+{
+ "total": 31.58891666666667,
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Wait. Why does my pen cap have a tiny hole?",
+   "speaker": "sid",
+   "start": 0.25,
+   "end": 2.8686666666666665
+  },
+  {
+   "scene": "popin",
+   "text": "Hey there, Sid! Great question. That tiny hole is a lifesaver!",
+   "speaker": "bixy",
+   "start": 3.1686666666666663,
+   "end": 6.569374999999999
+  },
+  {
+   "scene": "doubt",
+   "text": "A lifesaver? It's just a pen cap!",
+   "speaker": "sid",
+   "start": 6.869375,
+   "end": 9.064958333333333
+  },
+  {
+   "scene": "chew",
+   "text": "People chew pen caps. And sometimes, they swallow them by accident.",
+   "speaker": "bixy",
+   "start": 9.364958333333334,
+   "end": 12.959
+  },
+  {
+   "scene": "air",
+   "text": "If a cap gets stuck in the airway, the hole lets a little air pass through.",
+   "speaker": "bixy",
+   "start": 13.259,
+   "end": 16.928375
+  },
+  {
+   "scene": "time",
+   "text": "That buys time until help arrives. It's still an emergency!",
+   "speaker": "bixy",
+   "start": 17.228375,
+   "end": 20.546
+  },
+  {
+   "scene": "rule",
+   "text": "That's why pen makers follow a safety standard for vented caps.",
+   "speaker": "bixy",
+   "start": 20.846,
+   "end": 24.406583333333334
+  },
+  {
+   "scene": "never",
+   "text": "Okay. I am never chewing a pen cap again.",
+   "speaker": "sid",
+   "start": 24.706583333333334,
+   "end": 27.201541666666667
+  },
+  {
+   "scene": "end",
+   "text": "Good choice! What should we explain next? Comment below!",
+   "speaker": "bixy",
+   "start": 27.501541666666668,
+   "end": 30.488916666666668
+  }
+ ]
+}

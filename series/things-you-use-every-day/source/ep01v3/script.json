@@ -1,0 +1,161 @@
+{
+ "title": "Why does a pen cap have a hole? | Things You Use Every Day #1",
+ "cast": {
+  "sid": "sid",
+  "bixy": "bixy"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "speaker": "sid",
+   "text": "Wait. Why does my pen cap have a tiny hole?",
+   "gap": 0.3
+  },
+  {
+   "scene": "popin",
+   "speaker": "bixy",
+   "text": "Hey there, Sid! Great question. That tiny hole is a lifesaver!",
+   "gap": 0.3
+  },
+  {
+   "scene": "doubt",
+   "speaker": "sid",
+   "text": "A lifesaver? It's just a pen cap!",
+   "gap": 0.3
+  },
+  {
+   "scene": "chew",
+   "speaker": "bixy",
+   "text": "People chew pen caps. And sometimes, they swallow them by accident.",
+   "gap": 0.3
+  },
+  {
+   "scene": "air",
+   "speaker": "bixy",
+   "text": "If a cap gets stuck in the airway, the hole lets a little air pass through.",
+   "gap": 0.3
+  },
+  {
+   "scene": "time",
+   "speaker": "bixy",
+   "text": "That buys time until help arrives. It's still an emergency!",
+   "gap": 0.3
+  },
+  {
+   "scene": "rule",
+   "speaker": "bixy",
+   "text": "That's why pen makers follow a safety standard for vented caps.",
+   "gap": 0.3
+  },
+  {
+   "scene": "never",
+   "speaker": "sid",
+   "text": "Okay. I am never chewing a pen cap again.",
+   "gap": 0.3
+  },
+  {
+   "scene": "end",
+   "speaker": "bixy",
+   "text": "Good choice! What should we explain next? Comment below!",
+   "gap": 0.3
+  }
+ ],
+ "scenes": "/home/claude/shortd/series/things-you-use-every-day/source/ep01/scenes.py",
+ "hook": [
+  "THINGS YOU USE",
+  "EVERY DAY #1"
+ ],
+ "end": {
+  "big": "WHAT NEXT?",
+  "small": "COMMENT BELOW!"
+ },
+ "music": [
+  [
+   "bouncy",
+   3,
+   null,
+   null,
+   0.85
+  ]
+ ],
+ "amb": "room",
+ "out": "everyday-p1-v3.mp4",
+ "sfx": [
+  [
+   "hook",
+   0.0,
+   "boing",
+   0.12,
+   {}
+  ],
+  [
+   "popin",
+   0.0,
+   "rise",
+   0.15,
+   {
+    "dur": 0.8
+   }
+  ],
+  [
+   "popin",
+   0.5,
+   "chime",
+   0.2,
+   {
+    "base": 1568
+   }
+  ],
+  [
+   "chew",
+   0.0,
+   "chime",
+   0.12,
+   {
+    "base": 2093
+   }
+  ],
+  [
+   "chew",
+   2.0,
+   "boing",
+   0.15,
+   {}
+  ],
+  [
+   "air",
+   0.0,
+   "whoosh",
+   0.1,
+   {}
+  ],
+  [
+   "rule",
+   0.5,
+   "chime",
+   0.15,
+   {}
+  ],
+  [
+   "bonus",
+   0.0,
+   "chime",
+   0.15,
+   {
+    "base": 1318.5
+   }
+  ],
+  [
+   "never",
+   0.6,
+   "boing",
+   0.15,
+   {}
+  ]
+ ],
+ "xf": [],
+ "key": [
+  "bixy",
+  "sid"
+ ]
+}
