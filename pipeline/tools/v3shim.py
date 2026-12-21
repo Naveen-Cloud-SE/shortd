@@ -42,6 +42,7 @@ import importlib
 for modname in S.get("patch", ["bluedoor", "minutethief", "supersid", "story_common"]):
     try:
         m = importlib.import_module(modname); m.episode = capture; m.end_question = end_question
+        if modname in ("hd2d", "shortkit"): m.run = capture
     except Exception:
         pass
 sys.argv = [sys.argv[0], D] + sys.argv[2:]
@@ -51,7 +52,7 @@ ARGS = sys.argv[2:]
 for i, ln in enumerate(S["lines"]):
     fn = CAPTURED[ln["scene"]]
     def shot(c, t, p, fn=fn, ln=ln):
-        l = T(ln["scene"]); fn(c, p, t, l["end"] - l["start"])
+        l = T(ln["scene"]); fn(c, min(1.0, max(0.002, p)), t, l["end"] - l["start"])
     K.SHOTS[ln["scene"]] = shot
     if i > 0 and ln["scene"] not in S.get("xf", []): K.HARD_CUTS.add(ln["scene"])
     for w in ln["text"].split():

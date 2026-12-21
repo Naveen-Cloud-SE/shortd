@@ -1,0 +1,100 @@
+{
+ "title": "Your car hides this secret! ⛽ #shorts",
+ "prop": "fuel",
+ "cast": {
+  "sid": "sid",
+  "bixy": "bixy"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "speaker": "sid",
+   "text": "Every time I reach the petrol pump, I park on the wrong side!",
+   "shot": "hook",
+   "variant": "icon",
+   "gap": 0.3
+  },
+  {
+   "scene": "popin",
+   "speaker": "bixy",
+   "text": "Sid! Your car already tells you the answer.",
+   "shot": "popin",
+   "gap": 0.3
+  },
+  {
+   "scene": "where",
+   "speaker": "sid",
+   "text": "Really? Where is it?",
+   "shot": "sid",
+   "emo": "shock",
+   "gap": 0.3
+  },
+  {
+   "scene": "gauge",
+   "speaker": "bixy",
+   "text": "Look at the fuel gauge. See that tiny arrow next to the pump icon?",
+   "shot": "holo",
+   "variant": "gauge",
+   "gap": 0.3
+  },
+  {
+   "scene": "car",
+   "speaker": "bixy",
+   "text": "The arrow points to the side where your fuel door is.",
+   "shot": "holo",
+   "variant": "car",
+   "gap": 0.3
+  },
+  {
+   "scene": "most",
+   "speaker": "bixy",
+   "text": "Arrow on the left? Fuel door on the left. Most newer cars have it.",
+   "shot": "holo",
+   "variant": "car2",
+   "thumb": true,
+   "gap": 0.3
+  },
+  {
+   "scene": "wow",
+   "speaker": "sid",
+   "text": "All these years, it was right there!",
+   "shot": "sid",
+   "emo": "smile",
+   "gap": 0.3
+  },
+  {
+   "scene": "end",
+   "speaker": "bixy",
+   "text": "Did you know this one? Comment below!",
+   "shot": "end",
+   "q": "DID YOU KNOW THIS?",
+   "gap": 0.3
+  }
+ ],
+ "scenes": "/home/claude/tools/everyday_ep.py",
+ "hook": [
+  "THINGS YOU USE",
+  "EVERY DAY #2"
+ ],
+ "end": {
+  "big": "WHAT NEXT?",
+  "small": "COMMENT BELOW!"
+ },
+ "music": [
+  [
+   "bouncy",
+   3,
+   null,
+   null,
+   0.85
+  ]
+ ],
+ "amb": "room",
+ "out": "everyday-p2-v3.mp4",
+ "sfx": [],
+ "xf": [],
+ "key": [
+  "bixy",
+  "sid"
+ ]
+}
