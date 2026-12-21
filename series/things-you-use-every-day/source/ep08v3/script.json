@@ -1,0 +1,100 @@
+{
+ "title": "Bubble wrap was meant for your WALLS 🫧 #shorts",
+ "prop": "bubble",
+ "cast": {
+  "sid": "sid",
+  "bixy": "bixy"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "speaker": "sid",
+   "text": "Pop! Pop! Who even invented bubble wrap?",
+   "shot": "hook",
+   "variant": "icon",
+   "gap": 0.3
+  },
+  {
+   "scene": "popin",
+   "speaker": "bixy",
+   "text": "Sid, it was supposed to go on your walls!",
+   "shot": "popin",
+   "gap": 0.3
+  },
+  {
+   "scene": "walls",
+   "speaker": "sid",
+   "text": "On the walls? No way!",
+   "shot": "sid",
+   "emo": "shock",
+   "gap": 0.3
+  },
+  {
+   "scene": "wall",
+   "speaker": "bixy",
+   "text": "In nineteen fifty seven, two inventors tried to make bubbly textured wallpaper.",
+   "shot": "holo",
+   "variant": "wall",
+   "gap": 0.3
+  },
+  {
+   "scene": "flop",
+   "speaker": "bixy",
+   "text": "People didn't want bubbly walls, so the idea flopped.",
+   "shot": "holo",
+   "variant": "flop",
+   "gap": 0.3
+  },
+  {
+   "scene": "ship",
+   "speaker": "bixy",
+   "text": "Then they found its real job: protecting things during shipping.",
+   "shot": "holo",
+   "variant": "box",
+   "thumb": true,
+   "gap": 0.3
+  },
+  {
+   "scene": "wow",
+   "speaker": "sid",
+   "text": "From failed wallpaper to the most fun thing ever!",
+   "shot": "sid",
+   "emo": "smile",
+   "gap": 0.3
+  },
+  {
+   "scene": "end",
+   "speaker": "bixy",
+   "text": "Can you stop popping bubble wrap? Comment below!",
+   "shot": "end",
+   "q": "CAN YOU STOP POPPING IT?",
+   "gap": 0.3
+  }
+ ],
+ "scenes": "/home/claude/tools/everyday_ep.py",
+ "hook": [
+  "THINGS YOU USE",
+  "EVERY DAY #8"
+ ],
+ "end": {
+  "big": "WHAT NEXT?",
+  "small": "COMMENT BELOW!"
+ },
+ "music": [
+  [
+   "bouncy",
+   3,
+   null,
+   null,
+   0.85
+  ]
+ ],
+ "amb": "room",
+ "out": "everyday-p8-v3.mp4",
+ "sfx": [],
+ "xf": [],
+ "key": [
+  "bixy",
+  "sid"
+ ]
+}

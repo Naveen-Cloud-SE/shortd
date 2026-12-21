@@ -1,0 +1,61 @@
+{
+ "total": 25.202666666666666,
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Pop! Pop! Who even invented bubble wrap?",
+   "speaker": "sid",
+   "start": 0.25,
+   "end": 2.538666666666667
+  },
+  {
+   "scene": "popin",
+   "text": "Sid, it was supposed to go on your walls!",
+   "speaker": "bixy",
+   "start": 2.8386666666666667,
+   "end": 4.882375
+  },
+  {
+   "scene": "walls",
+   "text": "On the walls? No way!",
+   "speaker": "sid",
+   "start": 5.182375,
+   "end": 6.689333333333334
+  },
+  {
+   "scene": "wall",
+   "text": "In nineteen fifty seven, two inventors tried to make bubbly textured wallpaper.",
+   "speaker": "bixy",
+   "start": 6.989333333333334,
+   "end": 11.373541666666668
+  },
+  {
+   "scene": "flop",
+   "text": "People didn't want bubbly walls, so the idea flopped.",
+   "speaker": "bixy",
+   "start": 11.673541666666667,
+   "end": 14.497375
+  },
+  {
+   "scene": "ship",
+   "text": "Then they found its real job: protecting things during shipping.",
+   "speaker": "bixy",
+   "start": 14.797375,
+   "end": 18.174916666666668
+  },
+  {
+   "scene": "wow",
+   "text": "From failed wallpaper to the most fun thing ever!",
+   "speaker": "sid",
+   "start": 18.474916666666665,
+   "end": 21.20495833333333
+  },
+  {
+   "scene": "end",
+   "text": "Can you stop popping bubble wrap? Comment below!",
+   "speaker": "bixy",
+   "start": 21.50495833333333,
+   "end": 24.102666666666664
+  }
+ ]
+}
