@@ -1,0 +1,100 @@
+{
+ "title": "Why is your chips packet half air? 🥔 #shorts",
+ "prop": "chips",
+ "cast": {
+  "sid": "sid",
+  "bixy": "bixy"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "speaker": "sid",
+   "text": "Half of this chips packet is just air! Are they cheating me?",
+   "shot": "hook",
+   "variant": "icon",
+   "gap": 0.3
+  },
+  {
+   "scene": "popin",
+   "speaker": "bixy",
+   "text": "Not exactly, Sid. And that's not even normal air!",
+   "shot": "popin",
+   "gap": 0.3
+  },
+  {
+   "scene": "what",
+   "speaker": "sid",
+   "text": "Then what is it?",
+   "shot": "sid",
+   "emo": "shock",
+   "gap": 0.3
+  },
+  {
+   "scene": "n2",
+   "speaker": "bixy",
+   "text": "It's mostly nitrogen gas, and it doesn't react with your chips.",
+   "shot": "holo",
+   "variant": "bag",
+   "gap": 0.3
+  },
+  {
+   "scene": "fresh",
+   "speaker": "bixy",
+   "text": "Oxygen would make the oil in the chips go stale. Nitrogen keeps them fresh.",
+   "shot": "holo",
+   "variant": "fresh",
+   "gap": 0.3
+  },
+  {
+   "scene": "cushion",
+   "speaker": "bixy",
+   "text": "And the puffy bag works like a cushion, so your chips don't get crushed.",
+   "shot": "holo",
+   "variant": "crush",
+   "thumb": true,
+   "gap": 0.3
+  },
+  {
+   "scene": "wow",
+   "speaker": "sid",
+   "text": "So the air is actually protecting my chips!",
+   "shot": "sid",
+   "emo": "smile",
+   "gap": 0.3
+  },
+  {
+   "scene": "end",
+   "speaker": "bixy",
+   "text": "What's your favourite chips flavour? Comment below!",
+   "shot": "end",
+   "q": "FAVOURITE FLAVOUR?",
+   "gap": 0.3
+  }
+ ],
+ "scenes": "/home/claude/tools/everyday_ep.py",
+ "hook": [
+  "THINGS YOU USE",
+  "EVERY DAY #4"
+ ],
+ "end": {
+  "big": "WHAT NEXT?",
+  "small": "COMMENT BELOW!"
+ },
+ "music": [
+  [
+   "bouncy",
+   3,
+   null,
+   null,
+   0.85
+  ]
+ ],
+ "amb": "room",
+ "out": "everyday-p4-v3.mp4",
+ "sfx": [],
+ "xf": [],
+ "key": [
+  "bixy",
+  "sid"
+ ]
+}

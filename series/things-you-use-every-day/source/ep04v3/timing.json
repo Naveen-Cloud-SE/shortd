@@ -1,0 +1,61 @@
+{
+ "total": 27.178833333333333,
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Half of this chips packet is just air! Are they cheating me?",
+   "speaker": "sid",
+   "start": 0.25,
+   "end": 3.5214166666666666
+  },
+  {
+   "scene": "popin",
+   "text": "Not exactly, Sid. And that's not even normal air!",
+   "speaker": "bixy",
+   "start": 3.8214166666666665,
+   "end": 6.581458333333333
+  },
+  {
+   "scene": "what",
+   "text": "Then what is it?",
+   "speaker": "sid",
+   "start": 6.881458333333333,
+   "end": 8.088083333333334
+  },
+  {
+   "scene": "n2",
+   "text": "It's mostly nitrogen gas, and it doesn't react with your chips.",
+   "speaker": "bixy",
+   "start": 8.388083333333332,
+   "end": 11.772791666666667
+  },
+  {
+   "scene": "fresh",
+   "text": "Oxygen would make the oil in the chips go stale. Nitrogen keeps them fresh.",
+   "speaker": "bixy",
+   "start": 12.072791666666665,
+   "end": 16.47308333333333
+  },
+  {
+   "scene": "cushion",
+   "text": "And the puffy bag works like a cushion, so your chips don't get crushed.",
+   "speaker": "bixy",
+   "start": 16.773083333333332,
+   "end": 20.302374999999998
+  },
+  {
+   "scene": "wow",
+   "text": "So the air is actually protecting my chips!",
+   "speaker": "sid",
+   "start": 20.602375,
+   "end": 23.286416666666664
+  },
+  {
+   "scene": "end",
+   "text": "What's your favourite chips flavour? Comment below!",
+   "speaker": "bixy",
+   "start": 23.586416666666665,
+   "end": 26.078833333333332
+  }
+ ]
+}
