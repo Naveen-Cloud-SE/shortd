@@ -1,0 +1,100 @@
+{
+ "title": "Why do F and J have bumps? ⌨️ #shorts",
+ "prop": "keys",
+ "cast": {
+  "sid": "sid",
+  "bixy": "bixy"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "speaker": "sid",
+   "text": "Why do only the F and J keys have these tiny bumps?",
+   "shot": "hook",
+   "variant": "plain",
+   "gap": 0.3
+  },
+  {
+   "scene": "popin",
+   "speaker": "bixy",
+   "text": "Those bumps are secret guides for your fingers, Sid!",
+   "shot": "popin",
+   "gap": 0.3
+  },
+  {
+   "scene": "guides",
+   "speaker": "sid",
+   "text": "Guides? For what?",
+   "shot": "sid",
+   "emo": "neutral",
+   "gap": 0.3
+  },
+  {
+   "scene": "rest",
+   "speaker": "bixy",
+   "text": "When you type without looking, your index fingers rest on F and J.",
+   "shot": "holo",
+   "variant": "hands",
+   "gap": 0.3
+  },
+  {
+   "scene": "home",
+   "speaker": "bixy",
+   "text": "That's called the home row. The bumps help you find it just by touch.",
+   "shot": "holo",
+   "variant": "hands",
+   "gap": 0.3
+  },
+  {
+   "scene": "fast",
+   "speaker": "bixy",
+   "text": "So your eyes stay on the screen, and you type faster.",
+   "shot": "holo",
+   "variant": "fast",
+   "thumb": true,
+   "gap": 0.3
+  },
+  {
+   "scene": "wow",
+   "speaker": "sid",
+   "text": "So that's how pros type without looking!",
+   "shot": "sid",
+   "emo": "smile",
+   "gap": 0.3
+  },
+  {
+   "scene": "end",
+   "speaker": "bixy",
+   "text": "Try it now! Close your eyes and find F and J!",
+   "shot": "end",
+   "q": "DID YOU FIND THEM?",
+   "gap": 0.3
+  }
+ ],
+ "scenes": "/home/claude/tools/everyday_ep.py",
+ "hook": [
+  "THINGS YOU USE",
+  "EVERY DAY #3"
+ ],
+ "end": {
+  "big": "WHAT NEXT?",
+  "small": "COMMENT BELOW!"
+ },
+ "music": [
+  [
+   "bouncy",
+   3,
+   null,
+   null,
+   0.85
+  ]
+ ],
+ "amb": "room",
+ "out": "everyday-p3-v3.mp4",
+ "sfx": [],
+ "xf": [],
+ "key": [
+  "bixy",
+  "sid"
+ ]
+}
