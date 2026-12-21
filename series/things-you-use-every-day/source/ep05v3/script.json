@@ -1,0 +1,108 @@
+{
+ "title": "The toothpaste colour code is a MYTH 🪥 #shorts",
+ "prop": "toothpaste",
+ "cast": {
+  "sid": "sid",
+  "bixy": "bixy"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "speaker": "sid",
+   "text": "My friend says these colour squares tell what's inside my toothpaste!",
+   "shot": "hook",
+   "variant": "icon",
+   "gap": 0.3
+  },
+  {
+   "scene": "popin",
+   "speaker": "bixy",
+   "text": "Sid, that's a very popular myth!",
+   "shot": "popin",
+   "gap": 0.3
+  },
+  {
+   "scene": "why",
+   "speaker": "sid",
+   "text": "A myth? Then why are they there?",
+   "shot": "sid",
+   "emo": "shock",
+   "gap": 0.3
+  },
+  {
+   "scene": "myth",
+   "speaker": "bixy",
+   "text": "Green, blue, red or black. They don't tell you the ingredients at all.",
+   "shot": "holo",
+   "variant": "myth",
+   "gap": 0.3
+  },
+  {
+   "scene": "sensor",
+   "speaker": "bixy",
+   "text": "In the factory, a light sensor spots that square on each tube.",
+   "shot": "holo",
+   "variant": "machine",
+   "gap": 0.3
+  },
+  {
+   "scene": "seal",
+   "speaker": "bixy",
+   "text": "It tells the machine exactly where to cut and seal the tube.",
+   "shot": "holo",
+   "variant": "seal",
+   "gap": 0.3
+  },
+  {
+   "scene": "box",
+   "speaker": "bixy",
+   "text": "Want to know what's inside? Read the ingredients list on the box.",
+   "shot": "holo",
+   "variant": "box",
+   "thumb": true,
+   "gap": 0.3
+  },
+  {
+   "scene": "wow",
+   "speaker": "sid",
+   "text": "So it's just a mark for the machine! Mind blown.",
+   "shot": "sid",
+   "emo": "smile",
+   "gap": 0.3
+  },
+  {
+   "scene": "end",
+   "speaker": "bixy",
+   "text": "Did you believe this myth too? Comment below!",
+   "shot": "end",
+   "q": "DID YOU BELIEVE IT?",
+   "gap": 0.3
+  }
+ ],
+ "scenes": "/home/claude/tools/everyday_ep.py",
+ "hook": [
+  "THINGS YOU USE",
+  "EVERY DAY #5"
+ ],
+ "end": {
+  "big": "WHAT NEXT?",
+  "small": "COMMENT BELOW!"
+ },
+ "music": [
+  [
+   "bouncy",
+   3,
+   null,
+   null,
+   0.85
+  ]
+ ],
+ "amb": "room",
+ "out": "everyday-p5-v3.mp4",
+ "sfx": [],
+ "xf": [],
+ "key": [
+  "bixy",
+  "sid"
+ ]
+}
