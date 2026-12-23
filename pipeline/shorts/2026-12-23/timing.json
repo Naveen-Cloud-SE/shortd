@@ -1,0 +1,61 @@
+{
+ "total": 24.291,
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "What if you lost friction for five seconds?",
+   "speaker": "narrator",
+   "start": 0,
+   "end": 2.087
+  },
+  {
+   "scene": "slip",
+   "text": "Wait... why can't I stand up?",
+   "speaker": "maya",
+   "start": 2.237,
+   "end": 3.986
+  },
+  {
+   "scene": "feet",
+   "text": "Every step pushes on the ground. Without friction, your feet just slip.",
+   "speaker": "narrator",
+   "start": 4.186,
+   "end": 7.921
+  },
+  {
+   "scene": "cars",
+   "text": "Cars can't brake or turn. They just keep sliding.",
+   "speaker": "narrator",
+   "start": 8.121,
+   "end": 10.619
+  },
+  {
+   "scene": "knots",
+   "text": "Every knot unties itself. Even your shoelaces.",
+   "speaker": "narrator",
+   "start": 10.819,
+   "end": 13.531
+  },
+  {
+   "scene": "nails",
+   "text": "Screws and nails slide out. Shelves fall off the walls.",
+   "speaker": "narrator",
+   "start": 13.731,
+   "end": 16.722
+  },
+  {
+   "scene": "phone",
+   "text": "My phone! I can't even hold it!",
+   "speaker": "maya",
+   "start": 16.922,
+   "end": 18.792
+  },
+  {
+   "scene": "end",
+   "text": "Five seconds, and the whole city slides apart. So tell me...",
+   "speaker": "narrator",
+   "start": 18.992,
+   "end": 22.191
+  }
+ ]
+}

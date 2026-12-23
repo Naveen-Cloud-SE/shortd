@@ -1,0 +1,17 @@
+{
+ "title": "What if friction vanished for five seconds",
+ "cast": {
+  "narrator": {"voice": "am_puck", "speed": 1.0, "pitch_semitones": 3},
+  "maya": {"voice": "af_bella", "speed": 1.0, "pitch_semitones": 1}
+ },
+ "lines": [
+  {"scene": "hook", "speaker": "narrator", "text": "What if you lost friction for five seconds?", "gap": 0.15},
+  {"scene": "slip", "speaker": "maya", "text": "Wait... why can't I stand up?", "gap": 0.2},
+  {"scene": "feet", "speaker": "narrator", "text": "Every step pushes on the ground. Without friction, your feet just slip.", "gap": 0.2},
+  {"scene": "cars", "speaker": "narrator", "text": "Cars can't brake or turn. They just keep sliding.", "gap": 0.2},
+  {"scene": "knots", "speaker": "narrator", "text": "Every knot unties itself. Even your shoelaces.", "gap": 0.2},
+  {"scene": "nails", "speaker": "narrator", "text": "Screws and nails slide out. Shelves fall off the walls.", "gap": 0.2},
+  {"scene": "phone", "speaker": "maya", "text": "My phone! I can't even hold it!", "gap": 0.2},
+  {"scene": "end", "speaker": "narrator", "text": "Five seconds, and the whole city slides apart. So tell me...", "gap": 1.3}
+ ]
+}
